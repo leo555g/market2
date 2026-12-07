@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07 21:27:24 CST",
+  "last_updated": "2026-12-07 21:53:42 CST",
   "index_constituents": {
     "tw0050": [
       "0062",
@@ -989,6 +989,16 @@
   ],
   "high_impact_news": [
     {
+      "category": "us_gov",
+      "category_label": "🇺🇸 美國政經與聯準會",
+      "title": "【美股盤前1207】費半大跌！資安續漲？非農暴冷後的市場？｜豐雲學堂 2026 年 12 月",
+      "source": "永豐金證券",
+      "date": "12/07 21:36",
+      "ts": 1796650609,
+      "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxNRHU1YlFVX2FoMXF1NFBPTHBQazFUclhQM29SeDRMM1IwaFc3Tk5rdTRtZmVEM3VlN3g5OC04UTRTLTZ5V29scEF1bDRQZW1nb2c2RnRNQVZIV1B5R2Uwd0lRN2plNThWZXktVXlwYUpTdU1OM3NXdmp3dG1MaUhHQzkzWURUV0tNMTE2WUd1ZVlLT3JCc0kzTGFDcE5RLTB5Y0F1Xy1DT2k2c3VEelRLVnNlaEwwQjNCRk1SWWNVV2M0QlFoTWFkbmZHSnJoS1JkNjZKMFZNenJ0blo3WjdETkpuS21OMjI0WVY4ZkVrdTViRFFJb2VXTVF6MGtWVUs3WlBndElHVzQ2Y0g4TjJCbWZXZ3ozY3pjRlVzNHlSbkltbk1LOTZXVEhwTDlDQlVwRnZxQ1RsNTVULWlXNk44cGlZZkdZSXM2UEdXN1Q5b0xlWEx5M3Q3cWJSWTRxelZIVXdFcUx2QnRKZ3Vla1NmczcwLTVkSHozSFhENVV5UnY?oc=5",
+      "related_symbols": []
+    },
+    {
       "category": "tech_giants",
       "category_label": "⚡ 科技巨頭與市場大事",
       "title": "不只輝達查台灣 阮慕驊再點「另一台股大變數」：波動可能加劇",
@@ -1017,21 +1027,6 @@
       ]
     },
     {
-      "category": "us_gov",
-      "category_label": "🇺🇸 美國政經與聯準會",
-      "title": "川普喊話「大幅」降息，美國聯準會本週仍料將再升息",
-      "source": "BigGo 財經",
-      "date": "12/07 20:25",
-      "ts": 1796646300,
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA3QUVLalBnY3BaV0xiNzB3aEYyOTNjaGpRSjRWQlpDTzE5Q0REOTJVbFJFM0VENExxZlpTZ2pnTFV2c2NvdGpFSzI5Nk5ZMlVSM25SZHdSXzFBM24wVGYySE51bUt6MVhNTEJuN2dzZ0VoQm5NVG9HSEJR?oc=5",
-      "related_symbols": [
-        "^TNX",
-        "US2Y",
-        "^GSPC",
-        "^NDX"
-      ]
-    },
-    {
       "category": "tech_giants",
       "category_label": "⚡ 科技巨頭與市場大事",
       "title": "美國收緊AI晶片出口管制，花旗將輝達目標價砍至190美元",
@@ -1045,17 +1040,18 @@
       ]
     },
     {
-      "category": "tw_gov",
-      "category_label": "🇹🇼 台灣政府與監理政策",
-      "title": "金管會宣佈網銀OTP明年Q1退場 身分驗證擴及這2行業",
-      "source": "壹蘋新聞網",
-      "date": "12/07 20:16",
-      "ts": 1796645760,
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNOHFwNHJ5S0NGRkp1WFczaUJSNTdKa3BjZk56clNCZVE5dEJnVHdJTkxIb3F6TEdlR1BaSF85R3NKeklCMk5xMTJqc3VaTllzcEE1WHRKcWMtdkgzMkR5TWZSWnN0SXhUcC1vLW02QnNKak50bFpmMHdncm0wUlI0eGx3?oc=5",
+      "category": "us_gov",
+      "category_label": "🇺🇸 美國政經與聯準會",
+      "title": "川普喊話「大幅」降息，美國聯準會本週仍料將再升息",
+      "source": "BigGo 財經",
+      "date": "12/07 20:25",
+      "ts": 1796646300,
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA3QUVLalBnY3BaV0xiNzB3aEYyOTNjaGpRSjRWQlpDTzE5Q0REOTJVbFJFM0VENExxZlpTZ2pnTFV2c2NvdGpFSzI5Nk5ZMlVSM25SZHdSXzFBM24wVGYySE51bUt6MVhNTEJuN2dzZ0VoQm5NVG9HSEJR?oc=5",
       "related_symbols": [
-        "^TWII",
-        "^TWOII",
-        "TWD=X"
+        "^TNX",
+        "US2Y",
+        "^GSPC",
+        "^NDX"
       ]
     },
     {
@@ -1188,16 +1184,6 @@
       ]
     },
     {
-      "category": "us_gov",
-      "category_label": "🇺🇸 美國政經與聯準會",
-      "title": "【美股盤前1207】費半大跌！資安續漲？非農暴冷後的市場？｜豐雲學堂 2026 年 12 月",
-      "source": "永豐金證券",
-      "date": "12/07 17:26",
-      "ts": 1796635595,
-      "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxNRHU1YlFVX2FoMXF1NFBPTHBQazFUclhQM29SeDRMM1IwaFc3Tk5rdTRtZmVEM3VlN3g5OC04UTRTLTZ5V29scEF1bDRQZW1nb2c2RnRNQVZIV1B5R2Uwd0lRN2plNThWZXktVXlwYUpTdU1OM3NXdmp3dG1MaUhHQzkzWURUV0tNMTE2WUd1ZVlLT3JCc0kzTGFDcE5RLTB5Y0F1Xy1DT2k2c3VEelRLVnNlaEwwQjNCRk1SWWNVV2M0QlFoTWFkbmZHSnJoS1JkNjZKMFZNenJ0blo3WjdETkpuS21OMjI0WVY4ZkVrdTViRFFJb2VXTVF6MGtWVUs3WlBndElHVzQ2Y0g4TjJCbWZXZ3ozY3pjRlVzNHlSbkltbk1LOTZXVEhwTDlDQlVwRnZxQ1RsNTVULWlXNk44cGlZZkdZSXM2UEdXN1Q5b0xlWEx5M3Q3cWJSWTRxelZIVXdFcUx2QnRKZ3Vla1NmczcwLTVkSHozSFhENVV5UnY?oc=5",
-      "related_symbols": []
-    },
-    {
       "category": "tw_gov",
       "category_label": "🇹🇼 台灣政府與監理政策",
       "title": "盤中零股交易新制首日 台積電、0050奪成交金額與股數冠軍",
@@ -1320,6 +1306,20 @@
       "date": "12/07 05:00",
       "ts": 1796590800,
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE11YVdfd2o3MVdiZ3pjVTZ0cWRteFZ5aEtEamNBdnlKSlBpMWo5UW43YmR1NzVWQzFIMVpTcGRMVk90bDdIam5FZlBTbDViTWRXRUJIc2hNdGV2WVN4?oc=5",
+      "related_symbols": [
+        "^TWII",
+        "^TWOII",
+        "TWD=X"
+      ]
+    },
+    {
+      "category": "tw_gov",
+      "category_label": "🇹🇼 台灣政府與監理政策",
+      "title": "擔心吸金？楊金龍︰AI發展方向沒問題",
+      "source": "自由時報",
+      "date": "12/05 22:49",
+      "ts": 1796482194,
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ETW9neWFKTE10ZER5WnI5YnJlTkxIaXFwNFVOdWFsaTNOWktwUThBdXVsay1uYXlBOFhmbDlxQ2NjbV91dHNYRC02cnJFTkp0QWY2MXRLZ0E?oc=5",
       "related_symbols": [
         "^TWII",
         "^TWOII",
@@ -9508,10 +9508,10 @@
       "name": "英國富時 100",
       "asset_type": "index",
       "future_group": null,
-      "price": 10969.24,
+      "price": 10963.69,
       "prev_close": 10976.3,
-      "change": -7.06,
-      "change_pct": -0.06,
+      "change": -12.61,
+      "change_pct": -0.11,
       "market_cap": 0,
       "ext_session": null,
       "intraday": [],
@@ -10526,7 +10526,7 @@
         },
         {
           "date": "2026-12-07",
-          "close": 10969.24
+          "close": 10963.69
         }
       ],
       "fundamentals": {
@@ -10547,9 +10547,9 @@
       "name": "德國 DAX 指數",
       "asset_type": "index",
       "future_group": null,
-      "price": 25800.36,
+      "price": 25799.88,
       "prev_close": 25917.05,
-      "change": -116.69,
+      "change": -117.17,
       "change_pct": -0.45,
       "market_cap": 0,
       "ext_session": null,
@@ -11565,7 +11565,7 @@
         },
         {
           "date": "2026-12-07",
-          "close": 25800.36
+          "close": 25799.88
         }
       ],
       "fundamentals": {
@@ -11586,10 +11586,10 @@
       "name": "法國 CAC 40",
       "asset_type": "index",
       "future_group": null,
-      "price": 8366.95,
+      "price": 8359.43,
       "prev_close": 8347.4,
-      "change": 19.55,
-      "change_pct": 0.23,
+      "change": 12.03,
+      "change_pct": 0.14,
       "market_cap": 0,
       "ext_session": null,
       "intraday": [],
@@ -12612,7 +12612,7 @@
         },
         {
           "date": "2026-12-07",
-          "close": 8366.95
+          "close": 8359.43
         }
       ],
       "fundamentals": {
@@ -12635,10 +12635,10 @@
       "name": "美國 CBOE VIX 恐慌指數",
       "asset_type": "vix_index",
       "future_group": null,
-      "price": 22.69,
+      "price": 22.87,
       "prev_close": 21.67,
-      "change": 1.02,
-      "change_pct": 4.71,
+      "change": 1.2,
+      "change_pct": 5.54,
       "market_cap": 0,
       "ext_session": null,
       "intraday": [],
@@ -13657,7 +13657,7 @@
         },
         {
           "date": "2026-12-07",
-          "close": 22.69
+          "close": 22.87
         }
       ],
       "fundamentals": {
@@ -13707,7 +13707,7 @@
   ],
   "fear_greed": {
     "us_cnn": {
-      "score": 40,
+      "score": 39,
       "label_zh": "恐懼",
       "label_en": "FEAR",
       "prev_close": 40,
@@ -13730,9 +13730,9 @@
       "asset_type": "us_bond",
       "future_group": null,
       "price": 4.22,
-      "prev_close": 4.21,
-      "change": 0.01,
-      "change_pct": 0.24,
+      "prev_close": 4.22,
+      "change": 0.0,
+      "change_pct": 0.0,
       "market_cap": 0,
       "ext_session": null,
       "intraday": [],
@@ -14736,6 +14736,10 @@
         {
           "date": "2026-12-04",
           "close": 4.22
+        },
+        {
+          "date": "2026-12-07",
+          "close": 4.22
         }
       ],
       "fundamentals": {
@@ -14758,8 +14762,8 @@
       "future_group": null,
       "price": 4.79,
       "prev_close": 4.81,
-      "change": -0.02,
-      "change_pct": -0.42,
+      "change": -0.01,
+      "change_pct": -0.21,
       "market_cap": 0,
       "ext_session": null,
       "intraday": [],
@@ -15823,10 +15827,10 @@
       "name": "美國 5 年期公債殖利率",
       "asset_type": "us_bond",
       "future_group": null,
-      "price": 4.86,
-      "prev_close": 4.92,
-      "change": -0.06,
-      "change_pct": -1.22,
+      "price": 4.83,
+      "prev_close": 4.86,
+      "change": -0.03,
+      "change_pct": -0.62,
       "market_cap": 0,
       "ext_session": null,
       "intraday": [],
@@ -16830,6 +16834,10 @@
         {
           "date": "2026-12-04",
           "close": 4.86
+        },
+        {
+          "date": "2026-12-07",
+          "close": 4.83
         }
       ],
       "fundamentals": {
@@ -16850,10 +16858,10 @@
       "name": "美國 10 年期公債殖利率",
       "asset_type": "us_bond",
       "future_group": null,
-      "price": 5.02,
-      "prev_close": 5.08,
-      "change": -0.06,
-      "change_pct": -1.18,
+      "price": 5.01,
+      "prev_close": 5.02,
+      "change": -0.01,
+      "change_pct": -0.2,
       "market_cap": 0,
       "ext_session": null,
       "intraday": [],
@@ -17857,6 +17865,10 @@
         {
           "date": "2026-12-04",
           "close": 5.02
+        },
+        {
+          "date": "2026-12-07",
+          "close": 5.01
         }
       ],
       "fundamentals": {
@@ -17877,10 +17889,10 @@
       "name": "美國 30 年期公債殖利率",
       "asset_type": "us_bond",
       "future_group": null,
-      "price": 5.38,
-      "prev_close": 5.42,
-      "change": -0.04,
-      "change_pct": -0.74,
+      "price": 5.37,
+      "prev_close": 5.38,
+      "change": -0.01,
+      "change_pct": -0.19,
       "market_cap": 0,
       "ext_session": null,
       "intraday": [],
@@ -18884,6 +18896,10 @@
         {
           "date": "2026-12-04",
           "close": 5.38
+        },
+        {
+          "date": "2026-12-07",
+          "close": 5.37
         }
       ],
       "fundamentals": {
@@ -19969,10 +19985,10 @@
       "name": "澳幣/美元 (AUD/USD)",
       "asset_type": "fx_rate",
       "future_group": null,
-      "price": 0.6592,
+      "price": 0.6594,
       "prev_close": 0.662,
-      "change": -0.0028,
-      "change_pct": -0.42,
+      "change": -0.0026,
+      "change_pct": -0.39,
       "market_cap": 0,
       "ext_session": null,
       "intraday": [],
@@ -21011,7 +21027,7 @@
         },
         {
           "date": "2026-12-07",
-          "close": 0.6592
+          "close": 0.6594
         }
       ],
       "fundamentals": {
@@ -21032,10 +21048,10 @@
       "name": "美元/瑞士法郎 (USD/CHF)",
       "asset_type": "fx_rate",
       "future_group": null,
-      "price": 0.8524,
+      "price": 0.8527,
       "prev_close": 0.8529,
-      "change": -0.0005,
-      "change_pct": -0.06,
+      "change": -0.0002,
+      "change_pct": -0.02,
       "market_cap": 0,
       "ext_session": null,
       "intraday": [],
@@ -22074,7 +22090,7 @@
         },
         {
           "date": "2026-12-07",
-          "close": 0.8524
+          "close": 0.8527
         }
       ],
       "fundamentals": {
@@ -23158,10 +23174,10 @@
       "name": "歐元/美元 (EUR/USD)",
       "asset_type": "fx_rate",
       "future_group": null,
-      "price": 1.087,
+      "price": 1.0874,
       "prev_close": 1.0813,
-      "change": 0.0057,
-      "change_pct": 0.53,
+      "change": 0.0061,
+      "change_pct": 0.56,
       "market_cap": 0,
       "ext_session": null,
       "intraday": [],
@@ -24200,7 +24216,7 @@
         },
         {
           "date": "2026-12-07",
-          "close": 1.087
+          "close": 1.0874
         }
       ],
       "fundamentals": {
@@ -24221,10 +24237,10 @@
       "name": "英鎊/美元 (GBP/USD)",
       "asset_type": "fx_rate",
       "future_group": null,
-      "price": 1.299,
+      "price": 1.2992,
       "prev_close": 1.2966,
-      "change": 0.0024,
-      "change_pct": 0.19,
+      "change": 0.0026,
+      "change_pct": 0.2,
       "market_cap": 0,
       "ext_session": null,
       "intraday": [],
@@ -25263,7 +25279,7 @@
         },
         {
           "date": "2026-12-07",
-          "close": 1.299
+          "close": 1.2992
         }
       ],
       "fundamentals": {
@@ -25284,10 +25300,10 @@
       "name": "美元/人民幣 (USD/CNY)",
       "asset_type": "fx_rate",
       "future_group": null,
-      "price": 6.6541,
+      "price": 6.6545,
       "prev_close": 6.66,
-      "change": -0.0059,
-      "change_pct": -0.09,
+      "change": -0.0055,
+      "change_pct": -0.08,
       "market_cap": 0,
       "ext_session": null,
       "intraday": [],
@@ -26326,7 +26342,7 @@
         },
         {
           "date": "2026-12-07",
-          "close": 6.6541
+          "close": 6.6545
         }
       ],
       "fundamentals": {
@@ -26347,10 +26363,10 @@
       "name": "美元指數 (DXY)",
       "asset_type": "fx_rate",
       "future_group": null,
-      "price": 104.65,
+      "price": 104.62,
       "prev_close": 104.9,
-      "change": -0.25,
-      "change_pct": -0.24,
+      "change": -0.28,
+      "change_pct": -0.27,
       "market_cap": 0,
       "ext_session": null,
       "intraday": [],
@@ -27357,7 +27373,7 @@
         },
         {
           "date": "2026-12-07",
-          "close": 104.65
+          "close": 104.62
         }
       ],
       "fundamentals": {
@@ -27381,9 +27397,9 @@
       "asset_type": "us_bond",
       "future_group": null,
       "price": 4.22,
-      "prev_close": 4.21,
-      "change": 0.01,
-      "change_pct": 0.24,
+      "prev_close": 4.22,
+      "change": 0.0,
+      "change_pct": 0.0,
       "market_cap": 0,
       "ext_session": null,
       "intraday": [],
@@ -28387,6 +28403,10 @@
         {
           "date": "2026-12-04",
           "close": 4.22
+        },
+        {
+          "date": "2026-12-07",
+          "close": 4.22
         }
       ],
       "fundamentals": {
@@ -28409,8 +28429,8 @@
       "future_group": null,
       "price": 4.79,
       "prev_close": 4.81,
-      "change": -0.02,
-      "change_pct": -0.42,
+      "change": -0.01,
+      "change_pct": -0.21,
       "market_cap": 0,
       "ext_session": null,
       "intraday": [],
@@ -29474,10 +29494,10 @@
       "name": "美國 5 年期公債殖利率",
       "asset_type": "us_bond",
       "future_group": null,
-      "price": 4.86,
-      "prev_close": 4.92,
-      "change": -0.06,
-      "change_pct": -1.22,
+      "price": 4.83,
+      "prev_close": 4.86,
+      "change": -0.03,
+      "change_pct": -0.62,
       "market_cap": 0,
       "ext_session": null,
       "intraday": [],
@@ -30481,6 +30501,10 @@
         {
           "date": "2026-12-04",
           "close": 4.86
+        },
+        {
+          "date": "2026-12-07",
+          "close": 4.83
         }
       ],
       "fundamentals": {
@@ -30501,10 +30525,10 @@
       "name": "美國 10 年期公債殖利率",
       "asset_type": "us_bond",
       "future_group": null,
-      "price": 5.02,
-      "prev_close": 5.08,
-      "change": -0.06,
-      "change_pct": -1.18,
+      "price": 5.01,
+      "prev_close": 5.02,
+      "change": -0.01,
+      "change_pct": -0.2,
       "market_cap": 0,
       "ext_session": null,
       "intraday": [],
@@ -31508,6 +31532,10 @@
         {
           "date": "2026-12-04",
           "close": 5.02
+        },
+        {
+          "date": "2026-12-07",
+          "close": 5.01
         }
       ],
       "fundamentals": {
@@ -31528,10 +31556,10 @@
       "name": "美國 30 年期公債殖利率",
       "asset_type": "us_bond",
       "future_group": null,
-      "price": 5.38,
-      "prev_close": 5.42,
-      "change": -0.04,
-      "change_pct": -0.74,
+      "price": 5.37,
+      "prev_close": 5.38,
+      "change": -0.01,
+      "change_pct": -0.19,
       "market_cap": 0,
       "ext_session": null,
       "intraday": [],
@@ -32535,6 +32563,10 @@
         {
           "date": "2026-12-04",
           "close": 5.38
+        },
+        {
+          "date": "2026-12-07",
+          "close": 5.37
         }
       ],
       "fundamentals": {
@@ -33618,10 +33650,10 @@
       "name": "澳幣/美元 (AUD/USD)",
       "asset_type": "fx_rate",
       "future_group": null,
-      "price": 0.6592,
+      "price": 0.6594,
       "prev_close": 0.662,
-      "change": -0.0028,
-      "change_pct": -0.42,
+      "change": -0.0026,
+      "change_pct": -0.39,
       "market_cap": 0,
       "ext_session": null,
       "intraday": [],
@@ -34660,7 +34692,7 @@
         },
         {
           "date": "2026-12-07",
-          "close": 0.6592
+          "close": 0.6594
         }
       ],
       "fundamentals": {
@@ -34681,10 +34713,10 @@
       "name": "美元/瑞士法郎 (USD/CHF)",
       "asset_type": "fx_rate",
       "future_group": null,
-      "price": 0.8524,
+      "price": 0.8527,
       "prev_close": 0.8529,
-      "change": -0.0005,
-      "change_pct": -0.06,
+      "change": -0.0002,
+      "change_pct": -0.02,
       "market_cap": 0,
       "ext_session": null,
       "intraday": [],
@@ -35723,7 +35755,7 @@
         },
         {
           "date": "2026-12-07",
-          "close": 0.8524
+          "close": 0.8527
         }
       ],
       "fundamentals": {
@@ -36807,10 +36839,10 @@
       "name": "歐元/美元 (EUR/USD)",
       "asset_type": "fx_rate",
       "future_group": null,
-      "price": 1.087,
+      "price": 1.0874,
       "prev_close": 1.0813,
-      "change": 0.0057,
-      "change_pct": 0.53,
+      "change": 0.0061,
+      "change_pct": 0.56,
       "market_cap": 0,
       "ext_session": null,
       "intraday": [],
@@ -37849,7 +37881,7 @@
         },
         {
           "date": "2026-12-07",
-          "close": 1.087
+          "close": 1.0874
         }
       ],
       "fundamentals": {
@@ -37870,10 +37902,10 @@
       "name": "英鎊/美元 (GBP/USD)",
       "asset_type": "fx_rate",
       "future_group": null,
-      "price": 1.299,
+      "price": 1.2992,
       "prev_close": 1.2966,
-      "change": 0.0024,
-      "change_pct": 0.19,
+      "change": 0.0026,
+      "change_pct": 0.2,
       "market_cap": 0,
       "ext_session": null,
       "intraday": [],
@@ -38912,7 +38944,7 @@
         },
         {
           "date": "2026-12-07",
-          "close": 1.299
+          "close": 1.2992
         }
       ],
       "fundamentals": {
@@ -38933,10 +38965,10 @@
       "name": "美元/人民幣 (USD/CNY)",
       "asset_type": "fx_rate",
       "future_group": null,
-      "price": 6.6541,
+      "price": 6.6545,
       "prev_close": 6.66,
-      "change": -0.0059,
-      "change_pct": -0.09,
+      "change": -0.0055,
+      "change_pct": -0.08,
       "market_cap": 0,
       "ext_session": null,
       "intraday": [],
@@ -39975,7 +40007,7 @@
         },
         {
           "date": "2026-12-07",
-          "close": 6.6541
+          "close": 6.6545
         }
       ],
       "fundamentals": {
@@ -39996,10 +40028,10 @@
       "name": "美元指數 (DXY)",
       "asset_type": "fx_rate",
       "future_group": null,
-      "price": 104.65,
+      "price": 104.62,
       "prev_close": 104.9,
-      "change": -0.25,
-      "change_pct": -0.24,
+      "change": -0.28,
+      "change_pct": -0.27,
       "market_cap": 0,
       "ext_session": null,
       "intraday": [],
@@ -41006,7 +41038,7 @@
         },
         {
           "date": "2026-12-07",
-          "close": 104.65
+          "close": 104.62
         }
       ],
       "fundamentals": {
@@ -41035,9 +41067,9 @@
       "change_pct": -7.81,
       "market_cap": 3345320941162.0,
       "ext_session": {
-        "price": 131.14,
-        "change": -7.67,
-        "change_pct": -5.53,
+        "price": 131.2,
+        "change": -7.61,
+        "change_pct": -5.48,
         "label": "盤前"
       },
       "intraday": [],
@@ -41472,7 +41504,7 @@
         },
         {
           "date": "2026-05-12",
-          "close": 219.93
+          "close": 219.92
         },
         {
           "date": "2026-05-13",
@@ -42120,6 +42152,11 @@
                 "title": "英偉達(NVDA)股價還會漲嗎？2026 下半年走勢預測與關鍵價位全解析 - Mitrade",
                 "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE01SWRHTFl0UThVa0RJbk9HMjJBTnVURzcwZUh3SHd6MFBKN2JoU3BreS1iU3RLYi1jS2dkdHljWEJDaUc0amE5SXhpdmN4cHZWN2dJby14U0hBeHB3Y3cxdWpEMktPY1k0YlR6b2pxTDFuS1VYRXRaM3RvQ21nSVk?oc=5",
                 "date": "Mitrade・Mon, 07 Dec 2026"
+              },
+              {
+                "title": "ANT, SPCX, NVDA, GME, DASH: Why Retail Traders Couldn’t Take Their Eyes Off These Stocks Last Week - TradingView",
+                "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNeWdEZFdqNWJXQ0F5WHB4ZUNwWVlZUFZfVmFDbGFseGZJem41M3F3UVhBdWRVd2ZwR1E5MVA0Q0NqWlJZZWRPei10TDVsMmNyOGxvbjVkYWJhclktVHlucXNFNUZsRFlRZ3NpV3NEclVYOUpaWTVCWmFJRVZrMmxfZ09GRG5jUlFreC1tQXk0d3RkdzJuLUtBRkR3T1ZYWlpmOVhRNHRyNVl0Z0F4RnBOUXp1RFl4bXNkb21JYmFMWHVCbjBWVmxJcXpwLTYtU2wyS2toR1M2bVBmZkhEby1EVWIzX0QyUV9qdG9XZi05QTFSc0N4SklpUVpoZlBvUlFTa0E?oc=5",
+                "date": "TradingView・Mon, 07 Dec 2026"
               }
             ],
             "bearish": [
@@ -42131,11 +42168,6 @@
               {
                 "title": "【即時新聞】輝達(NVDA)延遲申報引爆賣壓，AI熱潮遇聯準會升息恐慌股價重挫近8% - CMoney投資網誌",
                 "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNd1VOQmxEaVlkbjNKLUU5bGNqSHQ4b01nR1ZzclVPbThaUFNLcVJNMVJSdzMxb2o5a0F6ODZpX2g1UEhsT0Etc0tFQzVGMEFiUUVCd2cyaTNuMG9nVGtsNTc5QUZodGRybFd5QV9ZYkoxcGVzNkNTUkpxb1RaTmVnT3puWVdJQ1FMN0xvSFJtM0U?oc=5",
-                "date": "CMoney投資網誌・Mon, 07 Dec 2026"
-              },
-              {
-                "title": "【即時新聞】輝達(NVDA)審查台灣晶片出貨引發AI擔憂，台積電(TSM)盤前下跌2% - CMoney投資網誌",
-                "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQ2RaV0UzOXNiVFlnamVqVF9nNmNwZ0dsMXdtRVhhTGRCTmFVMDFyWWJ2N3dERkM5MmJ5N0ZCdVlNQThyRldzd1NBNTQ0UjQ1aV9SOC1vYTAtTVItSEhKclpVZFI1YzNSd3lCeFFQa1hVc2JSSkZMT2pUV0haT0E2SXZISDRpcXktQmJiblZIN2Y?oc=5",
                 "date": "CMoney投資網誌・Mon, 07 Dec 2026"
               }
             ]
@@ -42154,9 +42186,9 @@
       "change_pct": -4.69,
       "market_cap": 1771166408633.0,
       "ext_session": {
-        "price": 346.03,
-        "change": -12.38,
-        "change_pct": -3.45,
+        "price": 345.25,
+        "change": -13.16,
+        "change_pct": -3.67,
         "label": "盤前"
       },
       "intraday": [],
@@ -43279,9 +43311,9 @@
       "change_pct": -4.85,
       "market_cap": 1792836118907.0,
       "ext_session": {
-        "price": 132.14,
-        "change": 0.13,
-        "change_pct": 0.1,
+        "price": 132.83,
+        "change": 0.82,
+        "change_pct": 0.62,
         "label": "盤前"
       },
       "intraday": [],
@@ -43805,9 +43837,9 @@
             "date": "SEC Filings / Yahoo Finance (SPCX)"
           },
           {
-            "title": "【即時新聞】馬斯克宣佈一週內分發SpaceX(SPCX)股票，已逾300萬個川普帳戶申請 - CMoney投資網誌",
-            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQUVWeWRscmxxa1pCRmZza3ZmM0VncFZhSHc2amVtbEVlS1AxdUVWWXpUVF9fUkZiR0pBUG5aU0tMTEctZWl0cGgzT1hwZXkwRWdmUW9oS1FOUVBadVN3VzRSWS1pSjNOV2lYcjRFTm56aGxmUHpjWVA3M3pFeU5oR3J6Y2pndVp5bFR1MHBmRno?oc=5",
-            "date": "CMoney投資網誌・Mon, 07 Dec 2026"
+            "title": "ANT, SPCX, NVDA, GME, DASH: Why Retail Traders Couldn’t Take Their Eyes Off These Stocks Last Week - TradingView",
+            "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNeWdEZFdqNWJXQ0F5WHB4ZUNwWVlZUFZfVmFDbGFseGZJem41M3F3UVhBdWRVd2ZwR1E5MVA0Q0NqWlJZZWRPei10TDVsMmNyOGxvbjVkYWJhclktVHlucXNFNUZsRFlRZ3NpV3NEclVYOUpaWTVCWmFJRVZrMmxfZ09GRG5jUlFreC1tQXk0d3RkdzJuLUtBRkR3T1ZYWlpmOVhRNHRyNVl0Z0F4RnBOUXp1RFl4bXNkb21JYmFMWHVCbjBWVmxJcXpwLTYtU2wyS2toR1M2bVBmZkhEby1EVWIzX0QyUV9qdG9XZi05QTFSc0N4SklpUVpoZlBvUlFTa0E?oc=5",
+            "date": "TradingView・Mon, 07 Dec 2026"
           }
         ],
         "bearish": [
@@ -43844,6 +43876,11 @@
             "label": "📰 產業與個股新聞時事 (附來源連結)",
             "bullish": [
               {
+                "title": "ANT, SPCX, NVDA, GME, DASH: Why Retail Traders Couldn’t Take Their Eyes Off These Stocks Last Week - TradingView",
+                "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNeWdEZFdqNWJXQ0F5WHB4ZUNwWVlZUFZfVmFDbGFseGZJem41M3F3UVhBdWRVd2ZwR1E5MVA0Q0NqWlJZZWRPei10TDVsMmNyOGxvbjVkYWJhclktVHlucXNFNUZsRFlRZ3NpV3NEclVYOUpaWTVCWmFJRVZrMmxfZ09GRG5jUlFreC1tQXk0d3RkdzJuLUtBRkR3T1ZYWlpmOVhRNHRyNVl0Z0F4RnBOUXp1RFl4bXNkb21JYmFMWHVCbjBWVmxJcXpwLTYtU2wyS2toR1M2bVBmZkhEby1EVWIzX0QyUV9qdG9XZi05QTFSc0N4SklpUVpoZlBvUlFTa0E?oc=5",
+                "date": "TradingView・Mon, 07 Dec 2026"
+              },
+              {
                 "title": "【即時新聞】馬斯克宣佈一週內分發SpaceX(SPCX)股票，已逾300萬個川普帳戶申請 - CMoney投資網誌",
                 "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQUVWeWRscmxxa1pCRmZza3ZmM0VncFZhSHc2amVtbEVlS1AxdUVWWXpUVF9fUkZiR0pBUG5aU0tMTEctZWl0cGgzT1hwZXkwRWdmUW9oS1FOUVBadVN3VzRSWS1pSjNOV2lYcjRFTm56aGxmUHpjWVA3M3pFeU5oR3J6Y2pndVp5bFR1MHBmRno?oc=5",
                 "date": "CMoney投資網誌・Mon, 07 Dec 2026"
@@ -43857,11 +43894,6 @@
                 "title": "SpaceX CDR (CAD Hedged)(SPCX) Stock Price Today | Quotes & News - Moomoo",
                 "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNNUNuaktRcG0xckhMTjZucHJXQjlQQ01vcEI1Wnh5ZVhOZkIxb3RPZ2k3N2dIWlJWLTB4c2IzdWVvUWRCcUVXcmVWS0JZTDhQdms5c2RiUTVpdG41VldzN1RTTUMzbVhlcUY2OHJsTWNjNzlPdjNYUVFORWtwejFQV2hXcUFxZlQ2VE9lUUJYTURqa05HR2hLN1lWMUxLeDBMUElQYjhRR3hEcVdOMG1BLVdJVFliY0NrRk1FdXZKaFBtZU9nUzhoXzhvOFhCQXVKQ3dIZ3ppRWJkTlFacXpZX3R5OTZfb2ZlODBpUG8zcUJuSnpWcGpjVURVWXZhR25mOThEWVE5QUZtNTlWMjdqNFUxQXRCLWV6cUJ3bHdqcGFZbFUtNmdqT285Yy1uZW5PV1VramRHLXRrQU0?oc=5",
                 "date": "Moomoo・Fri, 04 Dec 2026"
-              },
-              {
-                "title": "SpaceX 180天IPO禁售期12/8日到期！解禁後SPCX股票值得買入嗎？ - TOP1markets",
-                "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZWhBSl84by04T2Jub1hOV0syVUF0Znp1Skg2WHNEellaUnNCNlFkLUVrVGJNQ3ZHNGtNdDl4eDdrVkdpWVVhaWlXa0p1cVdRdDFfTTFJZFV2bDBRMmtGbW9EdnBESm1rRnRRMm92OExOcmNDbFpMSlBsM1ZoQTlBTmExWHY3TWN0U1M2MHJyZjlYTWJLaC1ESVdlNzV2eFJZ?oc=5",
-                "date": "TOP1markets・Mon, 07 Dec 2026"
               }
             ],
             "bearish": [
@@ -43886,9 +43918,9 @@
       "change_pct": -8.01,
       "market_cap": 739908999647.0,
       "ext_session": {
-        "price": 428.01,
-        "change": -23.13,
-        "change_pct": -5.13,
+        "price": 423.59,
+        "change": -27.55,
+        "change_pct": -6.11,
         "label": "盤前"
       },
       "intraday": [],
@@ -44941,9 +44973,9 @@
             "date": "SEC Filings / Yahoo Finance (AMD)"
           },
           {
-            "title": "🔗 檢視「AMD (AMD)」最新風險與法人籌碼報導",
-            "url": "https://news.google.com/search?q=AMD&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-            "date": "Google News"
+            "title": "輝達、AMD 在 OCP 釋 AI 開源規格！股價為何連4跌？拆解背後2大隱憂 - 經濟日報",
+            "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1XTGEzWi1tYVdrT1E3bVBhYlp6dC16cHRsRXVGQWtURGs2RFROekFOeTRNYmlkOEV6VC0zZWJhc1lBU2tJcWx6YkxmTGNKTy1QRjhPQlhPc19taGFn0gFiQVVfeXFMT2xTekd3QV9aMngyNzVWVzJzOWtOclZCSVRsbEZLejdKMG9uUkJ2MkxVZm5SV2ktM2VQMnhvclVhVEFxWG94LTh0RU1HUWRoQmJ1aVhkd3hwMUFaUC1sQVNlYUE?oc=5",
+            "date": "經濟日報・Tue, 13 Oct 2026"
           }
         ],
         "categories": {
@@ -44981,18 +45013,13 @@
                 "title": "NVDA 輝達- AMD stock climbs on Waymo self-driving deal - 股市爆料同學會 - CMoney",
                 "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9SaExoUHhCbEZ2SHRPbUMtMlJ5QjE0SlRuTG5DdUZLblU2eHE3Z2wySm81VFVKQWwwOXlVZUhiTDVBTEdac2lQUzVwWl9sSk9oUTV2M0RJejE?oc=5",
                 "date": "CMoney・Tue, 01 Dec 2026"
-              },
-              {
-                "title": "Why is AMD stock gaining 8% today? - TradingView",
-                "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeGtLNU5mRWN6VWlaWDh1RTg0dkdFMmFoUTFvQzBMaTB4VTJyZS1Sem1xNGdTazUwVloxZy1IMWx6V2FLSnpXOUFuRGg0c3lLVWZFQkNMSHdHVnVVTTgyWi12N25qTGJSUGYyRXBaYzRlV0tQcGFmTEl6MU1qbUxhTEc3cWpMMWVETEpkMnM2emkwdw?oc=5",
-                "date": "TradingView・Tue, 01 Dec 2026"
               }
             ],
             "bearish": [
               {
-                "title": "🔗 檢視「AMD (AMD)」最新風險與法人籌碼報導",
-                "url": "https://news.google.com/search?q=AMD&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-                "date": "Google News"
+                "title": "輝達、AMD 在 OCP 釋 AI 開源規格！股價為何連4跌？拆解背後2大隱憂 - 經濟日報",
+                "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1XTGEzWi1tYVdrT1E3bVBhYlp6dC16cHRsRXVGQWtURGs2RFROekFOeTRNYmlkOEV6VC0zZWJhc1lBU2tJcWx6YkxmTGNKTy1QRjhPQlhPc19taGFn0gFiQVVfeXFMT2xTekd3QV9aMngyNzVWVzJzOWtOclZCSVRsbEZLejdKMG9uUkJ2MkxVZm5SV2ktM2VQMnhvclVhVEFxWG94LTh0RU1HUWRoQmJ1aVhkd3hwMUFaUC1sQVNlYUE?oc=5",
+                "date": "經濟日報・Tue, 13 Oct 2026"
               }
             ]
           }
@@ -45010,9 +45037,9 @@
       "change_pct": -0.08,
       "market_cap": 3465530236688.0,
       "ext_session": {
-        "price": 288.63,
-        "change": 3.24,
-        "change_pct": 1.14,
+        "price": 288.24,
+        "change": 2.85,
+        "change_pct": 1.0,
         "label": "盤前"
       },
       "intraday": [],
@@ -46134,9 +46161,9 @@
       "change_pct": -0.29,
       "market_cap": 1599440058672.0,
       "ext_session": {
-        "price": 639.05,
-        "change": 13.35,
-        "change_pct": 2.13,
+        "price": 633.18,
+        "change": 7.48,
+        "change_pct": 1.2,
         "label": "盤前"
       },
       "intraday": [],
@@ -47258,9 +47285,9 @@
       "change_pct": -3.32,
       "market_cap": 1623200071834.0,
       "ext_session": {
-        "price": 376.08,
-        "change": -34.57,
-        "change_pct": -8.42,
+        "price": 375.49,
+        "change": -35.16,
+        "change_pct": -8.56,
         "label": "盤前"
       },
       "intraday": [],
@@ -48377,9 +48404,9 @@
       "change_pct": -7.82,
       "market_cap": 1514099891267.0,
       "ext_session": {
-        "price": 310.6,
-        "change": -6.58,
-        "change_pct": -2.07,
+        "price": 310.3,
+        "change": -6.88,
+        "change_pct": -2.17,
         "label": "盤前"
       },
       "intraday": [],
@@ -49486,9 +49513,9 @@
       "change_pct": -1.65,
       "market_cap": 2752159852410.0,
       "ext_session": {
-        "price": 255.64,
-        "change": 1.12,
-        "change_pct": 0.44,
+        "price": 255.08,
+        "change": 0.56,
+        "change_pct": 0.22,
         "label": "盤前"
       },
       "intraday": [],
@@ -50529,9 +50556,9 @@
             "date": "SEC Filings / Yahoo Finance (AMZN)"
           },
           {
-            "title": "Amazon.com CDR (CAD Hedged)(AMZN) Stock Price Today | Quotes & News - Moomoo",
-            "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQeEY2Y1lUSXRXOFdWZXpjcnR5ZHFrUGhNZlk4Wkx5ZVowQVhMZm1Ma1o4NFhXT1hvckFRNnJFYjVRSGVjZmxjSnRFUUYtLUF0ZmpTdmlDcjlGVXNiVHRxTW5hc0V4bjZWbUJYT09UZm5LdDdfZVo3LXB5ZjRhaXBIU1A4YjkyVUI4V09BNHgtbHNOcDB5VThQdG9PQm5FbWlrSVRYbmloT291WjBFNmJfRTlvaGMzckt3TVlIdUdSS1lTMm0wMDhqa2tFdmJLNEx0SFdIclJhRGZlTTRJTjVyX2dVdWcwTHNLOTVqSGJ0Q0ZFbkwzbWZaSjlQQVJGNExiNlVyNWZQSHlnc0xRWWJFeXZMQVpPWk1OREUxWWx0S1gwVzUxMUs2aXg0R0hpZTZlNW5j?oc=5",
-            "date": "Moomoo・Fri, 04 Dec 2026"
+            "title": "🔗 檢視「AMZN (AMZN)」Google 新聞最新報導",
+            "url": "https://news.google.com/search?q=AMZN&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+            "date": "Google News"
           }
         ],
         "bearish": [
@@ -50568,24 +50595,9 @@
             "label": "📰 產業與個股新聞時事 (附來源連結)",
             "bullish": [
               {
-                "title": "Amazon.com CDR (CAD Hedged)(AMZN) Stock Price Today | Quotes & News - Moomoo",
-                "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQeEY2Y1lUSXRXOFdWZXpjcnR5ZHFrUGhNZlk4Wkx5ZVowQVhMZm1Ma1o4NFhXT1hvckFRNnJFYjVRSGVjZmxjSnRFUUYtLUF0ZmpTdmlDcjlGVXNiVHRxTW5hc0V4bjZWbUJYT09UZm5LdDdfZVo3LXB5ZjRhaXBIU1A4YjkyVUI4V09BNHgtbHNOcDB5VThQdG9PQm5FbWlrSVRYbmloT291WjBFNmJfRTlvaGMzckt3TVlIdUdSS1lTMm0wMDhqa2tFdmJLNEx0SFdIclJhRGZlTTRJTjVyX2dVdWcwTHNLOTVqSGJ0Q0ZFbkwzbWZaSjlQQVJGNExiNlVyNWZQSHlnc0xRWWJFeXZMQVpPWk1OREUxWWx0S1gwVzUxMUs2aXg0R0hpZTZlNW5j?oc=5",
-                "date": "Moomoo・Fri, 04 Dec 2026"
-              },
-              {
-                "title": "Stock Futures Slide As AI Fears Rattle Tech — NVDA, S, AMZN In Focus, While Jobs Data Looms - TradingView",
-                "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQdnBGMHVMaUZwTnBHSVhsRmEwczdJZmpnUHdpQi1FMnZtWXBZcU9FSzVtNE5WcFF3UDgxZ3pUU1M4MDY2M2N3TnFDU2h6dmUySV9ueTVldFg5ZEJ3M3VyZnZwVllucXhXSXJOOVBSdmJ6b3NTbDBWbi1oN1RhVlBNc19zWFByMVdfQlF0NDh5andkVlNMWVY2eWs2Znp2MU56TEx3UExLYmU3V0RXbFdEZ0VfYmpDeGUwWjFMdlNtNDZZekdVNDl5SHE0OXhiLTQ3MUtrQXNHWEtGT0ZSOTcw?oc=5",
-                "date": "TradingView・Fri, 04 Dec 2026"
-              },
-              {
-                "title": "Amazon (Securitize Tokenized Stock) 價格： AMZN 今日即時價格 | AMZN 市值與圖表分析 - Bybit",
-                "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE01V1ptOGhDZlg3enV1ZFBYZEVNSnJBX0tqWmNiYU51bno4bHhxNDN1dGtjRGVGVG9PNW5IV3d6Z19sOTlwVDMtY09LTnMxcWFBMmpla19vWGVPTENhdjk3ay15YW1aT0ZNOVVUNFJZaGRtOGM2QlNV?oc=5",
-                "date": "Bybit・Sun, 06 Dec 2026"
-              },
-              {
-                "title": "AWS營收增速有望突破40%！TD Cowen列亞馬遜(AMZN.US)為2027年大型互聯網股首選 股價看高至360美元 - Investing.com 香港 - 股市報價& 財經新聞",
-                "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9IanFwVVlNZGtNTmhsRWFoWmpScDZzWER0YVI1dXpYX3RFdVVJYzlWYmFIbE9vNGk1R3pxdnZqalNuTmtYXzdVOU1TQTFkNE5XaEZRbWlMcVdqRDlKTzY0MFVQS0stUVZ3S0w2dVliN1c?oc=5",
-                "date": "Investing.com 香港 - 股市報價& 財經新聞・Mon, 07 Dec 2026"
+                "title": "🔗 檢視「AMZN (AMZN)」Google 新聞最新報導",
+                "url": "https://news.google.com/search?q=AMZN&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+                "date": "Google News"
               }
             ],
             "bearish": [
@@ -50610,9 +50622,9 @@
       "change_pct": -0.28,
       "market_cap": 5026245593085.0,
       "ext_session": {
-        "price": 347.15,
-        "change": 1.28,
-        "change_pct": 0.37,
+        "price": 346.97,
+        "change": 1.1,
+        "change_pct": 0.32,
         "label": "盤前"
       },
       "intraday": [],
@@ -51702,9 +51714,9 @@
                 "date": "Bybit・Sun, 06 Dec 2026"
               },
               {
-                "title": "知名科技多頭Ives稱英偉達(NVDA.US)國會審查“黑暗一天”後或換將，點名蘋果(AAPL.US)為“單一最佳買入” 作者智通財經 - Investing.com 香港 - 股市報價& 財經新聞",
-                "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5FcG41eTA1TVkzY2stR3NfNkxCWlE0NVRlMVF5cERBdmxZc08yZU85M3hrZ2p4Zkh0VzlrbFMyY2pHVm5xTnpQUVo3VUNubUhmQzNhU1IwRjZaSVotMDNnbVpFdjhaRkxfTUhoaWROLTk?oc=5",
-                "date": "Investing.com 香港 - 股市報價& 財經新聞・Mon, 07 Dec 2026"
+                "title": "Apple CDR (CAD Hedged)(AAPL) Stock Price Today | Quotes & News - Moomoo",
+                "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPS0tXOFg0UUt4Ujc0LWYxeVNSaWxYMWQwZG01bkJ5R1JnNTJiZU8zanZIaUVMcXRsUTc1NWtBUVdWUVZtaVU4M3ZRTFpUdDl5bFM5QTNnRUpVaDhGM3A3XzJCNWhIMVNnRjRKM2xsamdadjNGSWRpUFJHM0d2cWxlZ2Zpb2lOeUVLWmotRGIzVXU1anZSOVBPVmxvMlZkekRBZ21kZEZvcnhLdVBtdDE1dXVIbVBKZmdkTGtoM3lvX3lFR2JoSE4yN1Rjc0xIcjYtSFJhaVFyMzh3bUNNNkstTmI3Z1R1dGRDdTg5NjRnUG4wMnB2a1RIN0FmbktrM2p2RFVHNTI4bXI1N2N0eFhPTVY3RVIwZk5ZZzlpNXZ5c1dCZl9rRUJPd0gzNUs?oc=5",
+                "date": "Moomoo・Fri, 04 Dec 2026"
               }
             ],
             "bearish": [
@@ -51729,9 +51741,9 @@
       "change_pct": -3.66,
       "market_cap": 3341787451172.0,
       "ext_session": {
-        "price": 451.89,
-        "change": 1.89,
-        "change_pct": 0.42,
+        "price": 452.19,
+        "change": 2.19,
+        "change_pct": 0.49,
         "label": "盤前"
       },
       "intraday": [],
@@ -52772,9 +52784,9 @@
             "date": "SEC Filings / Yahoo Finance (MSFT)"
           },
           {
-            "title": "富國集團維持微軟(MSFT.US)買入評級，維持目標價750美元 - Moomoo",
-            "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNY085cDh1TncydGNTSEtvczdKWUJWUlp6alJTQTRLeU4xN1B4dkMzQ1M1SFYxRDJVbWhlZk1kUXp1cEJNdFByYlZjVVp4V19sMXdyYTFSTk0zM2YwajMwaEppMXZjc2ZWRWN5eVY2ZUVqeXJiSXhMMW1kNDFBRjU4bkliZEVUc1RLcUp0MHFGNTdXbHVSX0tkZTlRZzJsemI4MnU3eGZyZU5uOG11S2swLWdTemt6Z2VVWFA1Vw?oc=5",
-            "date": "Moomoo・Mon, 07 Dec 2026"
+            "title": "MSFT Suffers Worst Week In Over 6 Years: CEO Satya Nadella Pushes For Affordable AI - TradingView",
+            "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQTUpLVDJfc2JRRko5QUltMTZkeEFTSzgwaEpDUzZmX0EzTEJ5d0VfdXhKOEtKME5uSUQ4QlRyUTZDWUgxM3cydWFwTktBc210U1JCUll6czFtNGRtRVkyWjlhVTdIbEM4bHVVSWhFaXN4NXhTeks4UHU2Y3ZqUW9BbklPUEVQYVFsUGlFRU1PamVmWVBmbXNBcTMtRVlmQzVLbGNyQkNsZVV5RkN5bXhzT2RZc0NRZWxWeklDdi1FQkxQbUVTblFxUFJYaFhOdktrSkgxaURyMHRNQQ?oc=5",
+            "date": "TradingView・Mon, 07 Dec 2026"
           }
         ],
         "bearish": [
@@ -52811,6 +52823,11 @@
             "label": "📰 產業與個股新聞時事 (附來源連結)",
             "bullish": [
               {
+                "title": "MSFT Suffers Worst Week In Over 6 Years: CEO Satya Nadella Pushes For Affordable AI - TradingView",
+                "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQTUpLVDJfc2JRRko5QUltMTZkeEFTSzgwaEpDUzZmX0EzTEJ5d0VfdXhKOEtKME5uSUQ4QlRyUTZDWUgxM3cydWFwTktBc210U1JCUll6czFtNGRtRVkyWjlhVTdIbEM4bHVVSWhFaXN4NXhTeks4UHU2Y3ZqUW9BbklPUEVQYVFsUGlFRU1PamVmWVBmbXNBcTMtRVlmQzVLbGNyQkNsZVV5RkN5bXhzT2RZc0NRZWxWeklDdi1FQkxQbUVTblFxUFJYaFhOdktrSkgxaURyMHRNQQ?oc=5",
+                "date": "TradingView・Mon, 07 Dec 2026"
+              },
+              {
                 "title": "富國集團維持微軟(MSFT.US)買入評級，維持目標價750美元 - Moomoo",
                 "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNY085cDh1TncydGNTSEtvczdKWUJWUlp6alJTQTRLeU4xN1B4dkMzQ1M1SFYxRDJVbWhlZk1kUXp1cEJNdFByYlZjVVp4V19sMXdyYTFSTk0zM2YwajMwaEppMXZjc2ZWRWN5eVY2ZUVqeXJiSXhMMW1kNDFBRjU4bkliZEVUc1RLcUp0MHFGNTdXbHVSX0tkZTlRZzJsemI4MnU3eGZyZU5uOG11S2swLWdTemt6Z2VVWFA1Vw?oc=5",
                 "date": "Moomoo・Mon, 07 Dec 2026"
@@ -52824,11 +52841,6 @@
                 "title": "MSFT 對 HKD：Microsoft (Securitize Tokenized Stock) 以 Hong Kong Dollar 為單位時的匯率 - Coingecko",
                 "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRWNiVDlOdTlwdzVoZzRwUUV1QjFFNjg0clFlQ25INFJqUFhsN3Q1akg5Zm50T3JXcjVJcHBKX29ORFlyT0pUcGRhMW1BN0ZpMTJXS05FTk9TRG5xYTdaVHZma2Z5MUlUXzg1NElFVGktZ0pwSFZNaHpmMHhUQ3VuaEN4SVBibW1xdHNsMUM4MGRBNU52UFJqa2dsZXRFR2hYdkpNaHZtS2VHd2E4ZWc?oc=5",
                 "date": "Coingecko・Thu, 03 Dec 2026"
-              },
-              {
-                "title": "MSFT 微軟 - Snowflake stock soars on solid Q3 revenue, expanded Microsoft deal - 股市爆料同學會 - CMoney",
-                "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1RV2x5V1lkODloQWgzdkhURUlvakJXSUNGcUVCSVBHMWtQVjhCUkhxVTNvbGpFVjlpVzA0ZGlaeGkwU1BwQkNJd1RJNE9IYUNDWUppQ1hBNHI?oc=5",
-                "date": "CMoney・Wed, 02 Dec 2026"
               }
             ],
             "bearish": [
@@ -53035,7 +53047,7 @@
         },
         {
           "date": "2026-02-10",
-          "close": 1863.41
+          "close": 1863.42
         },
         {
           "date": "2026-02-11",
@@ -53866,9 +53878,9 @@
             "date": "證交所/櫃買中心 OpenAPI"
           },
           {
-            "title": "🔗 檢視「2330 台積電 (2330.TW)」Google 新聞最新報導",
-            "url": "https://news.google.com/search?q=2330%20%E5%8F%B0%E7%A9%8D%E9%9B%BB&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-            "date": "Google News"
+            "title": "台積電(2330) 個股概覽 | 個股 - 股市 - CMoney",
+            "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5SVkxvYUp1Tnk1ZXpiVjE5NnVGN01xajlQOE9obFZzT1hRLTV3OV94MWxlQWpwNkRQenlmVUJXb1ZScEtlc2xUYWs4WjNnRHhpNzlJ?oc=5",
+            "date": "CMoney・Mon, 07 Dec 2026"
           }
         ],
         "bearish": [
@@ -53910,9 +53922,24 @@
             "label": "📰 產業與個股新聞時事 (附來源連結)",
             "bullish": [
               {
-                "title": "🔗 檢視「2330 台積電 (2330.TW)」Google 新聞最新報導",
-                "url": "https://news.google.com/search?q=2330%20%E5%8F%B0%E7%A9%8D%E9%9B%BB&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-                "date": "Google News"
+                "title": "台積電(2330) 個股概覽 | 個股 - 股市 - CMoney",
+                "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5SVkxvYUp1Tnk1ZXpiVjE5NnVGN01xajlQOE9obFZzT1hRLTV3OV94MWxlQWpwNkRQenlmVUJXb1ZScEtlc2xUYWs4WjNnRHhpNzlJ?oc=5",
+                "date": "CMoney・Mon, 07 Dec 2026"
+              },
+              {
+                "title": "【即時新聞】盤中零股新制上路首日，台積電(2330)成交量達98萬股擠進前十！ - CMoney投資網誌",
+                "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOUFWeG1HWVh5Q0xZNU1TRk4wWXBPXzdZckVxQjNHeldmRThqZWI5RVF0VEdUVUxra3ltWlpZUTFla2xVVWVacnNvdGtuN3Rsc1plZV9jelFqMXpUdkNxMFItRFhwV1ZqQzA5VHdCS1owTkY5LUlqS2JYSFl1OWkwYUxRTHF4MTdGWTRRdGZKZXo?oc=5",
+                "date": "CMoney投資網誌・Mon, 07 Dec 2026"
+              },
+              {
+                "title": "台積電「山頂」好冷！2000元之上套牢83萬人 3.7萬人下車不等了 - Yahoo股市",
+                "url": "https://news.google.com/rss/articles/CBMihwNBVV95cUxNMzAyTF9jcVJ2bUR2SGpWWTVuU2xZUXRSdENlUF9qbGZaNUpvbGZPcmNhMUx1RjdFOFhzamtoRzIwNUVvcVNzN1BHQ0h4RWR5Z2hfcHBDM0NvY1pmVVVaU1lhVG9YbVpyZ01rTXdkdHBiVG5TcFZpTmpzdjc0WGZicWVYOE5tcFdFNjlHM3RTNkVHWllOS2hINDEzRGpNN2FnT1p2S19MSUZKbG1ybTI1WG1SSk5maXNsZDV0SjVqUjlic2QtQ2t1Mi1iRWRvYnJZSEMyei13WHFVQW5odTlVV2d4bWZjak9LTEYwWWwwSFozekpUdHBxSWE0Z29xQzRoVGVqdHU4UWRHNUJTY2NISHJseUE3N0kzNHZKVV8xYmFOaEpTdzJZcWRuR3NyR2tYTnYzV2QtemlzM2J1Vy05TENSMzh0TzJ3M2lVaHpEQ3JIekVfTWJDTmgzZjZ5ZkNPUXF3NVVES2tvOVZ4MnRIeFJHUm1vd3RmM1JGa0RvM0M5OERRdkJV?oc=5",
+                "date": "Yahoo股市・Mon, 07 Dec 2026"
+              },
+              {
+                "title": "2330 台積電 - 零股新制上路！台積電、0050最熱門凱基證券APP 助掌握盤中熱點- 股市爆料同學會 - CMoney",
+                "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9wTklacjliaXYwVF9Ma2k3S2JKOElvSzkwSWx2X3BmNTRBSTMzdjg0NUU0SDF5Zy1KSDdvMWZzNU41VVoxbV9PT1JvZ0JyY2IwV0xUSW9iaG0?oc=5",
+                "date": "CMoney・Mon, 07 Dec 2026"
               }
             ],
             "bearish": [
@@ -56042,9 +56069,9 @@
             "date": "證交所/櫃買中心 OpenAPI"
           },
           {
-            "title": "台達電（2308）做什麼？從電源零件到 AI 機房供電與液冷的電力電子廠 - 口袋證券",
-            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9tYnV2N1prbXhtSFQyc2xVUXZBRHhGMG4xSm9Qd2dOc1ZxTmhNMVZEYmFrNVVFMXhULVY4NzdDbTFQWVpLb1NGd3paRFdYTl9Nb2dHTHlR?oc=5",
-            "date": "口袋證券・Thu, 03 Dec 2026"
+            "title": "🔗 檢視「2308 台達電 (2308.TW)」Google 新聞最新報導",
+            "url": "https://news.google.com/search?q=2308%20%E5%8F%B0%E9%81%94%E9%9B%BB&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+            "date": "Google News"
           }
         ],
         "bearish": [
@@ -56054,9 +56081,9 @@
             "date": "MOPS 財務報表 / TradingView"
           },
           {
-            "title": "台達電（2308）做什麼？營收創歷史新高，股價卻重挫跌停？從電源龍頭到 AI 資料中心佈局一次看｜股市話題 - 永豐金證券",
-            "url": "https://news.google.com/rss/articles/CBMi5ARBVV95cUxQOUQ3M19oTVZQV1FGdl9JdFRCcFgweGYtcjQ2bUI4akQwNVpYdTRjR3BMOV9ZTlAyaHFEVTl2RV9RUVdsMFN1XzFwVHZHdUtHczJzdk5UWmJHX1dyWXV2YUV6My0zdjNxcU1YVkM4NnFZX1MyVkpPNzVjb216WVBFSTYtc3BvOG1oVURVTDMyd290dzg2ZXljYlFUdHpnTExCd0hiNXlPRXUyZ2F5eGVaSkl2c3Z0d240d096X0JPWGRBOEpUM0UyblBRbUFIeE1pYUJVSXg5MWxGY2F2RFlMVFdMSFhjNXVGZVZZdG9meENCR0daaVdJTXhSZG5oWVozRTVaQWRwUmZTakF0LWxBNC03ZU9iQlhrMmF6cWxjXzViRHY5cnk1YWtJSktKeTJ5THFrcmc5VWEwLURXN0dOeE9haXFvbERoTy0xZHFabUplWUY4cXJkOUExaXJibEVqejBQbE1mX3dzalJQdHFlbm51b00teHJWWC13WUNVNk10Y00yS2MyeXNjMDNlUXlJLUFGVFdUWUt5ZFFQUjg0YW5hMGowMGtrcVo1TUZzWlZJNHJMOHBrcVBKSk9DV2ZZZkt6XzBTRng4dXNNUk9hVnFwSGExUjUxVHB0dWpPMTIwMndBeV85czFFdlNGYlBReDZtTWlnakZpV1cxWTFNLWJyTnZGbFBDd1pJRFhsMk9PT2NOTUxoX083V1g0MExTTi1hakcyNmx1QURsSkNCSmNBUk41R0tOaHJGSl9RZXo0ejZIVVhXOWwzSVVraEpKb0I4R0JyLVZIeFFISjNnQ3dFYlA?oc=5",
-            "date": "永豐金證券・Mon, 07 Dec 2026"
+            "title": "🔗 檢視「2308 台達電 (2308.TW)」最新風險與法人籌碼報導",
+            "url": "https://news.google.com/search?q=2308%20%E5%8F%B0%E9%81%94%E9%9B%BB&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+            "date": "Google News"
           }
         ],
         "categories": {
@@ -56086,26 +56113,16 @@
             "label": "📰 產業與個股新聞時事 (附來源連結)",
             "bullish": [
               {
-                "title": "台達電（2308）做什麼？從電源零件到 AI 機房供電與液冷的電力電子廠 - 口袋證券",
-                "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9tYnV2N1prbXhtSFQyc2xVUXZBRHhGMG4xSm9Qd2dOc1ZxTmhNMVZEYmFrNVVFMXhULVY4NzdDbTFQWVpLb1NGd3paRFdYTl9Nb2dHTHlR?oc=5",
-                "date": "口袋證券・Thu, 03 Dec 2026"
-              },
-              {
-                "title": "台達電發重訊！子公司斥3.7億 向中達電子江蘇購買設備 - 東森新聞",
-                "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9sTkkwSDhxaUN1dnVoQXZwVGpmRTNsay01bXdwVC1ucHpMVHI0aERsLWpySEUxOG1talN4SGJ1LWI2b0RMTXNQbUZacE92VFIyRzJlb1Vvdw?oc=5",
-                "date": "東森新聞・Mon, 07 Dec 2026"
-              },
-              {
-                "title": "台達電 (2308) 本公司代子公司台達電子(重慶)有限公司公告向關係人取得供營業使用之設備 - GeneOnline",
-                "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPcVVQYU9idXhvUlRRXzVBNURyaENxdkdrWENyVU5Vb0t3dG11LW1zbGtQTmppV1NoRVR0SndyNmszT0hwQnUxbWVXOFBsbEZ2MGZqVUVUQWhFT0J4RXhjSm5sSzAtZWhzZV93dFFQSm9ZcXl2Z25UREFuQUJ3MjNFaVdJN2dVZFFsY013OUFoWGFBN21IVlNudktRR0FSdGZSdTI2N3ktZXdXYXREUHZ1TkFpazEtTzRuUTNjd3JmcDIzOTdzN2VFLU56ZHNvd0E0c1lvZFlqN281b2FWV2xvOHdqTC1ncm1YaEoyaHFkZk9KQkJwcE9ZS0g5Q3Z5OVFpWWQ2aDJRd0NZN1E5Q2VnaFQ3NzRWa2o2TDFsbWRyS1JuTDUyb3Jyc0dlVWlBNl9iOUdua0l0NHA?oc=5",
-                "date": "GeneOnline・Mon, 07 Dec 2026"
+                "title": "🔗 檢視「2308 台達電 (2308.TW)」Google 新聞最新報導",
+                "url": "https://news.google.com/search?q=2308%20%E5%8F%B0%E9%81%94%E9%9B%BB&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+                "date": "Google News"
               }
             ],
             "bearish": [
               {
-                "title": "台達電（2308）做什麼？營收創歷史新高，股價卻重挫跌停？從電源龍頭到 AI 資料中心佈局一次看｜股市話題 - 永豐金證券",
-                "url": "https://news.google.com/rss/articles/CBMi5ARBVV95cUxQOUQ3M19oTVZQV1FGdl9JdFRCcFgweGYtcjQ2bUI4akQwNVpYdTRjR3BMOV9ZTlAyaHFEVTl2RV9RUVdsMFN1XzFwVHZHdUtHczJzdk5UWmJHX1dyWXV2YUV6My0zdjNxcU1YVkM4NnFZX1MyVkpPNzVjb216WVBFSTYtc3BvOG1oVURVTDMyd290dzg2ZXljYlFUdHpnTExCd0hiNXlPRXUyZ2F5eGVaSkl2c3Z0d240d096X0JPWGRBOEpUM0UyblBRbUFIeE1pYUJVSXg5MWxGY2F2RFlMVFdMSFhjNXVGZVZZdG9meENCR0daaVdJTXhSZG5oWVozRTVaQWRwUmZTakF0LWxBNC03ZU9iQlhrMmF6cWxjXzViRHY5cnk1YWtJSktKeTJ5THFrcmc5VWEwLURXN0dOeE9haXFvbERoTy0xZHFabUplWUY4cXJkOUExaXJibEVqejBQbE1mX3dzalJQdHFlbm51b00teHJWWC13WUNVNk10Y00yS2MyeXNjMDNlUXlJLUFGVFdUWUt5ZFFQUjg0YW5hMGowMGtrcVo1TUZzWlZJNHJMOHBrcVBKSk9DV2ZZZkt6XzBTRng4dXNNUk9hVnFwSGExUjUxVHB0dWpPMTIwMndBeV85czFFdlNGYlBReDZtTWlnakZpV1cxWTFNLWJyTnZGbFBDd1pJRFhsMk9PT2NOTUxoX083V1g0MExTTi1hakcyNmx1QURsSkNCSmNBUk41R0tOaHJGSl9RZXo0ejZIVVhXOWwzSVVraEpKb0I4R0JyLVZIeFFISjNnQ3dFYlA?oc=5",
-                "date": "永豐金證券・Mon, 07 Dec 2026"
+                "title": "🔗 檢視「2308 台達電 (2308.TW)」最新風險與法人籌碼報導",
+                "url": "https://news.google.com/search?q=2308%20%E5%8F%B0%E9%81%94%E9%9B%BB&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+                "date": "Google News"
               }
             ]
           }
@@ -57184,6 +57201,11 @@
                 "date": "CMoney・Mon, 07 Dec 2026"
               },
               {
+                "title": "△個股：鴻海(2317)11月、前11月營收同創同期高，第四季AI動能續強 - 富聯網",
+                "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTnNiMERkT0JxZnNQUmVqTlI0NUFlSDRSSkZOMG5obVZHRjhoY1BQM2d3d0RNNTZvdkNzeXRYcGJRVkpWRmdVWlR6azVUSTVlYmR5Wno1YWgzZmhyRTUxZWNfZVp1OU9mT2tIbVZDNkt5Rnhya05DNEhwcE9jSlJHdmhYcGlrX0s4?oc=5",
+                "date": "富聯網・Mon, 07 Dec 2026"
+              },
+              {
                 "title": "鴻海（2317）做什麼？從手機組裝到 AI 伺服器機櫃的電子代工服務商 - 口袋證券",
                 "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBIbnBkNlh2YTQ3LWpUT0lFZ0M3ejdoQW9JMllIbDRWOGVUanc0eEU5WWZpeXo0OXoxZmhpSWNXdWNLM1JnZXBIeFU5d1lQcnBlZHZFLVNB?oc=5",
                 "date": "口袋證券・Tue, 01 Dec 2026"
@@ -57192,11 +57214,6 @@
                 "title": "鴻海今年營收已衝破10兆元 AI拉貨動能持續強勁 - 自由時報",
                 "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBUYnN1eV9JRGtwZVVsTW1FRVRtLXJOMlAzVHNRU0Q3YmJNZmtubHJCaHJPTmozN2pjWlVnOGNsU2dHc21QSWRESXlObVBfS2FwSUgwTDR1MUU?oc=5",
                 "date": "自由時報・Sat, 05 Dec 2026"
-              },
-              {
-                "title": "△個股：鴻海(2317)11月、前11月營收同創同期高，第四季AI動能續強 - 富聯網",
-                "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTnNiMERkT0JxZnNQUmVqTlI0NUFlSDRSSkZOMG5obVZHRjhoY1BQM2d3d0RNNTZvdkNzeXRYcGJRVkpWRmdVWlR6azVUSTVlYmR5Wno1YWgzZmhyRTUxZWNfZVp1OU9mT2tIbVZDNkt5Rnhya05DNEhwcE9jSlJHdmhYcGlrX0s4?oc=5",
-                "date": "富聯網・Mon, 07 Dec 2026"
               }
             ],
             "bearish": [
@@ -58322,9 +58339,9 @@
       "change_pct": -5.07,
       "market_cap": 0,
       "ext_session": {
-        "price": 38724.0,
-        "change": -187.0,
-        "change_pct": -0.48,
+        "price": 38624.0,
+        "change": -287.0,
+        "change_pct": -0.74,
         "label": "夜盤"
       },
       "intraday": [],
@@ -58352,10 +58369,10 @@
       "name": "小S&P期貨",
       "asset_type": "futures",
       "future_group": "us_index_futures",
-      "price": 7276.0,
+      "price": 7266.5,
       "prev_close": 7305.0,
-      "change": -29.0,
-      "change_pct": -0.4,
+      "change": -38.5,
+      "change_pct": -0.53,
       "market_cap": 0,
       "ext_session": {
         "price": 7305.0,
@@ -59367,7 +59384,7 @@
         },
         {
           "date": "2026-12-07",
-          "close": 7276.75
+          "close": 7267.0
         }
       ],
       "fundamentals": {
@@ -59388,10 +59405,10 @@
       "name": "小納斯達克期貨",
       "asset_type": "futures",
       "future_group": "us_index_futures",
-      "price": 26655.5,
+      "price": 26594.25,
       "prev_close": 26937.75,
-      "change": -282.25,
-      "change_pct": -1.05,
+      "change": -343.5,
+      "change_pct": -1.28,
       "market_cap": 0,
       "ext_session": {
         "price": 26937.75,
@@ -60403,7 +60420,7 @@
         },
         {
           "date": "2026-12-07",
-          "close": 26659.5
+          "close": 26599.75
         }
       ],
       "fundamentals": {
@@ -60424,10 +60441,10 @@
       "name": "小道瓊期貨",
       "asset_type": "futures",
       "future_group": "us_index_futures",
-      "price": 50802.0,
+      "price": 50784.0,
       "prev_close": 50809.0,
-      "change": -7.0,
-      "change_pct": -0.01,
+      "change": -25.0,
+      "change_pct": -0.05,
       "market_cap": 0,
       "ext_session": {
         "price": 50809.0,
@@ -61439,7 +61456,7 @@
         },
         {
           "date": "2026-12-07",
-          "close": 50808.0
+          "close": 50784.0
         }
       ],
       "fundamentals": {
@@ -61460,10 +61477,10 @@
       "name": "黃金期貨",
       "asset_type": "futures",
       "future_group": "metals_futures",
-      "price": 3783.8,
+      "price": 3787.4,
       "prev_close": 3783.3,
-      "change": 0.5,
-      "change_pct": 0.01,
+      "change": 4.1,
+      "change_pct": 0.11,
       "market_cap": 0,
       "ext_session": {
         "price": 3783.3,
@@ -62475,7 +62492,7 @@
         },
         {
           "date": "2026-12-07",
-          "close": 3784.8
+          "close": 3787.0
         }
       ],
       "fundamentals": {
@@ -62496,10 +62513,10 @@
       "name": "白銀期貨",
       "asset_type": "futures",
       "future_group": "metals_futures",
-      "price": 45.27,
+      "price": 45.37,
       "prev_close": 46.12,
-      "change": -0.86,
-      "change_pct": -1.86,
+      "change": -0.76,
+      "change_pct": -1.64,
       "market_cap": 0,
       "ext_session": {
         "price": 46.12,
@@ -63511,7 +63528,7 @@
         },
         {
           "date": "2026-12-07",
-          "close": 45.29
+          "close": 45.35
         }
       ],
       "fundamentals": {
@@ -63534,8 +63551,8 @@
       "future_group": "metals_futures",
       "price": 5.57,
       "prev_close": 5.66,
-      "change": -0.09,
-      "change_pct": -1.56,
+      "change": -0.08,
+      "change_pct": -1.49,
       "market_cap": 0,
       "ext_session": {
         "price": 5.66,
@@ -64568,10 +64585,10 @@
       "name": "鈀金期貨",
       "asset_type": "futures",
       "future_group": "metals_futures",
-      "price": 957.5,
+      "price": 965.5,
       "prev_close": 967.0,
-      "change": -9.5,
-      "change_pct": -0.98,
+      "change": -1.5,
+      "change_pct": -0.16,
       "market_cap": 0,
       "ext_session": {
         "price": 967.0,
@@ -65583,7 +65600,7 @@
         },
         {
           "date": "2026-12-07",
-          "close": 958.0
+          "close": 965.5
         }
       ],
       "fundamentals": {
@@ -65604,10 +65621,10 @@
       "name": "布蘭特原油期貨",
       "asset_type": "futures",
       "future_group": "energy_futures",
-      "price": 92.05,
+      "price": 92.27,
       "prev_close": 91.63,
-      "change": 0.42,
-      "change_pct": 0.46,
+      "change": 0.64,
+      "change_pct": 0.7,
       "market_cap": 0,
       "ext_session": {
         "price": 91.63,
@@ -66619,7 +66636,7 @@
         },
         {
           "date": "2026-12-07",
-          "close": 92.07
+          "close": 92.25
         }
       ],
       "fundamentals": {
@@ -66640,10 +66657,10 @@
       "name": "WTI 原油期貨",
       "asset_type": "futures",
       "future_group": "energy_futures",
-      "price": 83.21,
+      "price": 83.42,
       "prev_close": 83.15,
-      "change": 0.06,
-      "change_pct": 0.07,
+      "change": 0.27,
+      "change_pct": 0.32,
       "market_cap": 0,
       "ext_session": {
         "price": 83.15,
@@ -67655,7 +67672,7 @@
         },
         {
           "date": "2026-12-07",
-          "close": 83.24
+          "close": 83.42
         }
       ],
       "fundamentals": {
@@ -67676,15 +67693,15 @@
       "name": "黃豆期貨 (CBOT)",
       "asset_type": "futures",
       "future_group": "agri_futures",
-      "price": 1253.5,
+      "price": 1253.0,
       "prev_close": 1258.0,
-      "change": -4.5,
-      "change_pct": -0.36,
+      "change": -5.0,
+      "change_pct": -0.4,
       "market_cap": 0,
       "ext_session": {
-        "price": 1254.0,
-        "change": -5.0,
-        "change_pct": -0.4,
+        "price": 1253.5,
+        "change": -5.5,
+        "change_pct": -0.44,
         "label": "芝商所 ZSH7"
       },
       "intraday": [],
@@ -68691,7 +68708,7 @@
         },
         {
           "date": "2026-12-07",
-          "close": 1253.5
+          "close": 1253.0
         }
       ],
       "fundamentals": {
@@ -69754,9 +69771,9 @@
       "change_pct": 0.34,
       "market_cap": 0,
       "ext_session": {
-        "price": 460.25,
-        "change": 0.0,
-        "change_pct": 0.0,
+        "price": 460.75,
+        "change": 0.5,
+        "change_pct": 0.11,
         "label": "芝商所 ZCH7"
       },
       "intraday": [],
@@ -70763,7 +70780,7 @@
         },
         {
           "date": "2026-12-07",
-          "close": 460.25
+          "close": 460.75
         }
       ],
       "fundamentals": {
@@ -70784,10 +70801,10 @@
       "name": "比特幣 (BTC)",
       "asset_type": "futures",
       "future_group": "crypto_assets",
-      "price": 46647.83,
+      "price": 46567.33,
       "prev_close": 46408.95,
-      "change": 238.88,
-      "change_pct": 0.51,
+      "change": 158.38,
+      "change_pct": 0.34,
       "market_cap": 0,
       "ext_session": null,
       "intraday": [],
@@ -72254,7 +72271,7 @@
         },
         {
           "date": "2026-12-07",
-          "close": 46568.36
+          "close": 46600.0
         }
       ],
       "fundamentals": {
@@ -72275,10 +72292,10 @@
       "name": "以太幣 (ETH)",
       "asset_type": "futures",
       "future_group": "crypto_assets",
-      "price": 1460.61,
+      "price": 1453.44,
       "prev_close": 1431.27,
-      "change": 29.34,
-      "change_pct": 2.05,
+      "change": 22.17,
+      "change_pct": 1.55,
       "market_cap": 0,
       "ext_session": null,
       "intraday": [],
@@ -73745,7 +73762,7 @@
         },
         {
           "date": "2026-12-07",
-          "close": 1459.02
+          "close": 1454.28
         }
       ],
       "fundamentals": {
@@ -74057,7 +74074,7 @@
                 },
                 {
                   "date": "2026-02-10",
-                  "close": 1863.41
+                  "close": 1863.42
                 },
                 {
                   "date": "2026-02-11",
@@ -74888,9 +74905,9 @@
                     "date": "證交所/櫃買中心 OpenAPI"
                   },
                   {
-                    "title": "🔗 檢視「2330 台積電 (2330.TW)」Google 新聞最新報導",
-                    "url": "https://news.google.com/search?q=2330%20%E5%8F%B0%E7%A9%8D%E9%9B%BB&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-                    "date": "Google News"
+                    "title": "台積電(2330) 個股概覽 | 個股 - 股市 - CMoney",
+                    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5SVkxvYUp1Tnk1ZXpiVjE5NnVGN01xajlQOE9obFZzT1hRLTV3OV94MWxlQWpwNkRQenlmVUJXb1ZScEtlc2xUYWs4WjNnRHhpNzlJ?oc=5",
+                    "date": "CMoney・Mon, 07 Dec 2026"
                   }
                 ],
                 "bearish": [
@@ -74932,9 +74949,24 @@
                     "label": "📰 產業與個股新聞時事 (附來源連結)",
                     "bullish": [
                       {
-                        "title": "🔗 檢視「2330 台積電 (2330.TW)」Google 新聞最新報導",
-                        "url": "https://news.google.com/search?q=2330%20%E5%8F%B0%E7%A9%8D%E9%9B%BB&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-                        "date": "Google News"
+                        "title": "台積電(2330) 個股概覽 | 個股 - 股市 - CMoney",
+                        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5SVkxvYUp1Tnk1ZXpiVjE5NnVGN01xajlQOE9obFZzT1hRLTV3OV94MWxlQWpwNkRQenlmVUJXb1ZScEtlc2xUYWs4WjNnRHhpNzlJ?oc=5",
+                        "date": "CMoney・Mon, 07 Dec 2026"
+                      },
+                      {
+                        "title": "【即時新聞】盤中零股新制上路首日，台積電(2330)成交量達98萬股擠進前十！ - CMoney投資網誌",
+                        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOUFWeG1HWVh5Q0xZNU1TRk4wWXBPXzdZckVxQjNHeldmRThqZWI5RVF0VEdUVUxra3ltWlpZUTFla2xVVWVacnNvdGtuN3Rsc1plZV9jelFqMXpUdkNxMFItRFhwV1ZqQzA5VHdCS1owTkY5LUlqS2JYSFl1OWkwYUxRTHF4MTdGWTRRdGZKZXo?oc=5",
+                        "date": "CMoney投資網誌・Mon, 07 Dec 2026"
+                      },
+                      {
+                        "title": "台積電「山頂」好冷！2000元之上套牢83萬人 3.7萬人下車不等了 - Yahoo股市",
+                        "url": "https://news.google.com/rss/articles/CBMihwNBVV95cUxNMzAyTF9jcVJ2bUR2SGpWWTVuU2xZUXRSdENlUF9qbGZaNUpvbGZPcmNhMUx1RjdFOFhzamtoRzIwNUVvcVNzN1BHQ0h4RWR5Z2hfcHBDM0NvY1pmVVVaU1lhVG9YbVpyZ01rTXdkdHBiVG5TcFZpTmpzdjc0WGZicWVYOE5tcFdFNjlHM3RTNkVHWllOS2hINDEzRGpNN2FnT1p2S19MSUZKbG1ybTI1WG1SSk5maXNsZDV0SjVqUjlic2QtQ2t1Mi1iRWRvYnJZSEMyei13WHFVQW5odTlVV2d4bWZjak9LTEYwWWwwSFozekpUdHBxSWE0Z29xQzRoVGVqdHU4UWRHNUJTY2NISHJseUE3N0kzNHZKVV8xYmFOaEpTdzJZcWRuR3NyR2tYTnYzV2QtemlzM2J1Vy05TENSMzh0TzJ3M2lVaHpEQ3JIekVfTWJDTmgzZjZ5ZkNPUXF3NVVES2tvOVZ4MnRIeFJHUm1vd3RmM1JGa0RvM0M5OERRdkJV?oc=5",
+                        "date": "Yahoo股市・Mon, 07 Dec 2026"
+                      },
+                      {
+                        "title": "2330 台積電 - 零股新制上路！台積電、0050最熱門凱基證券APP 助掌握盤中熱點- 股市爆料同學會 - CMoney",
+                        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9wTklacjliaXYwVF9Ma2k3S2JKOElvSzkwSWx2X3BmNTRBSTMzdjg0NUU0SDF5Zy1KSDdvMWZzNU41VVoxbV9PT1JvZ0JyY2IwV0xUSW9iaG0?oc=5",
+                        "date": "CMoney・Mon, 07 Dec 2026"
                       }
                     ],
                     "bearish": [
@@ -78211,6 +78243,11 @@
                         "date": "CMoney・Mon, 07 Dec 2026"
                       },
                       {
+                        "title": "△個股：鴻海(2317)11月、前11月營收同創同期高，第四季AI動能續強 - 富聯網",
+                        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTnNiMERkT0JxZnNQUmVqTlI0NUFlSDRSSkZOMG5obVZHRjhoY1BQM2d3d0RNNTZvdkNzeXRYcGJRVkpWRmdVWlR6azVUSTVlYmR5Wno1YWgzZmhyRTUxZWNfZVp1OU9mT2tIbVZDNkt5Rnhya05DNEhwcE9jSlJHdmhYcGlrX0s4?oc=5",
+                        "date": "富聯網・Mon, 07 Dec 2026"
+                      },
+                      {
                         "title": "鴻海（2317）做什麼？從手機組裝到 AI 伺服器機櫃的電子代工服務商 - 口袋證券",
                         "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBIbnBkNlh2YTQ3LWpUT0lFZ0M3ejdoQW9JMllIbDRWOGVUanc0eEU5WWZpeXo0OXoxZmhpSWNXdWNLM1JnZXBIeFU5d1lQcnBlZHZFLVNB?oc=5",
                         "date": "口袋證券・Tue, 01 Dec 2026"
@@ -78219,11 +78256,6 @@
                         "title": "鴻海今年營收已衝破10兆元 AI拉貨動能持續強勁 - 自由時報",
                         "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBUYnN1eV9JRGtwZVVsTW1FRVRtLXJOMlAzVHNRU0Q3YmJNZmtubHJCaHJPTmozN2pjWlVnOGNsU2dHc21QSWRESXlObVBfS2FwSUgwTDR1MUU?oc=5",
                         "date": "自由時報・Sat, 05 Dec 2026"
-                      },
-                      {
-                        "title": "△個股：鴻海(2317)11月、前11月營收同創同期高，第四季AI動能續強 - 富聯網",
-                        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTnNiMERkT0JxZnNQUmVqTlI0NUFlSDRSSkZOMG5obVZHRjhoY1BQM2d3d0RNNTZvdkNzeXRYcGJRVkpWRmdVWlR6azVUSTVlYmR5Wno1YWgzZmhyRTUxZWNfZVp1OU9mT2tIbVZDNkt5Rnhya05DNEhwcE9jSlJHdmhYcGlrX0s4?oc=5",
-                        "date": "富聯網・Mon, 07 Dec 2026"
                       }
                     ],
                     "bearish": [
@@ -79260,9 +79292,9 @@
                     "date": "證交所/櫃買中心 OpenAPI"
                   },
                   {
-                    "title": "台達電（2308）做什麼？從電源零件到 AI 機房供電與液冷的電力電子廠 - 口袋證券",
-                    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9tYnV2N1prbXhtSFQyc2xVUXZBRHhGMG4xSm9Qd2dOc1ZxTmhNMVZEYmFrNVVFMXhULVY4NzdDbTFQWVpLb1NGd3paRFdYTl9Nb2dHTHlR?oc=5",
-                    "date": "口袋證券・Thu, 03 Dec 2026"
+                    "title": "🔗 檢視「2308 台達電 (2308.TW)」Google 新聞最新報導",
+                    "url": "https://news.google.com/search?q=2308%20%E5%8F%B0%E9%81%94%E9%9B%BB&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+                    "date": "Google News"
                   }
                 ],
                 "bearish": [
@@ -79272,9 +79304,9 @@
                     "date": "MOPS 財務報表 / TradingView"
                   },
                   {
-                    "title": "台達電（2308）做什麼？營收創歷史新高，股價卻重挫跌停？從電源龍頭到 AI 資料中心佈局一次看｜股市話題 - 永豐金證券",
-                    "url": "https://news.google.com/rss/articles/CBMi5ARBVV95cUxQOUQ3M19oTVZQV1FGdl9JdFRCcFgweGYtcjQ2bUI4akQwNVpYdTRjR3BMOV9ZTlAyaHFEVTl2RV9RUVdsMFN1XzFwVHZHdUtHczJzdk5UWmJHX1dyWXV2YUV6My0zdjNxcU1YVkM4NnFZX1MyVkpPNzVjb216WVBFSTYtc3BvOG1oVURVTDMyd290dzg2ZXljYlFUdHpnTExCd0hiNXlPRXUyZ2F5eGVaSkl2c3Z0d240d096X0JPWGRBOEpUM0UyblBRbUFIeE1pYUJVSXg5MWxGY2F2RFlMVFdMSFhjNXVGZVZZdG9meENCR0daaVdJTXhSZG5oWVozRTVaQWRwUmZTakF0LWxBNC03ZU9iQlhrMmF6cWxjXzViRHY5cnk1YWtJSktKeTJ5THFrcmc5VWEwLURXN0dOeE9haXFvbERoTy0xZHFabUplWUY4cXJkOUExaXJibEVqejBQbE1mX3dzalJQdHFlbm51b00teHJWWC13WUNVNk10Y00yS2MyeXNjMDNlUXlJLUFGVFdUWUt5ZFFQUjg0YW5hMGowMGtrcVo1TUZzWlZJNHJMOHBrcVBKSk9DV2ZZZkt6XzBTRng4dXNNUk9hVnFwSGExUjUxVHB0dWpPMTIwMndBeV85czFFdlNGYlBReDZtTWlnakZpV1cxWTFNLWJyTnZGbFBDd1pJRFhsMk9PT2NOTUxoX083V1g0MExTTi1hakcyNmx1QURsSkNCSmNBUk41R0tOaHJGSl9RZXo0ejZIVVhXOWwzSVVraEpKb0I4R0JyLVZIeFFISjNnQ3dFYlA?oc=5",
-                    "date": "永豐金證券・Mon, 07 Dec 2026"
+                    "title": "🔗 檢視「2308 台達電 (2308.TW)」最新風險與法人籌碼報導",
+                    "url": "https://news.google.com/search?q=2308%20%E5%8F%B0%E9%81%94%E9%9B%BB&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+                    "date": "Google News"
                   }
                 ],
                 "categories": {
@@ -79304,26 +79336,16 @@
                     "label": "📰 產業與個股新聞時事 (附來源連結)",
                     "bullish": [
                       {
-                        "title": "台達電（2308）做什麼？從電源零件到 AI 機房供電與液冷的電力電子廠 - 口袋證券",
-                        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9tYnV2N1prbXhtSFQyc2xVUXZBRHhGMG4xSm9Qd2dOc1ZxTmhNMVZEYmFrNVVFMXhULVY4NzdDbTFQWVpLb1NGd3paRFdYTl9Nb2dHTHlR?oc=5",
-                        "date": "口袋證券・Thu, 03 Dec 2026"
-                      },
-                      {
-                        "title": "台達電發重訊！子公司斥3.7億 向中達電子江蘇購買設備 - 東森新聞",
-                        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9sTkkwSDhxaUN1dnVoQXZwVGpmRTNsay01bXdwVC1ucHpMVHI0aERsLWpySEUxOG1talN4SGJ1LWI2b0RMTXNQbUZacE92VFIyRzJlb1Vvdw?oc=5",
-                        "date": "東森新聞・Mon, 07 Dec 2026"
-                      },
-                      {
-                        "title": "台達電 (2308) 本公司代子公司台達電子(重慶)有限公司公告向關係人取得供營業使用之設備 - GeneOnline",
-                        "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPcVVQYU9idXhvUlRRXzVBNURyaENxdkdrWENyVU5Vb0t3dG11LW1zbGtQTmppV1NoRVR0SndyNmszT0hwQnUxbWVXOFBsbEZ2MGZqVUVUQWhFT0J4RXhjSm5sSzAtZWhzZV93dFFQSm9ZcXl2Z25UREFuQUJ3MjNFaVdJN2dVZFFsY013OUFoWGFBN21IVlNudktRR0FSdGZSdTI2N3ktZXdXYXREUHZ1TkFpazEtTzRuUTNjd3JmcDIzOTdzN2VFLU56ZHNvd0E0c1lvZFlqN281b2FWV2xvOHdqTC1ncm1YaEoyaHFkZk9KQkJwcE9ZS0g5Q3Z5OVFpWWQ2aDJRd0NZN1E5Q2VnaFQ3NzRWa2o2TDFsbWRyS1JuTDUyb3Jyc0dlVWlBNl9iOUdua0l0NHA?oc=5",
-                        "date": "GeneOnline・Mon, 07 Dec 2026"
+                        "title": "🔗 檢視「2308 台達電 (2308.TW)」Google 新聞最新報導",
+                        "url": "https://news.google.com/search?q=2308%20%E5%8F%B0%E9%81%94%E9%9B%BB&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+                        "date": "Google News"
                       }
                     ],
                     "bearish": [
                       {
-                        "title": "台達電（2308）做什麼？營收創歷史新高，股價卻重挫跌停？從電源龍頭到 AI 資料中心佈局一次看｜股市話題 - 永豐金證券",
-                        "url": "https://news.google.com/rss/articles/CBMi5ARBVV95cUxQOUQ3M19oTVZQV1FGdl9JdFRCcFgweGYtcjQ2bUI4akQwNVpYdTRjR3BMOV9ZTlAyaHFEVTl2RV9RUVdsMFN1XzFwVHZHdUtHczJzdk5UWmJHX1dyWXV2YUV6My0zdjNxcU1YVkM4NnFZX1MyVkpPNzVjb216WVBFSTYtc3BvOG1oVURVTDMyd290dzg2ZXljYlFUdHpnTExCd0hiNXlPRXUyZ2F5eGVaSkl2c3Z0d240d096X0JPWGRBOEpUM0UyblBRbUFIeE1pYUJVSXg5MWxGY2F2RFlMVFdMSFhjNXVGZVZZdG9meENCR0daaVdJTXhSZG5oWVozRTVaQWRwUmZTakF0LWxBNC03ZU9iQlhrMmF6cWxjXzViRHY5cnk1YWtJSktKeTJ5THFrcmc5VWEwLURXN0dOeE9haXFvbERoTy0xZHFabUplWUY4cXJkOUExaXJibEVqejBQbE1mX3dzalJQdHFlbm51b00teHJWWC13WUNVNk10Y00yS2MyeXNjMDNlUXlJLUFGVFdUWUt5ZFFQUjg0YW5hMGowMGtrcVo1TUZzWlZJNHJMOHBrcVBKSk9DV2ZZZkt6XzBTRng4dXNNUk9hVnFwSGExUjUxVHB0dWpPMTIwMndBeV85czFFdlNGYlBReDZtTWlnakZpV1cxWTFNLWJyTnZGbFBDd1pJRFhsMk9PT2NOTUxoX083V1g0MExTTi1hakcyNmx1QURsSkNCSmNBUk41R0tOaHJGSl9RZXo0ejZIVVhXOWwzSVVraEpKb0I4R0JyLVZIeFFISjNnQ3dFYlA?oc=5",
-                        "date": "永豐金證券・Mon, 07 Dec 2026"
+                        "title": "🔗 檢視「2308 台達電 (2308.TW)」最新風險與法人籌碼報導",
+                        "url": "https://news.google.com/search?q=2308%20%E5%8F%B0%E9%81%94%E9%9B%BB&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+                        "date": "Google News"
                       }
                     ]
                   }
@@ -84854,9 +84876,9 @@
               "change_pct": -7.81,
               "market_cap": 3345320941162.0,
               "ext_session": {
-                "price": 131.14,
-                "change": -7.67,
-                "change_pct": -5.53,
+                "price": 131.2,
+                "change": -7.61,
+                "change_pct": -5.48,
                 "label": "盤前"
               },
               "intraday": [],
@@ -85291,7 +85313,7 @@
                 },
                 {
                   "date": "2026-05-12",
-                  "close": 219.93
+                  "close": 219.92
                 },
                 {
                   "date": "2026-05-13",
@@ -85939,6 +85961,11 @@
                         "title": "英偉達(NVDA)股價還會漲嗎？2026 下半年走勢預測與關鍵價位全解析 - Mitrade",
                         "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE01SWRHTFl0UThVa0RJbk9HMjJBTnVURzcwZUh3SHd6MFBKN2JoU3BreS1iU3RLYi1jS2dkdHljWEJDaUc0amE5SXhpdmN4cHZWN2dJby14U0hBeHB3Y3cxdWpEMktPY1k0YlR6b2pxTDFuS1VYRXRaM3RvQ21nSVk?oc=5",
                         "date": "Mitrade・Mon, 07 Dec 2026"
+                      },
+                      {
+                        "title": "ANT, SPCX, NVDA, GME, DASH: Why Retail Traders Couldn’t Take Their Eyes Off These Stocks Last Week - TradingView",
+                        "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNeWdEZFdqNWJXQ0F5WHB4ZUNwWVlZUFZfVmFDbGFseGZJem41M3F3UVhBdWRVd2ZwR1E5MVA0Q0NqWlJZZWRPei10TDVsMmNyOGxvbjVkYWJhclktVHlucXNFNUZsRFlRZ3NpV3NEclVYOUpaWTVCWmFJRVZrMmxfZ09GRG5jUlFreC1tQXk0d3RkdzJuLUtBRkR3T1ZYWlpmOVhRNHRyNVl0Z0F4RnBOUXp1RFl4bXNkb21JYmFMWHVCbjBWVmxJcXpwLTYtU2wyS2toR1M2bVBmZkhEby1EVWIzX0QyUV9qdG9XZi05QTFSc0N4SklpUVpoZlBvUlFTa0E?oc=5",
+                        "date": "TradingView・Mon, 07 Dec 2026"
                       }
                     ],
                     "bearish": [
@@ -85950,11 +85977,6 @@
                       {
                         "title": "【即時新聞】輝達(NVDA)延遲申報引爆賣壓，AI熱潮遇聯準會升息恐慌股價重挫近8% - CMoney投資網誌",
                         "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNd1VOQmxEaVlkbjNKLUU5bGNqSHQ4b01nR1ZzclVPbThaUFNLcVJNMVJSdzMxb2o5a0F6ODZpX2g1UEhsT0Etc0tFQzVGMEFiUUVCd2cyaTNuMG9nVGtsNTc5QUZodGRybFd5QV9ZYkoxcGVzNkNTUkpxb1RaTmVnT3puWVdJQ1FMN0xvSFJtM0U?oc=5",
-                        "date": "CMoney投資網誌・Mon, 07 Dec 2026"
-                      },
-                      {
-                        "title": "【即時新聞】輝達(NVDA)審查台灣晶片出貨引發AI擔憂，台積電(TSM)盤前下跌2% - CMoney投資網誌",
-                        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQ2RaV0UzOXNiVFlnamVqVF9nNmNwZ0dsMXdtRVhhTGRCTmFVMDFyWWJ2N3dERkM5MmJ5N0ZCdVlNQThyRldzd1NBNTQ0UjQ1aV9SOC1vYTAtTVItSEhKclpVZFI1YzNSd3lCeFFQa1hVc2JSSkZMT2pUV0haT0E2SXZISDRpcXktQmJiblZIN2Y?oc=5",
                         "date": "CMoney投資網誌・Mon, 07 Dec 2026"
                       }
                     ]
@@ -85974,9 +85996,9 @@
               "change_pct": -4.69,
               "market_cap": 1771166408633.0,
               "ext_session": {
-                "price": 346.03,
-                "change": -12.38,
-                "change_pct": -3.45,
+                "price": 345.25,
+                "change": -13.16,
+                "change_pct": -3.67,
                 "label": "盤前"
               },
               "intraday": [],
@@ -87100,9 +87122,9 @@
               "change_pct": -7.82,
               "market_cap": 1514099891267.0,
               "ext_session": {
-                "price": 310.6,
-                "change": -6.58,
-                "change_pct": -2.07,
+                "price": 310.3,
+                "change": -6.88,
+                "change_pct": -2.17,
                 "label": "盤前"
               },
               "intraday": [],
@@ -88210,9 +88232,9 @@
               "change_pct": -0.28,
               "market_cap": 5026245593085.0,
               "ext_session": {
-                "price": 347.15,
-                "change": 1.28,
-                "change_pct": 0.37,
+                "price": 346.97,
+                "change": 1.1,
+                "change_pct": 0.32,
                 "label": "盤前"
               },
               "intraday": [],
@@ -89302,9 +89324,9 @@
                         "date": "Bybit・Sun, 06 Dec 2026"
                       },
                       {
-                        "title": "知名科技多頭Ives稱英偉達(NVDA.US)國會審查“黑暗一天”後或換將，點名蘋果(AAPL.US)為“單一最佳買入” 作者智通財經 - Investing.com 香港 - 股市報價& 財經新聞",
-                        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5FcG41eTA1TVkzY2stR3NfNkxCWlE0NVRlMVF5cERBdmxZc08yZU85M3hrZ2p4Zkh0VzlrbFMyY2pHVm5xTnpQUVo3VUNubUhmQzNhU1IwRjZaSVotMDNnbVpFdjhaRkxfTUhoaWROLTk?oc=5",
-                        "date": "Investing.com 香港 - 股市報價& 財經新聞・Mon, 07 Dec 2026"
+                        "title": "Apple CDR (CAD Hedged)(AAPL) Stock Price Today | Quotes & News - Moomoo",
+                        "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPS0tXOFg0UUt4Ujc0LWYxeVNSaWxYMWQwZG01bkJ5R1JnNTJiZU8zanZIaUVMcXRsUTc1NWtBUVdWUVZtaVU4M3ZRTFpUdDl5bFM5QTNnRUpVaDhGM3A3XzJCNWhIMVNnRjRKM2xsamdadjNGSWRpUFJHM0d2cWxlZ2Zpb2lOeUVLWmotRGIzVXU1anZSOVBPVmxvMlZkekRBZ21kZEZvcnhLdVBtdDE1dXVIbVBKZmdkTGtoM3lvX3lFR2JoSE4yN1Rjc0xIcjYtSFJhaVFyMzh3bUNNNkstTmI3Z1R1dGRDdTg5NjRnUG4wMnB2a1RIN0FmbktrM2p2RFVHNTI4bXI1N2N0eFhPTVY3RVIwZk5ZZzlpNXZ5c1dCZl9rRUJPd0gzNUs?oc=5",
+                        "date": "Moomoo・Fri, 04 Dec 2026"
                       }
                     ],
                     "bearish": [
@@ -89330,9 +89352,9 @@
               "change_pct": -3.66,
               "market_cap": 3341787451172.0,
               "ext_session": {
-                "price": 451.89,
-                "change": 1.89,
-                "change_pct": 0.42,
+                "price": 452.19,
+                "change": 2.19,
+                "change_pct": 0.49,
                 "label": "盤前"
               },
               "intraday": [],
@@ -90373,9 +90395,9 @@
                     "date": "SEC Filings / Yahoo Finance (MSFT)"
                   },
                   {
-                    "title": "富國集團維持微軟(MSFT.US)買入評級，維持目標價750美元 - Moomoo",
-                    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNY085cDh1TncydGNTSEtvczdKWUJWUlp6alJTQTRLeU4xN1B4dkMzQ1M1SFYxRDJVbWhlZk1kUXp1cEJNdFByYlZjVVp4V19sMXdyYTFSTk0zM2YwajMwaEppMXZjc2ZWRWN5eVY2ZUVqeXJiSXhMMW1kNDFBRjU4bkliZEVUc1RLcUp0MHFGNTdXbHVSX0tkZTlRZzJsemI4MnU3eGZyZU5uOG11S2swLWdTemt6Z2VVWFA1Vw?oc=5",
-                    "date": "Moomoo・Mon, 07 Dec 2026"
+                    "title": "MSFT Suffers Worst Week In Over 6 Years: CEO Satya Nadella Pushes For Affordable AI - TradingView",
+                    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQTUpLVDJfc2JRRko5QUltMTZkeEFTSzgwaEpDUzZmX0EzTEJ5d0VfdXhKOEtKME5uSUQ4QlRyUTZDWUgxM3cydWFwTktBc210U1JCUll6czFtNGRtRVkyWjlhVTdIbEM4bHVVSWhFaXN4NXhTeks4UHU2Y3ZqUW9BbklPUEVQYVFsUGlFRU1PamVmWVBmbXNBcTMtRVlmQzVLbGNyQkNsZVV5RkN5bXhzT2RZc0NRZWxWeklDdi1FQkxQbUVTblFxUFJYaFhOdktrSkgxaURyMHRNQQ?oc=5",
+                    "date": "TradingView・Mon, 07 Dec 2026"
                   }
                 ],
                 "bearish": [
@@ -90412,6 +90434,11 @@
                     "label": "📰 產業與個股新聞時事 (附來源連結)",
                     "bullish": [
                       {
+                        "title": "MSFT Suffers Worst Week In Over 6 Years: CEO Satya Nadella Pushes For Affordable AI - TradingView",
+                        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQTUpLVDJfc2JRRko5QUltMTZkeEFTSzgwaEpDUzZmX0EzTEJ5d0VfdXhKOEtKME5uSUQ4QlRyUTZDWUgxM3cydWFwTktBc210U1JCUll6czFtNGRtRVkyWjlhVTdIbEM4bHVVSWhFaXN4NXhTeks4UHU2Y3ZqUW9BbklPUEVQYVFsUGlFRU1PamVmWVBmbXNBcTMtRVlmQzVLbGNyQkNsZVV5RkN5bXhzT2RZc0NRZWxWeklDdi1FQkxQbUVTblFxUFJYaFhOdktrSkgxaURyMHRNQQ?oc=5",
+                        "date": "TradingView・Mon, 07 Dec 2026"
+                      },
+                      {
                         "title": "富國集團維持微軟(MSFT.US)買入評級，維持目標價750美元 - Moomoo",
                         "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNY085cDh1TncydGNTSEtvczdKWUJWUlp6alJTQTRLeU4xN1B4dkMzQ1M1SFYxRDJVbWhlZk1kUXp1cEJNdFByYlZjVVp4V19sMXdyYTFSTk0zM2YwajMwaEppMXZjc2ZWRWN5eVY2ZUVqeXJiSXhMMW1kNDFBRjU4bkliZEVUc1RLcUp0MHFGNTdXbHVSX0tkZTlRZzJsemI4MnU3eGZyZU5uOG11S2swLWdTemt6Z2VVWFA1Vw?oc=5",
                         "date": "Moomoo・Mon, 07 Dec 2026"
@@ -90425,11 +90452,6 @@
                         "title": "MSFT 對 HKD：Microsoft (Securitize Tokenized Stock) 以 Hong Kong Dollar 為單位時的匯率 - Coingecko",
                         "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRWNiVDlOdTlwdzVoZzRwUUV1QjFFNjg0clFlQ25INFJqUFhsN3Q1akg5Zm50T3JXcjVJcHBKX29ORFlyT0pUcGRhMW1BN0ZpMTJXS05FTk9TRG5xYTdaVHZma2Z5MUlUXzg1NElFVGktZ0pwSFZNaHpmMHhUQ3VuaEN4SVBibW1xdHNsMUM4MGRBNU52UFJqa2dsZXRFR2hYdkpNaHZtS2VHd2E4ZWc?oc=5",
                         "date": "Coingecko・Thu, 03 Dec 2026"
-                      },
-                      {
-                        "title": "MSFT 微軟 - Snowflake stock soars on solid Q3 revenue, expanded Microsoft deal - 股市爆料同學會 - CMoney",
-                        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1RV2x5V1lkODloQWgzdkhURUlvakJXSUNGcUVCSVBHMWtQVjhCUkhxVTNvbGpFVjlpVzA0ZGlaeGkwU1BwQkNJd1RJNE9IYUNDWUppQ1hBNHI?oc=5",
-                        "date": "CMoney・Wed, 02 Dec 2026"
                       }
                     ],
                     "bearish": [
@@ -90455,9 +90477,9 @@
               "change_pct": -0.08,
               "market_cap": 3465530236688.0,
               "ext_session": {
-                "price": 288.63,
-                "change": 3.24,
-                "change_pct": 1.14,
+                "price": 288.24,
+                "change": 2.85,
+                "change_pct": 1.0,
                 "label": "盤前"
               },
               "intraday": [],
@@ -91580,9 +91602,9 @@
               "change_pct": -1.65,
               "market_cap": 2752159852410.0,
               "ext_session": {
-                "price": 255.64,
-                "change": 1.12,
-                "change_pct": 0.44,
+                "price": 255.08,
+                "change": 0.56,
+                "change_pct": 0.22,
                 "label": "盤前"
               },
               "intraday": [],
@@ -92623,9 +92645,9 @@
                     "date": "SEC Filings / Yahoo Finance (AMZN)"
                   },
                   {
-                    "title": "Amazon.com CDR (CAD Hedged)(AMZN) Stock Price Today | Quotes & News - Moomoo",
-                    "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQeEY2Y1lUSXRXOFdWZXpjcnR5ZHFrUGhNZlk4Wkx5ZVowQVhMZm1Ma1o4NFhXT1hvckFRNnJFYjVRSGVjZmxjSnRFUUYtLUF0ZmpTdmlDcjlGVXNiVHRxTW5hc0V4bjZWbUJYT09UZm5LdDdfZVo3LXB5ZjRhaXBIU1A4YjkyVUI4V09BNHgtbHNOcDB5VThQdG9PQm5FbWlrSVRYbmloT291WjBFNmJfRTlvaGMzckt3TVlIdUdSS1lTMm0wMDhqa2tFdmJLNEx0SFdIclJhRGZlTTRJTjVyX2dVdWcwTHNLOTVqSGJ0Q0ZFbkwzbWZaSjlQQVJGNExiNlVyNWZQSHlnc0xRWWJFeXZMQVpPWk1OREUxWWx0S1gwVzUxMUs2aXg0R0hpZTZlNW5j?oc=5",
-                    "date": "Moomoo・Fri, 04 Dec 2026"
+                    "title": "🔗 檢視「AMZN (AMZN)」Google 新聞最新報導",
+                    "url": "https://news.google.com/search?q=AMZN&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+                    "date": "Google News"
                   }
                 ],
                 "bearish": [
@@ -92662,24 +92684,9 @@
                     "label": "📰 產業與個股新聞時事 (附來源連結)",
                     "bullish": [
                       {
-                        "title": "Amazon.com CDR (CAD Hedged)(AMZN) Stock Price Today | Quotes & News - Moomoo",
-                        "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQeEY2Y1lUSXRXOFdWZXpjcnR5ZHFrUGhNZlk4Wkx5ZVowQVhMZm1Ma1o4NFhXT1hvckFRNnJFYjVRSGVjZmxjSnRFUUYtLUF0ZmpTdmlDcjlGVXNiVHRxTW5hc0V4bjZWbUJYT09UZm5LdDdfZVo3LXB5ZjRhaXBIU1A4YjkyVUI4V09BNHgtbHNOcDB5VThQdG9PQm5FbWlrSVRYbmloT291WjBFNmJfRTlvaGMzckt3TVlIdUdSS1lTMm0wMDhqa2tFdmJLNEx0SFdIclJhRGZlTTRJTjVyX2dVdWcwTHNLOTVqSGJ0Q0ZFbkwzbWZaSjlQQVJGNExiNlVyNWZQSHlnc0xRWWJFeXZMQVpPWk1OREUxWWx0S1gwVzUxMUs2aXg0R0hpZTZlNW5j?oc=5",
-                        "date": "Moomoo・Fri, 04 Dec 2026"
-                      },
-                      {
-                        "title": "Stock Futures Slide As AI Fears Rattle Tech — NVDA, S, AMZN In Focus, While Jobs Data Looms - TradingView",
-                        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQdnBGMHVMaUZwTnBHSVhsRmEwczdJZmpnUHdpQi1FMnZtWXBZcU9FSzVtNE5WcFF3UDgxZ3pUU1M4MDY2M2N3TnFDU2h6dmUySV9ueTVldFg5ZEJ3M3VyZnZwVllucXhXSXJOOVBSdmJ6b3NTbDBWbi1oN1RhVlBNc19zWFByMVdfQlF0NDh5andkVlNMWVY2eWs2Znp2MU56TEx3UExLYmU3V0RXbFdEZ0VfYmpDeGUwWjFMdlNtNDZZekdVNDl5SHE0OXhiLTQ3MUtrQXNHWEtGT0ZSOTcw?oc=5",
-                        "date": "TradingView・Fri, 04 Dec 2026"
-                      },
-                      {
-                        "title": "Amazon (Securitize Tokenized Stock) 價格： AMZN 今日即時價格 | AMZN 市值與圖表分析 - Bybit",
-                        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE01V1ptOGhDZlg3enV1ZFBYZEVNSnJBX0tqWmNiYU51bno4bHhxNDN1dGtjRGVGVG9PNW5IV3d6Z19sOTlwVDMtY09LTnMxcWFBMmpla19vWGVPTENhdjk3ay15YW1aT0ZNOVVUNFJZaGRtOGM2QlNV?oc=5",
-                        "date": "Bybit・Sun, 06 Dec 2026"
-                      },
-                      {
-                        "title": "AWS營收增速有望突破40%！TD Cowen列亞馬遜(AMZN.US)為2027年大型互聯網股首選 股價看高至360美元 - Investing.com 香港 - 股市報價& 財經新聞",
-                        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9IanFwVVlNZGtNTmhsRWFoWmpScDZzWER0YVI1dXpYX3RFdVVJYzlWYmFIbE9vNGk1R3pxdnZqalNuTmtYXzdVOU1TQTFkNE5XaEZRbWlMcVdqRDlKTzY0MFVQS0stUVZ3S0w2dVliN1c?oc=5",
-                        "date": "Investing.com 香港 - 股市報價& 財經新聞・Mon, 07 Dec 2026"
+                        "title": "🔗 檢視「AMZN (AMZN)」Google 新聞最新報導",
+                        "url": "https://news.google.com/search?q=AMZN&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+                        "date": "Google News"
                       }
                     ],
                     "bearish": [
@@ -92705,9 +92712,9 @@
               "change_pct": -0.29,
               "market_cap": 1599440058672.0,
               "ext_session": {
-                "price": 639.05,
-                "change": 13.35,
-                "change_pct": 2.13,
+                "price": 633.18,
+                "change": 7.48,
+                "change_pct": 1.2,
                 "label": "盤前"
               },
               "intraday": [],
@@ -93830,9 +93837,9 @@
               "change_pct": -4.85,
               "market_cap": 1792836118907.0,
               "ext_session": {
-                "price": 132.14,
-                "change": 0.13,
-                "change_pct": 0.1,
+                "price": 132.83,
+                "change": 0.82,
+                "change_pct": 0.62,
                 "label": "盤前"
               },
               "intraday": [],
@@ -94356,9 +94363,9 @@
                     "date": "SEC Filings / Yahoo Finance (SPCX)"
                   },
                   {
-                    "title": "【即時新聞】馬斯克宣佈一週內分發SpaceX(SPCX)股票，已逾300萬個川普帳戶申請 - CMoney投資網誌",
-                    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQUVWeWRscmxxa1pCRmZza3ZmM0VncFZhSHc2amVtbEVlS1AxdUVWWXpUVF9fUkZiR0pBUG5aU0tMTEctZWl0cGgzT1hwZXkwRWdmUW9oS1FOUVBadVN3VzRSWS1pSjNOV2lYcjRFTm56aGxmUHpjWVA3M3pFeU5oR3J6Y2pndVp5bFR1MHBmRno?oc=5",
-                    "date": "CMoney投資網誌・Mon, 07 Dec 2026"
+                    "title": "ANT, SPCX, NVDA, GME, DASH: Why Retail Traders Couldn’t Take Their Eyes Off These Stocks Last Week - TradingView",
+                    "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNeWdEZFdqNWJXQ0F5WHB4ZUNwWVlZUFZfVmFDbGFseGZJem41M3F3UVhBdWRVd2ZwR1E5MVA0Q0NqWlJZZWRPei10TDVsMmNyOGxvbjVkYWJhclktVHlucXNFNUZsRFlRZ3NpV3NEclVYOUpaWTVCWmFJRVZrMmxfZ09GRG5jUlFreC1tQXk0d3RkdzJuLUtBRkR3T1ZYWlpmOVhRNHRyNVl0Z0F4RnBOUXp1RFl4bXNkb21JYmFMWHVCbjBWVmxJcXpwLTYtU2wyS2toR1M2bVBmZkhEby1EVWIzX0QyUV9qdG9XZi05QTFSc0N4SklpUVpoZlBvUlFTa0E?oc=5",
+                    "date": "TradingView・Mon, 07 Dec 2026"
                   }
                 ],
                 "bearish": [
@@ -94395,6 +94402,11 @@
                     "label": "📰 產業與個股新聞時事 (附來源連結)",
                     "bullish": [
                       {
+                        "title": "ANT, SPCX, NVDA, GME, DASH: Why Retail Traders Couldn’t Take Their Eyes Off These Stocks Last Week - TradingView",
+                        "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNeWdEZFdqNWJXQ0F5WHB4ZUNwWVlZUFZfVmFDbGFseGZJem41M3F3UVhBdWRVd2ZwR1E5MVA0Q0NqWlJZZWRPei10TDVsMmNyOGxvbjVkYWJhclktVHlucXNFNUZsRFlRZ3NpV3NEclVYOUpaWTVCWmFJRVZrMmxfZ09GRG5jUlFreC1tQXk0d3RkdzJuLUtBRkR3T1ZYWlpmOVhRNHRyNVl0Z0F4RnBOUXp1RFl4bXNkb21JYmFMWHVCbjBWVmxJcXpwLTYtU2wyS2toR1M2bVBmZkhEby1EVWIzX0QyUV9qdG9XZi05QTFSc0N4SklpUVpoZlBvUlFTa0E?oc=5",
+                        "date": "TradingView・Mon, 07 Dec 2026"
+                      },
+                      {
                         "title": "【即時新聞】馬斯克宣佈一週內分發SpaceX(SPCX)股票，已逾300萬個川普帳戶申請 - CMoney投資網誌",
                         "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQUVWeWRscmxxa1pCRmZza3ZmM0VncFZhSHc2amVtbEVlS1AxdUVWWXpUVF9fUkZiR0pBUG5aU0tMTEctZWl0cGgzT1hwZXkwRWdmUW9oS1FOUVBadVN3VzRSWS1pSjNOV2lYcjRFTm56aGxmUHpjWVA3M3pFeU5oR3J6Y2pndVp5bFR1MHBmRno?oc=5",
                         "date": "CMoney投資網誌・Mon, 07 Dec 2026"
@@ -94408,11 +94420,6 @@
                         "title": "SpaceX CDR (CAD Hedged)(SPCX) Stock Price Today | Quotes & News - Moomoo",
                         "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNNUNuaktRcG0xckhMTjZucHJXQjlQQ01vcEI1Wnh5ZVhOZkIxb3RPZ2k3N2dIWlJWLTB4c2IzdWVvUWRCcUVXcmVWS0JZTDhQdms5c2RiUTVpdG41VldzN1RTTUMzbVhlcUY2OHJsTWNjNzlPdjNYUVFORWtwejFQV2hXcUFxZlQ2VE9lUUJYTURqa05HR2hLN1lWMUxLeDBMUElQYjhRR3hEcVdOMG1BLVdJVFliY0NrRk1FdXZKaFBtZU9nUzhoXzhvOFhCQXVKQ3dIZ3ppRWJkTlFacXpZX3R5OTZfb2ZlODBpUG8zcUJuSnpWcGpjVURVWXZhR25mOThEWVE5QUZtNTlWMjdqNFUxQXRCLWV6cUJ3bHdqcGFZbFUtNmdqT285Yy1uZW5PV1VramRHLXRrQU0?oc=5",
                         "date": "Moomoo・Fri, 04 Dec 2026"
-                      },
-                      {
-                        "title": "SpaceX 180天IPO禁售期12/8日到期！解禁後SPCX股票值得買入嗎？ - TOP1markets",
-                        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZWhBSl84by04T2Jub1hOV0syVUF0Znp1Skg2WHNEellaUnNCNlFkLUVrVGJNQ3ZHNGtNdDl4eDdrVkdpWVVhaWlXa0p1cVdRdDFfTTFJZFV2bDBRMmtGbW9EdnBESm1rRnRRMm92OExOcmNDbFpMSlBsM1ZoQTlBTmExWHY3TWN0U1M2MHJyZjlYTWJLaC1ESVdlNzV2eFJZ?oc=5",
-                        "date": "TOP1markets・Mon, 07 Dec 2026"
                       }
                     ],
                     "bearish": [
@@ -94438,9 +94445,9 @@
               "change_pct": 2.38,
               "market_cap": 1339686674668.0,
               "ext_session": {
-                "price": 1444.26,
-                "change": 20.19,
-                "change_pct": 1.42,
+                "price": 1442.0,
+                "change": 17.93,
+                "change_pct": 1.26,
                 "label": "盤前"
               },
               "intraday": [],
@@ -94559,7 +94566,7 @@
                 },
                 {
                   "date": "2026-01-16",
-                  "close": 1032.15
+                  "close": 1032.16
                 },
                 {
                   "date": "2026-01-20",
@@ -95547,9 +95554,9 @@
               "change_pct": 1.3,
               "market_cap": 1236496385544.0,
               "ext_session": {
-                "price": 585.1,
-                "change": 3.15,
-                "change_pct": 0.54,
+                "price": 583.96,
+                "change": 2.01,
+                "change_pct": 0.35,
                 "label": "盤前"
               },
               "intraday": [],
@@ -96656,9 +96663,9 @@
               "change_pct": -3.32,
               "market_cap": 1623200071834.0,
               "ext_session": {
-                "price": 376.08,
-                "change": -34.57,
-                "change_pct": -8.42,
+                "price": 375.49,
+                "change": -35.16,
+                "change_pct": -8.56,
                 "label": "盤前"
               },
               "intraday": [],
@@ -97776,9 +97783,9 @@
               "change_pct": 0.57,
               "market_cap": 1003745301349.0,
               "ext_session": {
-                "price": 128.0,
-                "change": 1.24,
-                "change_pct": 0.98,
+                "price": 128.1,
+                "change": 1.34,
+                "change_pct": 1.06,
                 "label": "盤前"
               },
               "intraday": [],
@@ -103307,9 +103314,9 @@
               "change_pct": -10.15,
               "market_cap": 172687299347.0,
               "ext_session": {
-                "price": 155.34,
-                "change": -6.05,
-                "change_pct": -3.75,
+                "price": 155.2,
+                "change": -6.19,
+                "change_pct": -3.84,
                 "label": "盤前"
               },
               "intraday": [],
@@ -104416,9 +104423,9 @@
               "change_pct": -4.58,
               "market_cap": 77890715666.0,
               "ext_session": {
-                "price": 406.3,
-                "change": -0.15,
-                "change_pct": -0.04,
+                "price": 406.77,
+                "change": 0.32,
+                "change_pct": 0.08,
                 "label": "盤前"
               },
               "intraday": [],
@@ -109881,9 +109888,9 @@
               "change_pct": -5.91,
               "market_cap": 133407367070.0,
               "ext_session": {
-                "price": 144.83,
-                "change": -7.08,
-                "change_pct": -4.66,
+                "price": 144.3,
+                "change": -7.61,
+                "change_pct": -5.01,
                 "label": "盤前"
               },
               "intraday": [],
@@ -114234,9 +114241,9 @@
               "change_pct": -5.84,
               "market_cap": 5358780582.0,
               "ext_session": {
-                "price": 150.5,
-                "change": -7.54,
-                "change_pct": -4.77,
+                "price": 150.15,
+                "change": -7.89,
+                "change_pct": -4.99,
                 "label": "盤前"
               },
               "intraday": [],
@@ -115341,9 +115348,9 @@
               "change_pct": -6.85,
               "market_cap": 245462105530.0,
               "ext_session": {
-                "price": 190.55,
-                "change": -5.95,
-                "change_pct": -3.03,
+                "price": 190.14,
+                "change": -6.36,
+                "change_pct": -3.24,
                 "label": "盤前"
               },
               "intraday": [],
@@ -116451,9 +116458,9 @@
               "change_pct": -6.53,
               "market_cap": 255220932578.0,
               "ext_session": {
-                "price": 312.93,
-                "change": -8.67,
-                "change_pct": -2.7,
+                "price": 311.99,
+                "change": -9.61,
+                "change_pct": -2.99,
                 "label": "盤前"
               },
               "intraday": [],
@@ -121889,9 +121896,9 @@
               "change_pct": -4.47,
               "market_cap": 931341751764.0,
               "ext_session": {
-                "price": 685.84,
-                "change": -41.24,
-                "change_pct": -5.67,
+                "price": 685.02,
+                "change": -42.06,
+                "change_pct": -5.78,
                 "label": "盤前"
               },
               "intraday": [],
@@ -122999,9 +123006,9 @@
               "change_pct": 1.33,
               "market_cap": 116631735347.0,
               "ext_session": {
-                "price": 95.06,
-                "change": -7.4,
-                "change_pct": -7.22,
+                "price": 94.42,
+                "change": -8.04,
+                "change_pct": -7.85,
                 "label": "盤前"
               },
               "intraday": [],
@@ -129631,9 +129638,9 @@
               "change_pct": -4.29,
               "market_cap": 118151403280.0,
               "ext_session": {
-                "price": 300.8,
-                "change": -14.84,
-                "change_pct": -4.7,
+                "price": 299.88,
+                "change": -15.76,
+                "change_pct": -4.99,
                 "label": "盤前"
               },
               "intraday": [],
@@ -130196,7 +130203,7 @@
                 },
                 {
                   "date": "2026-06-29",
-                  "close": 651.32
+                  "close": 651.33
                 },
                 {
                   "date": "2026-06-30",
@@ -130741,9 +130748,9 @@
               "change_pct": -6.63,
               "market_cap": 124679229730.0,
               "ext_session": {
-                "price": 518.0,
-                "change": -25.12,
-                "change_pct": -4.63,
+                "price": 516.22,
+                "change": -26.9,
+                "change_pct": -4.95,
                 "label": "盤前"
               },
               "intraday": [],
@@ -134130,9 +134137,9 @@
               "change_pct": -5.6,
               "market_cap": 97278029089.0,
               "ext_session": {
-                "price": 108.25,
-                "change": -4.68,
-                "change_pct": -4.14,
+                "price": 108.01,
+                "change": -4.92,
+                "change_pct": -4.36,
                 "label": "盤前"
               },
               "intraday": [],
@@ -135239,9 +135246,9 @@
               "change_pct": -6.69,
               "market_cap": 24348681419.0,
               "ext_session": {
-                "price": 152.41,
-                "change": -6.94,
-                "change_pct": -4.36,
+                "price": 153.0,
+                "change": -6.35,
+                "change_pct": -3.98,
                 "label": "盤前"
               },
               "intraday": [],
@@ -142832,9 +142839,9 @@
               "change_pct": -7.04,
               "market_cap": 9268593689.0,
               "ext_session": {
-                "price": 183.0,
-                "change": -5.83,
-                "change_pct": -3.09,
+                "price": 180.9,
+                "change": -7.93,
+                "change_pct": -4.2,
                 "label": "盤前"
               },
               "intraday": [],
@@ -147184,9 +147191,9 @@
               "change_pct": -7.22,
               "market_cap": 310980641079.0,
               "ext_session": {
-                "price": 56.12,
-                "change": -2.39,
-                "change_pct": -4.08,
+                "price": 55.94,
+                "change": -2.57,
+                "change_pct": -4.39,
                 "label": "盤前"
               },
               "intraday": [],
@@ -148294,9 +148301,9 @@
               "change_pct": -8.01,
               "market_cap": 739908999647.0,
               "ext_session": {
-                "price": 428.01,
-                "change": -23.13,
-                "change_pct": -5.13,
+                "price": 423.59,
+                "change": -27.55,
+                "change_pct": -6.11,
                 "label": "盤前"
               },
               "intraday": [],
@@ -149349,9 +149356,9 @@
                     "date": "SEC Filings / Yahoo Finance (AMD)"
                   },
                   {
-                    "title": "🔗 檢視「AMD (AMD)」最新風險與法人籌碼報導",
-                    "url": "https://news.google.com/search?q=AMD&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-                    "date": "Google News"
+                    "title": "輝達、AMD 在 OCP 釋 AI 開源規格！股價為何連4跌？拆解背後2大隱憂 - 經濟日報",
+                    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1XTGEzWi1tYVdrT1E3bVBhYlp6dC16cHRsRXVGQWtURGs2RFROekFOeTRNYmlkOEV6VC0zZWJhc1lBU2tJcWx6YkxmTGNKTy1QRjhPQlhPc19taGFn0gFiQVVfeXFMT2xTekd3QV9aMngyNzVWVzJzOWtOclZCSVRsbEZLejdKMG9uUkJ2MkxVZm5SV2ktM2VQMnhvclVhVEFxWG94LTh0RU1HUWRoQmJ1aVhkd3hwMUFaUC1sQVNlYUE?oc=5",
+                    "date": "經濟日報・Tue, 13 Oct 2026"
                   }
                 ],
                 "categories": {
@@ -149389,18 +149396,13 @@
                         "title": "NVDA 輝達- AMD stock climbs on Waymo self-driving deal - 股市爆料同學會 - CMoney",
                         "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9SaExoUHhCbEZ2SHRPbUMtMlJ5QjE0SlRuTG5DdUZLblU2eHE3Z2wySm81VFVKQWwwOXlVZUhiTDVBTEdac2lQUzVwWl9sSk9oUTV2M0RJejE?oc=5",
                         "date": "CMoney・Tue, 01 Dec 2026"
-                      },
-                      {
-                        "title": "Why is AMD stock gaining 8% today? - TradingView",
-                        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeGtLNU5mRWN6VWlaWDh1RTg0dkdFMmFoUTFvQzBMaTB4VTJyZS1Sem1xNGdTazUwVloxZy1IMWx6V2FLSnpXOUFuRGg0c3lLVWZFQkNMSHdHVnVVTTgyWi12N25qTGJSUGYyRXBaYzRlV0tQcGFmTEl6MU1qbUxhTEc3cWpMMWVETEpkMnM2emkwdw?oc=5",
-                        "date": "TradingView・Tue, 01 Dec 2026"
                       }
                     ],
                     "bearish": [
                       {
-                        "title": "🔗 檢視「AMD (AMD)」最新風險與法人籌碼報導",
-                        "url": "https://news.google.com/search?q=AMD&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-                        "date": "Google News"
+                        "title": "輝達、AMD 在 OCP 釋 AI 開源規格！股價為何連4跌？拆解背後2大隱憂 - 經濟日報",
+                        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1XTGEzWi1tYVdrT1E3bVBhYlp6dC16cHRsRXVGQWtURGs2RFROekFOeTRNYmlkOEV6VC0zZWJhc1lBU2tJcWx6YkxmTGNKTy1QRjhPQlhPc19taGFn0gFiQVVfeXFMT2xTekd3QV9aMngyNzVWVzJzOWtOclZCSVRsbEZLejdKMG9uUkJ2MkxVZm5SV2ktM2VQMnhvclVhVEFxWG94LTh0RU1HUWRoQmJ1aVhkd3hwMUFaUC1sQVNlYUE?oc=5",
+                        "date": "經濟日報・Tue, 13 Oct 2026"
                       }
                     ]
                   }
@@ -152662,9 +152664,9 @@
               "change_pct": 0.15,
               "market_cap": 242818580180.0,
               "ext_session": {
-                "price": 530.48,
-                "change": 1.56,
-                "change_pct": 0.29,
+                "price": 530.94,
+                "change": 2.02,
+                "change_pct": 0.38,
                 "label": "盤前"
               },
               "intraday": [],
@@ -159205,9 +159207,9 @@
               "change_pct": -7.32,
               "market_cap": 1098428513.0,
               "ext_session": {
-                "price": 19.46,
-                "change": -1.04,
-                "change_pct": -5.07,
+                "price": 19.5,
+                "change": -1.0,
+                "change_pct": -4.9,
                 "label": "盤前"
               },
               "intraday": [],
@@ -162474,9 +162476,9 @@
               "change_pct": -6.15,
               "market_cap": 21176302625.0,
               "ext_session": {
-                "price": 37.69,
-                "change": -0.9,
-                "change_pct": -2.33,
+                "price": 37.37,
+                "change": -1.22,
+                "change_pct": -3.16,
                 "label": "盤前"
               },
               "intraday": [],
@@ -169103,9 +169105,9 @@
               "change_pct": -3.28,
               "market_cap": 510661394682.0,
               "ext_session": {
-                "price": 1315.62,
-                "change": -7.73,
-                "change_pct": -0.58,
+                "price": 1317.59,
+                "change": -5.76,
+                "change_pct": -0.44,
                 "label": "盤前"
               },
               "intraday": [],
@@ -169256,7 +169258,7 @@
                 },
                 {
                   "date": "2026-01-29",
-                  "close": 1446.29
+                  "close": 1446.3
                 },
                 {
                   "date": "2026-01-30",
@@ -170212,9 +170214,9 @@
               "change_pct": -5.6,
               "market_cap": 189776465949.0,
               "ext_session": {
-                "price": 141.44,
-                "change": -4.21,
-                "change_pct": -2.89,
+                "price": 141.0,
+                "change": -4.65,
+                "change_pct": -3.19,
                 "label": "盤前"
               },
               "intraday": [],
@@ -178967,7 +178969,7 @@
                 },
                 {
                   "date": "2026-01-05",
-                  "close": 117.05
+                  "close": 117.06
                 },
                 {
                   "date": "2026-01-06",
@@ -185377,9 +185379,9 @@
               "change_pct": -4.18,
               "market_cap": 173307901306.0,
               "ext_session": {
-                "price": 159.63,
-                "change": -2.34,
-                "change_pct": -1.44,
+                "price": 159.66,
+                "change": -2.31,
+                "change_pct": -1.43,
                 "label": "盤前"
               },
               "intraday": [],
@@ -192975,9 +192977,9 @@
               "change_pct": -5.59,
               "market_cap": 225821626159.0,
               "ext_session": {
-                "price": 338.71,
-                "change": -16.46,
-                "change_pct": -4.63,
+                "price": 336.0,
+                "change": -19.17,
+                "change_pct": -5.4,
                 "label": "盤前"
               },
               "intraday": [],
@@ -194084,9 +194086,9 @@
               "change_pct": -5.4,
               "market_cap": 16170847494.0,
               "ext_session": {
-                "price": 23.6,
-                "change": -0.93,
-                "change_pct": -3.79,
+                "price": 23.55,
+                "change": -0.98,
+                "change_pct": -4.0,
                 "label": "盤前"
               },
               "intraday": [],
@@ -204948,9 +204950,9 @@
               "change_pct": -8.08,
               "market_cap": 8254557458.0,
               "ext_session": {
-                "price": 32.02,
-                "change": -1.29,
-                "change_pct": -3.87,
+                "price": 31.99,
+                "change": -1.32,
+                "change_pct": -3.96,
                 "label": "盤前"
               },
               "intraday": [],
@@ -206055,9 +206057,9 @@
               "change_pct": -4.26,
               "market_cap": 77256077794.0,
               "ext_session": {
-                "price": 32.3,
-                "change": -1.87,
-                "change_pct": -5.47,
+                "price": 32.12,
+                "change": -2.05,
+                "change_pct": -5.99,
                 "label": "盤前"
               },
               "intraday": [],
@@ -209332,9 +209334,9 @@
               "change_pct": -7.58,
               "market_cap": 36782993433.0,
               "ext_session": {
-                "price": 226.25,
-                "change": -9.35,
-                "change_pct": -3.97,
+                "price": 226.0,
+                "change": -9.6,
+                "change_pct": -4.07,
                 "label": "盤前"
               },
               "intraday": [],
@@ -209641,7 +209643,7 @@
                 },
                 {
                   "date": "2026-03-26",
-                  "close": 296.92
+                  "close": 296.93
                 },
                 {
                   "date": "2026-03-27",
@@ -210442,9 +210444,9 @@
               "change_pct": -3.73,
               "market_cap": 49566622560.0,
               "ext_session": {
-                "price": 285.47,
-                "change": -6.27,
-                "change_pct": -2.15,
+                "price": 284.36,
+                "change": -7.38,
+                "change_pct": -2.53,
                 "label": "盤前"
               },
               "intraday": [],
@@ -215875,9 +215877,9 @@
               "change_pct": -5.68,
               "market_cap": 52412806794.0,
               "ext_session": {
-                "price": 547.14,
-                "change": -30.73,
-                "change_pct": -5.32,
+                "price": 547.5,
+                "change": -30.37,
+                "change_pct": -5.26,
                 "label": "盤前"
               },
               "intraday": [],
@@ -221309,9 +221311,9 @@
               "change_pct": -9.53,
               "market_cap": 48117005929.0,
               "ext_session": {
-                "price": 229.25,
-                "change": -15.05,
-                "change_pct": -6.16,
+                "price": 228.65,
+                "change": -15.65,
+                "change_pct": -6.41,
                 "label": "盤前"
               },
               "intraday": [],
@@ -223525,9 +223527,9 @@
               "change_pct": -10.24,
               "market_cap": 3562751415.0,
               "ext_session": {
-                "price": 37.19,
-                "change": -2.06,
-                "change_pct": -5.25,
+                "price": 36.94,
+                "change": -2.31,
+                "change_pct": -5.89,
                 "label": "盤前"
               },
               "intraday": [],
@@ -227877,9 +227879,9 @@
               "change_pct": -2.54,
               "market_cap": 247690033348.0,
               "ext_session": {
-                "price": 189.7,
-                "change": -6.35,
-                "change_pct": -3.24,
+                "price": 188.67,
+                "change": -7.38,
+                "change_pct": -3.77,
                 "label": "盤前"
               },
               "intraday": [],
@@ -228986,9 +228988,9 @@
               "change_pct": 0.37,
               "market_cap": 431540380980.0,
               "ext_session": {
-                "price": 108.8,
-                "change": -0.66,
-                "change_pct": -0.6,
+                "price": 108.89,
+                "change": -0.57,
+                "change_pct": -0.52,
                 "label": "盤前"
               },
               "intraday": [],
@@ -230096,9 +230098,9 @@
               "change_pct": -5.25,
               "market_cap": 39424191565.0,
               "ext_session": {
-                "price": 266.0,
-                "change": -12.01,
-                "change_pct": -4.32,
+                "price": 266.04,
+                "change": -11.97,
+                "change_pct": -4.31,
                 "label": "盤前"
               },
               "intraday": [],
@@ -251889,9 +251891,9 @@
               "change_pct": 0.23,
               "market_cap": 93739378323.0,
               "ext_session": {
-                "price": 563.5,
-                "change": -3.47,
-                "change_pct": -0.61,
+                "price": 564.96,
+                "change": -2.01,
+                "change_pct": -0.35,
                 "label": "盤前"
               },
               "intraday": [],
@@ -252998,9 +253000,9 @@
               "change_pct": -0.86,
               "market_cap": 34357801516.0,
               "ext_session": {
-                "price": 10.4,
-                "change": 0.06,
-                "change_pct": 0.58,
+                "price": 10.39,
+                "change": 0.05,
+                "change_pct": 0.48,
                 "label": "盤前"
               },
               "intraday": [],
@@ -254105,9 +254107,9 @@
               "change_pct": -3.88,
               "market_cap": 45036034266.0,
               "ext_session": {
-                "price": 7.76,
-                "change": -0.16,
-                "change_pct": -2.0,
+                "price": 7.77,
+                "change": -0.15,
+                "change_pct": -1.89,
                 "label": "盤前"
               },
               "intraday": [],
@@ -257378,9 +257380,9 @@
               "change_pct": -0.33,
               "market_cap": 178137868345.0,
               "ext_session": {
-                "price": 170.5,
-                "change": 2.33,
-                "change_pct": 1.39,
+                "price": 170.36,
+                "change": 2.19,
+                "change_pct": 1.3,
                 "label": "盤前"
               },
               "intraday": [],
@@ -258490,7 +258492,7 @@
               "ext_session": {
                 "price": 49.08,
                 "change": 0.63,
-                "change_pct": 1.29,
+                "change_pct": 1.3,
                 "label": "盤前"
               },
               "intraday": [],
@@ -259597,9 +259599,9 @@
               "change_pct": 0.04,
               "market_cap": 154265243622.0,
               "ext_session": {
-                "price": 23.1,
-                "change": 0.2,
-                "change_pct": 0.87,
+                "price": 23.14,
+                "change": 0.24,
+                "change_pct": 1.04,
                 "label": "盤前"
               },
               "intraday": [],
@@ -271788,9 +271790,9 @@
               "change_pct": 0.34,
               "market_cap": 21311085230.0,
               "ext_session": {
-                "price": 29.59,
-                "change": 0.15,
-                "change_pct": 0.51,
+                "price": 29.65,
+                "change": 0.21,
+                "change_pct": 0.71,
                 "label": "盤前"
               },
               "intraday": [],
@@ -272897,9 +272899,9 @@
               "change_pct": 0.28,
               "market_cap": 21300599234.0,
               "ext_session": {
-                "price": 160.7,
-                "change": -0.02,
-                "change_pct": -0.01,
+                "price": 161.65,
+                "change": 0.93,
+                "change_pct": 0.58,
                 "label": "盤前"
               },
               "intraday": [],
@@ -273214,7 +273216,7 @@
                 },
                 {
                   "date": "2026-03-30",
-                  "close": 131.06
+                  "close": 131.05
                 },
                 {
                   "date": "2026-03-31",
@@ -278332,9 +278334,9 @@
               "change_pct": -10.96,
               "market_cap": 6894720726.0,
               "ext_session": {
-                "price": 62.0,
-                "change": -3.43,
-                "change_pct": -5.24,
+                "price": 62.3,
+                "change": -3.13,
+                "change_pct": -4.78,
                 "label": "盤前"
               },
               "intraday": [],
@@ -294607,9 +294609,9 @@
               "change_pct": -10.9,
               "market_cap": 25865529550.0,
               "ext_session": {
-                "price": 197.0,
-                "change": -8.1,
-                "change_pct": -3.95,
+                "price": 196.38,
+                "change": -8.72,
+                "change_pct": -4.25,
                 "label": "盤前"
               },
               "intraday": [],
@@ -296795,9 +296797,9 @@
               "change_pct": -5.15,
               "market_cap": 4635610899.0,
               "ext_session": {
-                "price": 95.59,
-                "change": -3.62,
-                "change_pct": -3.65,
+                "price": 95.23,
+                "change": -3.98,
+                "change_pct": -4.01,
                 "label": "盤前"
               },
               "intraday": [],
@@ -308716,9 +308718,9 @@
               "change_pct": -3.26,
               "market_cap": 9937105933.0,
               "ext_session": {
-                "price": 385.0,
-                "change": -6.17,
-                "change_pct": -1.58,
+                "price": 381.58,
+                "change": -9.59,
+                "change_pct": -2.45,
                 "label": "盤前"
               },
               "intraday": [],
@@ -318473,9 +318475,9 @@
               "change_pct": -3.35,
               "market_cap": 195886497934.0,
               "ext_session": {
-                "price": 77.55,
-                "change": -1.78,
-                "change_pct": -2.24,
+                "price": 77.32,
+                "change": -2.01,
+                "change_pct": -2.53,
                 "label": "盤前"
               },
               "intraday": [],
@@ -322853,9 +322855,9 @@
               "change_pct": -7.69,
               "market_cap": 27332712366.0,
               "ext_session": {
-                "price": 72.0,
-                "change": -1.98,
-                "change_pct": -2.68,
+                "price": 71.7,
+                "change": -2.28,
+                "change_pct": -3.08,
                 "label": "盤前"
               },
               "intraday": [],
@@ -323962,9 +323964,9 @@
               "change_pct": -7.07,
               "market_cap": 8125369490.0,
               "ext_session": {
-                "price": 148.5,
-                "change": -5.44,
-                "change_pct": -3.53,
+                "price": 147.8,
+                "change": -6.14,
+                "change_pct": -3.99,
                 "label": "盤前"
               },
               "intraday": [],
@@ -333820,9 +333822,9 @@
               "change_pct": -5.33,
               "market_cap": 3785535233.0,
               "ext_session": {
-                "price": 23.6,
-                "change": -1.08,
-                "change_pct": -4.38,
+                "price": 23.61,
+                "change": -1.07,
+                "change_pct": -4.34,
                 "label": "盤前"
               },
               "intraday": [],
@@ -347996,9 +347998,9 @@
               "change_pct": -4.22,
               "market_cap": 257856850160.0,
               "ext_session": {
-                "price": 276.52,
-                "change": -5.67,
-                "change_pct": -2.01,
+                "price": 276.21,
+                "change": -5.98,
+                "change_pct": -2.12,
                 "label": "盤前"
               },
               "intraday": [],
@@ -349106,9 +349108,9 @@
               "change_pct": -0.31,
               "market_cap": 168449232143.0,
               "ext_session": {
-                "price": 342.19,
-                "change": -7.9,
-                "change_pct": -2.26,
+                "price": 342.94,
+                "change": -7.15,
+                "change_pct": -2.04,
                 "label": "盤前"
               },
               "intraday": [],
@@ -350216,9 +350218,9 @@
               "change_pct": -7.21,
               "market_cap": 25844596712.0,
               "ext_session": {
-                "price": 64.65,
-                "change": -1.74,
-                "change_pct": -2.62,
+                "price": 64.6,
+                "change": -1.79,
+                "change_pct": -2.7,
                 "label": "盤前"
               },
               "intraday": [],
@@ -351325,9 +351327,9 @@
               "change_pct": -5.11,
               "market_cap": 38400450661.0,
               "ext_session": {
-                "price": 41.58,
-                "change": -0.95,
-                "change_pct": -2.23,
+                "price": 41.61,
+                "change": -0.92,
+                "change_pct": -2.16,
                 "label": "盤前"
               },
               "intraday": [],
@@ -353513,9 +353515,9 @@
               "change_pct": -8.12,
               "market_cap": 65336441929.0,
               "ext_session": {
-                "price": 1300.8,
-                "change": -38.94,
-                "change_pct": -2.91,
+                "price": 1298.5,
+                "change": -41.24,
+                "change_pct": -3.08,
                 "label": "盤前"
               },
               "intraday": [],
@@ -353870,7 +353872,7 @@
                 },
                 {
                   "date": "2026-04-14",
-                  "close": 1359.33
+                  "close": 1359.34
                 },
                 {
                   "date": "2026-04-15",
@@ -358947,9 +358949,9 @@
               "change_pct": 4.28,
               "market_cap": 61670693948.0,
               "ext_session": {
-                "price": 274.55,
-                "change": 0.39,
-                "change_pct": 0.14,
+                "price": 272.35,
+                "change": -1.81,
+                "change_pct": -0.66,
                 "label": "盤前"
               },
               "intraday": [],
@@ -368708,9 +368710,9 @@
               "change_pct": -3.72,
               "market_cap": 133170029526.0,
               "ext_session": {
-                "price": 333.96,
-                "change": -8.82,
-                "change_pct": -2.57,
+                "price": 333.0,
+                "change": -9.77,
+                "change_pct": -2.85,
                 "label": "盤前"
               },
               "intraday": [],
@@ -375252,9 +375254,9 @@
               "change_pct": -3.66,
               "market_cap": 7585348412.0,
               "ext_session": {
-                "price": 211.26,
-                "change": 68.67,
-                "change_pct": 48.16,
+                "price": 207.55,
+                "change": 64.96,
+                "change_pct": 45.55,
                 "label": "盤前"
               },
               "intraday": [],
@@ -376359,9 +376361,9 @@
               "change_pct": -6.81,
               "market_cap": 73754465337.0,
               "ext_session": {
-                "price": 181.56,
-                "change": -9.98,
-                "change_pct": -5.21,
+                "price": 182.0,
+                "change": -9.54,
+                "change_pct": -4.98,
                 "label": "盤前"
               },
               "intraday": [],
@@ -389413,9 +389415,9 @@
               "change_pct": 0.45,
               "market_cap": 77572644031.0,
               "ext_session": {
-                "price": 53.29,
-                "change": -0.77,
-                "change_pct": -1.42,
+                "price": 53.2,
+                "change": -0.86,
+                "change_pct": -1.59,
                 "label": "盤前"
               },
               "intraday": [],
@@ -395927,9 +395929,9 @@
               "change_pct": -6.68,
               "market_cap": 207816485023.0,
               "ext_session": {
-                "price": 742.11,
-                "change": -43.06,
-                "change_pct": -5.48,
+                "price": 735.43,
+                "change": -49.74,
+                "change_pct": -6.33,
                 "label": "盤前"
               },
               "intraday": [],
@@ -399327,9 +399329,9 @@
               "change_pct": -5.86,
               "market_cap": 87216487015.0,
               "ext_session": {
-                "price": 244.37,
-                "change": -3.68,
-                "change_pct": -1.48,
+                "price": 244.25,
+                "change": -3.8,
+                "change_pct": -1.53,
                 "label": "盤前"
               },
               "intraday": [],
@@ -400437,9 +400439,9 @@
               "change_pct": -3.49,
               "market_cap": 43798884985.0,
               "ext_session": {
-                "price": 126.6,
-                "change": -2.45,
-                "change_pct": -1.9,
+                "price": 126.11,
+                "change": -2.94,
+                "change_pct": -2.28,
                 "label": "盤前"
               },
               "intraday": [],
@@ -401546,9 +401548,9 @@
               "change_pct": 0.0,
               "market_cap": 183388433734.0,
               "ext_session": {
-                "price": 87.8,
-                "change": 0.36,
-                "change_pct": 0.41,
+                "price": 87.89,
+                "change": 0.45,
+                "change_pct": 0.52,
                 "label": "盤前"
               },
               "intraday": [],
@@ -402655,9 +402657,9 @@
               "change_pct": -3.74,
               "market_cap": 98670920980.0,
               "ext_session": {
-                "price": 641.0,
-                "change": -13.85,
-                "change_pct": -2.11,
+                "price": 640.03,
+                "change": -14.82,
+                "change_pct": -2.26,
                 "label": "盤前"
               },
               "intraday": [],
@@ -402924,7 +402926,7 @@
                 },
                 {
                   "date": "2026-03-12",
-                  "close": 566.62
+                  "close": 566.61
                 },
                 {
                   "date": "2026-03-13",
@@ -421170,9 +421172,9 @@
               "change_pct": 0.45,
               "market_cap": 190941765912.0,
               "ext_session": {
-                "price": 75.66,
-                "change": -0.5,
-                "change_pct": -0.66,
+                "price": 75.86,
+                "change": -0.3,
+                "change_pct": -0.39,
                 "label": "盤前"
               },
               "intraday": [],
@@ -423384,9 +423386,9 @@
               "change_pct": 0.26,
               "market_cap": 130306430911.0,
               "ext_session": {
-                "price": 151.28,
-                "change": -1.44,
-                "change_pct": -0.94,
+                "price": 150.5,
+                "change": -2.21,
+                "change_pct": -1.45,
                 "label": "盤前"
               },
               "intraday": [],
@@ -437517,9 +437519,9 @@
               "change_pct": 0.58,
               "market_cap": 662057809934.0,
               "ext_session": {
-                "price": 163.45,
-                "change": 1.15,
-                "change_pct": 0.71,
+                "price": 163.29,
+                "change": 0.99,
+                "change_pct": 0.61,
                 "label": "盤前"
               },
               "intraday": [],
@@ -438626,9 +438628,9 @@
               "change_pct": -0.01,
               "market_cap": 417278661649.0,
               "ext_session": {
-                "price": 213.94,
-                "change": 1.63,
-                "change_pct": 0.77,
+                "price": 213.89,
+                "change": 1.58,
+                "change_pct": 0.74,
                 "label": "盤前"
               },
               "intraday": [],
@@ -439735,9 +439737,9 @@
               "change_pct": -0.13,
               "market_cap": 162370062350.0,
               "ext_session": {
-                "price": 138.48,
-                "change": 1.15,
-                "change_pct": 0.84,
+                "price": 138.0,
+                "change": 0.67,
+                "change_pct": 0.49,
                 "label": "盤前"
               },
               "intraday": [],
@@ -441181,7 +441183,7 @@
                 },
                 {
                   "date": "2026-04-07",
-                  "close": 141.12
+                  "close": 141.11
                 },
                 {
                   "date": "2026-04-08",
@@ -443062,9 +443064,9 @@
               "change_pct": -1.01,
               "market_cap": 48571468854.0,
               "ext_session": {
-                "price": 49.24,
-                "change": 0.33,
-                "change_pct": 0.67,
+                "price": 49.0,
+                "change": 0.09,
+                "change_pct": 0.18,
                 "label": "盤前"
               },
               "intraday": [],
@@ -444172,9 +444174,9 @@
               "change_pct": -0.99,
               "market_cap": 91389801913.0,
               "ext_session": {
-                "price": 73.0,
-                "change": -0.1,
-                "change_pct": -0.14,
+                "price": 73.61,
+                "change": 0.51,
+                "change_pct": 0.7,
                 "label": "盤前"
               },
               "intraday": [],
@@ -447499,9 +447501,9 @@
               "change_pct": 0.34,
               "market_cap": 66286626026.0,
               "ext_session": {
-                "price": 338.0,
-                "change": 13.39,
-                "change_pct": 4.12,
+                "price": 337.0,
+                "change": 12.39,
+                "change_pct": 3.82,
                 "label": "盤前"
               },
               "intraday": [],
@@ -452932,9 +452934,9 @@
               "change_pct": 0.11,
               "market_cap": 102435317090.0,
               "ext_session": {
-                "price": 378.7,
-                "change": 2.49,
-                "change_pct": 0.66,
+                "price": 378.8,
+                "change": 2.59,
+                "change_pct": 0.69,
                 "label": "盤前"
               },
               "intraday": [],
@@ -454041,9 +454043,9 @@
               "change_pct": 0.24,
               "market_cap": 98231930108.0,
               "ext_session": {
-                "price": 253.75,
-                "change": 1.92,
-                "change_pct": 0.76,
+                "price": 252.87,
+                "change": 1.04,
+                "change_pct": 0.41,
                 "label": "盤前"
               },
               "intraday": [],
@@ -455150,9 +455152,9 @@
               "change_pct": -0.13,
               "market_cap": 99388823625.0,
               "ext_session": {
-                "price": 359.0,
-                "change": 2.62,
-                "change_pct": 0.74,
+                "price": 356.35,
+                "change": -0.03,
+                "change_pct": -0.01,
                 "label": "盤前"
               },
               "intraday": [],
@@ -475773,9 +475775,9 @@
               "change_pct": -8.06,
               "market_cap": 10899664244.0,
               "ext_session": {
-                "price": 27.5,
-                "change": -0.44,
-                "change_pct": -1.57,
+                "price": 27.7,
+                "change": -0.24,
+                "change_pct": -0.86,
                 "label": "盤前"
               },
               "intraday": [],
@@ -483422,9 +483424,9 @@
               "change_pct": -0.8,
               "market_cap": 348053604197.0,
               "ext_session": {
-                "price": 334.24,
-                "change": -2.58,
-                "change_pct": -0.77,
+                "price": 334.4,
+                "change": -2.42,
+                "change_pct": -0.72,
                 "label": "盤前"
               },
               "intraday": [],
@@ -488912,9 +488914,9 @@
               "change_pct": -6.98,
               "market_cap": 35348931091.0,
               "ext_session": {
-                "price": 55.4,
-                "change": -0.53,
-                "change_pct": -0.95,
+                "price": 55.41,
+                "change": -0.52,
+                "change_pct": -0.93,
                 "label": "盤前"
               },
               "intraday": [],
@@ -490021,9 +490023,9 @@
               "change_pct": -6.85,
               "market_cap": 2433559663.0,
               "ext_session": {
-                "price": 10.33,
-                "change": -0.14,
-                "change_pct": -1.34,
+                "price": 10.35,
+                "change": -0.12,
+                "change_pct": -1.15,
                 "label": "盤前"
               },
               "intraday": [],
@@ -492209,9 +492211,9 @@
               "change_pct": -2.12,
               "market_cap": 428697759166.0,
               "ext_session": {
-                "price": 175.5,
-                "change": -2.42,
-                "change_pct": -1.36,
+                "price": 175.51,
+                "change": -2.41,
+                "change_pct": -1.35,
                 "label": "盤前"
               },
               "intraday": [],
@@ -496691,9 +496693,9 @@
               "change_pct": 0.79,
               "market_cap": 101904064737.0,
               "ext_session": {
-                "price": 377.21,
-                "change": 0.1,
-                "change_pct": 0.03,
+                "price": 377.42,
+                "change": 0.31,
+                "change_pct": 0.08,
                 "label": "盤前"
               },
               "intraday": [],
@@ -497800,9 +497802,9 @@
               "change_pct": -4.23,
               "market_cap": 5288402084.0,
               "ext_session": {
-                "price": 103.17,
-                "change": -0.89,
-                "change_pct": -0.86,
+                "price": 102.82,
+                "change": -1.24,
+                "change_pct": -1.19,
                 "label": "盤前"
               },
               "intraday": [],
@@ -501114,7 +501116,7 @@
                 },
                 {
                   "date": "2025-12-18",
-                  "close": 459.06
+                  "close": 459.05
                 },
                 {
                   "date": "2025-12-19",
@@ -502311,7 +502313,7 @@
                 },
                 {
                   "date": "2026-01-22",
-                  "close": 659.45
+                  "close": 659.44
                 },
                 {
                   "date": "2026-01-23",
@@ -514099,9 +514101,9 @@
               "change_pct": 1.53,
               "market_cap": 3772696497.0,
               "ext_session": {
-                "price": 31.3,
-                "change": 0.03,
-                "change_pct": 0.1,
+                "price": 31.32,
+                "change": 0.05,
+                "change_pct": 0.16,
                 "label": "盤前"
               },
               "intraday": [],
@@ -519558,9 +519560,9 @@
               "change_pct": -0.03,
               "market_cap": 101409995260.0,
               "ext_session": {
-                "price": 118.9,
-                "change": -0.2,
-                "change_pct": -0.17,
+                "price": 119.04,
+                "change": -0.06,
+                "change_pct": -0.05,
                 "label": "盤前"
               },
               "intraday": [],
@@ -525021,9 +525023,9 @@
               "change_pct": -1.48,
               "market_cap": 255759122752.0,
               "ext_session": {
-                "price": 275.65,
-                "change": 5.04,
-                "change_pct": 1.86,
+                "price": 275.0,
+                "change": 4.39,
+                "change_pct": 1.62,
                 "label": "盤前"
               },
               "intraday": [],
@@ -526130,9 +526132,9 @@
               "change_pct": 8.31,
               "market_cap": 130962017899.0,
               "ext_session": {
-                "price": 181.76,
-                "change": 3.51,
-                "change_pct": 1.97,
+                "price": 179.06,
+                "change": 0.81,
+                "change_pct": 0.45,
                 "label": "盤前"
               },
               "intraday": [],
@@ -529402,9 +529404,9 @@
               "change_pct": 1.02,
               "market_cap": 383086797974.0,
               "ext_session": {
-                "price": 477.39,
-                "change": 10.78,
-                "change_pct": 2.31,
+                "price": 475.23,
+                "change": 8.62,
+                "change_pct": 1.85,
                 "label": "盤前"
               },
               "intraday": [],
@@ -530512,9 +530514,9 @@
               "change_pct": -1.59,
               "market_cap": 275488763301.0,
               "ext_session": {
-                "price": 269.5,
-                "change": 2.19,
-                "change_pct": 0.82,
+                "price": 269.0,
+                "change": 1.69,
+                "change_pct": 0.63,
                 "label": "盤前"
               },
               "intraday": [],
@@ -531622,9 +531624,9 @@
               "change_pct": -9.44,
               "market_cap": 303280713623.0,
               "ext_session": {
-                "price": 94.59,
-                "change": -2.93,
-                "change_pct": -3.0,
+                "price": 94.7,
+                "change": -2.82,
+                "change_pct": -2.89,
                 "label": "盤前"
               },
               "intraday": [],
@@ -532731,9 +532733,9 @@
               "change_pct": -3.75,
               "market_cap": 87669479050.0,
               "ext_session": {
-                "price": 85.45,
-                "change": 0.99,
-                "change_pct": 1.17,
+                "price": 85.51,
+                "change": 1.05,
+                "change_pct": 1.24,
                 "label": "盤前"
               },
               "intraday": [],
@@ -533840,9 +533842,9 @@
               "change_pct": -1.45,
               "market_cap": 143463076599.0,
               "ext_session": {
-                "price": 182.35,
-                "change": 2.12,
-                "change_pct": 1.18,
+                "price": 183.26,
+                "change": 3.03,
+                "change_pct": 1.68,
                 "label": "盤前"
               },
               "intraday": [],
@@ -540354,9 +540356,9 @@
               "change_pct": 2.78,
               "market_cap": 151678126090.0,
               "ext_session": {
-                "price": 257.92,
-                "change": 1.29,
-                "change_pct": 0.5,
+                "price": 255.0,
+                "change": -1.63,
+                "change_pct": -0.64,
                 "label": "盤前"
               },
               "intraday": [],
@@ -541463,9 +541465,9 @@
               "change_pct": 0.36,
               "market_cap": 85079125044.0,
               "ext_session": {
-                "price": 220.98,
-                "change": 2.38,
-                "change_pct": 1.09,
+                "price": 220.2,
+                "change": 1.6,
+                "change_pct": 0.73,
                 "label": "盤前"
               },
               "intraday": [],
@@ -542573,9 +542575,9 @@
               "change_pct": 1.52,
               "market_cap": 72888788490.0,
               "ext_session": {
-                "price": 281.0,
-                "change": 4.35,
-                "change_pct": 1.57,
+                "price": 280.75,
+                "change": 4.1,
+                "change_pct": 1.48,
                 "label": "盤前"
               },
               "intraday": [],
@@ -551241,9 +551243,9 @@
               "change_pct": -0.84,
               "market_cap": 183324550652.0,
               "ext_session": {
-                "price": 41.15,
-                "change": -0.08,
-                "change_pct": -0.19,
+                "price": 41.23,
+                "change": 0.0,
+                "change_pct": 0.0,
                 "label": "盤前"
               },
               "intraday": [],
@@ -553457,9 +553459,9 @@
               "change_pct": 1.27,
               "market_cap": 356375934001.0,
               "ext_session": {
-                "price": 145.85,
-                "change": 1.29,
-                "change_pct": 0.89,
+                "price": 145.48,
+                "change": 0.92,
+                "change_pct": 0.64,
                 "label": "盤前"
               },
               "intraday": [],
@@ -554566,9 +554568,9 @@
               "change_pct": 1.91,
               "market_cap": 164497775940.0,
               "ext_session": {
-                "price": 29.03,
-                "change": 0.17,
-                "change_pct": 0.59,
+                "price": 29.04,
+                "change": 0.18,
+                "change_pct": 0.62,
                 "label": "盤前"
               },
               "intraday": [],
@@ -555675,9 +555677,9 @@
               "change_pct": 1.64,
               "market_cap": 262531399352.0,
               "ext_session": {
-                "price": 488.1,
-                "change": 2.75,
-                "change_pct": 0.57,
+                "price": 487.86,
+                "change": 2.51,
+                "change_pct": 0.52,
                 "label": "盤前"
               },
               "intraday": [],
@@ -556785,9 +556787,9 @@
               "change_pct": 2.74,
               "market_cap": 138771317269.0,
               "ext_session": {
-                "price": 552.62,
-                "change": 5.28,
-                "change_pct": 0.96,
+                "price": 551.84,
+                "change": 4.5,
+                "change_pct": 0.82,
                 "label": "盤前"
               },
               "intraday": [],
@@ -557895,9 +557897,9 @@
               "change_pct": 1.74,
               "market_cap": 105379351854.0,
               "ext_session": {
-                "price": 1025.0,
-                "change": 6.16,
-                "change_pct": 0.6,
+                "price": 1026.61,
+                "change": 7.77,
+                "change_pct": 0.76,
                 "label": "盤前"
               },
               "intraday": [],
@@ -559005,9 +559007,9 @@
               "change_pct": 1.82,
               "market_cap": 216960029672.0,
               "ext_session": {
-                "price": 176.01,
-                "change": 1.09,
-                "change_pct": 0.62,
+                "price": 175.88,
+                "change": 0.96,
+                "change_pct": 0.55,
                 "label": "盤前"
               },
               "intraday": [],
@@ -567855,9 +567857,9 @@
               "change_pct": 0.63,
               "market_cap": 146155387991.0,
               "ext_session": {
-                "price": 424.0,
-                "change": 2.37,
-                "change_pct": 0.56,
+                "price": 422.23,
+                "change": 0.6,
+                "change_pct": 0.14,
                 "label": "盤前"
               },
               "intraday": [],
@@ -568965,9 +568967,9 @@
               "change_pct": 1.66,
               "market_cap": 179792858499.0,
               "ext_session": {
-                "price": 104.89,
-                "change": 1.08,
-                "change_pct": 1.04,
+                "price": 104.45,
+                "change": 0.64,
+                "change_pct": 0.61,
                 "label": "盤前"
               },
               "intraday": [],
@@ -570074,9 +570076,9 @@
               "change_pct": 0.84,
               "market_cap": 120408762655.0,
               "ext_session": {
-                "price": 319.1,
-                "change": 2.81,
-                "change_pct": 0.89,
+                "price": 319.0,
+                "change": 2.71,
+                "change_pct": 0.86,
                 "label": "盤前"
               },
               "intraday": [],
@@ -571183,9 +571185,9 @@
               "change_pct": 1.97,
               "market_cap": 65182814568.0,
               "ext_session": {
-                "price": 45.5,
-                "change": 0.53,
-                "change_pct": 1.18,
+                "price": 45.39,
+                "change": 0.42,
+                "change_pct": 0.93,
                 "label": "盤前"
               },
               "intraday": [],
@@ -576005,7 +576007,7 @@
                 },
                 {
                   "date": "2026-04-13",
-                  "close": 861.95
+                  "close": 861.94
                 },
                 {
                   "date": "2026-04-14",
@@ -576045,7 +576047,7 @@
                 },
                 {
                   "date": "2026-04-27",
-                  "close": 825.8
+                  "close": 825.81
                 },
                 {
                   "date": "2026-04-28",
@@ -586580,8 +586582,8 @@
               "change_pct": 1.71,
               "market_cap": 72152273861.0,
               "ext_session": {
-                "price": 275.99,
-                "change": 2.17,
+                "price": 275.97,
+                "change": 2.15,
                 "change_pct": 0.79,
                 "label": "盤前"
               },
@@ -593122,10 +593124,10 @@
               "change_pct": 0.35,
               "market_cap": 132385736913.0,
               "ext_session": {
-                "price": 229.16,
-                "change": 0.0,
-                "change_pct": 0.0,
-                "label": "盤後"
+                "price": 230.72,
+                "change": 1.56,
+                "change_pct": 0.68,
+                "label": "盤前"
               },
               "intraday": [],
               "history": [
@@ -594231,9 +594233,9 @@
               "change_pct": 0.91,
               "market_cap": 144154673549.0,
               "ext_session": {
-                "price": 380.02,
-                "change": 2.73,
-                "change_pct": 0.72,
+                "price": 380.56,
+                "change": 3.27,
+                "change_pct": 0.87,
                 "label": "盤前"
               },
               "intraday": [],
@@ -599720,9 +599722,9 @@
               "change_pct": 0.15,
               "market_cap": 799185295120.0,
               "ext_session": {
-                "price": 434.84,
-                "change": 3.87,
-                "change_pct": 0.9,
+                "price": 433.99,
+                "change": 3.02,
+                "change_pct": 0.7,
                 "label": "盤前"
               },
               "intraday": [],
@@ -600829,9 +600831,9 @@
               "change_pct": 0.18,
               "market_cap": 581997909580.0,
               "ext_session": {
-                "price": 672.56,
-                "change": 4.5,
-                "change_pct": 0.67,
+                "price": 672.1,
+                "change": 4.04,
+                "change_pct": 0.61,
                 "label": "盤前"
               },
               "intraday": [],
@@ -600878,7 +600880,7 @@
                 },
                 {
                   "date": "2025-12-19",
-                  "close": 568.57
+                  "close": 568.58
                 },
                 {
                   "date": "2025-12-22",
@@ -605265,9 +605267,9 @@
               "change_pct": 1.75,
               "market_cap": 136009482198.0,
               "ext_session": {
-                "price": 469.0,
-                "change": -0.16,
-                "change_pct": -0.03,
+                "price": 468.38,
+                "change": -0.78,
+                "change_pct": -0.17,
                 "label": "盤前"
               },
               "intraday": [],
@@ -618275,9 +618277,9 @@
               "change_pct": -0.95,
               "market_cap": 844085533652.0,
               "ext_session": {
-                "price": 317.68,
-                "change": -0.17,
-                "change_pct": -0.05,
+                "price": 317.5,
+                "change": -0.35,
+                "change_pct": -0.11,
                 "label": "盤前"
               },
               "intraday": [],
@@ -619384,9 +619386,9 @@
               "change_pct": -1.45,
               "market_cap": 322929775204.0,
               "ext_session": {
-                "price": 46.77,
-                "change": -0.03,
-                "change_pct": -0.07,
+                "price": 46.7,
+                "change": -0.1,
+                "change_pct": -0.21,
                 "label": "盤前"
               },
               "intraday": [],
@@ -620493,9 +620495,9 @@
               "change_pct": -0.58,
               "market_cap": 241919108052.0,
               "ext_session": {
-                "price": 80.77,
-                "change": 0.18,
-                "change_pct": 0.22,
+                "price": 80.64,
+                "change": 0.05,
+                "change_pct": 0.06,
                 "label": "盤前"
               },
               "intraday": [],
@@ -621602,9 +621604,9 @@
               "change_pct": -0.88,
               "market_cap": 192980282836.0,
               "ext_session": {
-                "price": 116.15,
-                "change": -0.44,
-                "change_pct": -0.38,
+                "price": 115.81,
+                "change": -0.78,
+                "change_pct": -0.67,
                 "label": "盤前"
               },
               "intraday": [],
@@ -622711,9 +622713,9 @@
               "change_pct": -2.74,
               "market_cap": 236372155380.0,
               "ext_session": {
-                "price": 811.23,
-                "change": -8.27,
-                "change_pct": -1.01,
+                "price": 810.0,
+                "change": -9.5,
+                "change_pct": -1.16,
                 "label": "盤前"
               },
               "intraday": [],
@@ -636800,9 +636802,9 @@
               "change_pct": -2.73,
               "market_cap": 127668018340.0,
               "ext_session": {
-                "price": 74.6,
-                "change": -0.44,
-                "change_pct": -0.59,
+                "price": 74.9,
+                "change": -0.14,
+                "change_pct": -0.19,
                 "label": "盤前"
               },
               "intraday": [],
@@ -637909,9 +637911,9 @@
               "change_pct": -0.71,
               "market_cap": 155150830239.0,
               "ext_session": {
-                "price": 90.18,
-                "change": 0.29,
-                "change_pct": 0.32,
+                "price": 90.21,
+                "change": 0.32,
+                "change_pct": 0.36,
                 "label": "盤前"
               },
               "intraday": [],
@@ -639018,9 +639020,9 @@
               "change_pct": -1.18,
               "market_cap": 185476125878.0,
               "ext_session": {
-                "price": 1142.66,
-                "change": -2.04,
-                "change_pct": -0.18,
+                "price": 1139.5,
+                "change": -5.2,
+                "change_pct": -0.45,
                 "label": "盤前"
               },
               "intraday": [],
@@ -640127,9 +640129,9 @@
               "change_pct": -1.75,
               "market_cap": 150445433477.0,
               "ext_session": {
-                "price": 121.84,
-                "change": -0.04,
-                "change_pct": -0.03,
+                "price": 121.53,
+                "change": -0.35,
+                "change_pct": -0.29,
                 "label": "盤前"
               },
               "intraday": [],
@@ -645616,9 +645618,9 @@
               "change_pct": -1.62,
               "market_cap": 268351530421.0,
               "ext_session": {
-                "price": 571.0,
-                "change": -15.44,
-                "change_pct": -2.63,
+                "price": 569.5,
+                "change": -16.94,
+                "change_pct": -2.89,
                 "label": "盤前"
               },
               "intraday": [],
@@ -645701,7 +645703,7 @@
                 },
                 {
                   "date": "2026-01-05",
-                  "close": 610.9
+                  "close": 610.91
                 },
                 {
                   "date": "2026-01-06",
@@ -662996,10 +662998,10 @@
               "change_pct": 3.3,
               "market_cap": 87085518816.0,
               "ext_session": {
-                "price": 186.0,
-                "change": -1.78,
-                "change_pct": -0.95,
-                "label": "盤後"
+                "price": 189.0,
+                "change": 1.22,
+                "change_pct": 0.65,
+                "label": "盤前"
               },
               "intraday": [],
               "history": [
@@ -664466,7 +664468,7 @@
                 },
                 {
                   "date": "2026-04-15",
-                  "close": 1037.62
+                  "close": 1037.61
                 },
                 {
                   "date": "2026-04-16",
@@ -676225,9 +676227,9 @@
               "change_pct": 1.74,
               "market_cap": 111927035553.0,
               "ext_session": {
-                "price": 151.32,
-                "change": 0.82,
-                "change_pct": 0.55,
+                "price": 151.01,
+                "change": 0.51,
+                "change_pct": 0.34,
                 "label": "盤前"
               },
               "intraday": [],
@@ -677335,9 +677337,9 @@
               "change_pct": -0.94,
               "market_cap": 107688101329.0,
               "ext_session": {
-                "price": 180.77,
-                "change": 0.31,
-                "change_pct": 0.17,
+                "price": 180.62,
+                "change": 0.16,
+                "change_pct": 0.09,
                 "label": "盤前"
               },
               "intraday": [],
@@ -679724,7 +679726,7 @@
                 },
                 {
                   "date": "2026-02-04",
-                  "close": 308.25
+                  "close": 308.26
                 },
                 {
                   "date": "2026-02-05",
@@ -679732,7 +679734,7 @@
                 },
                 {
                   "date": "2026-02-06",
-                  "close": 313.82
+                  "close": 313.81
                 },
                 {
                   "date": "2026-02-09",
@@ -680664,9 +680666,9 @@
               "change_pct": -1.04,
               "market_cap": 88163772332.0,
               "ext_session": {
-                "price": 328.0,
-                "change": -1.62,
-                "change_pct": -0.49,
+                "price": 326.49,
+                "change": -3.13,
+                "change_pct": -0.95,
                 "label": "盤前"
               },
               "intraday": [],
@@ -690421,8 +690423,8 @@
               "change_pct": 1.3,
               "market_cap": 200894575602.0,
               "ext_session": {
-                "price": 286.77,
-                "change": 2.13,
+                "price": 286.78,
+                "change": 2.14,
                 "change_pct": 0.75,
                 "label": "盤前"
               },
@@ -692640,9 +692642,9 @@
               "change_pct": 0.13,
               "market_cap": 48891284737.0,
               "ext_session": {
-                "price": 38.69,
-                "change": 0.04,
-                "change_pct": 0.1,
+                "price": 38.64,
+                "change": -0.01,
+                "change_pct": -0.03,
                 "label": "盤前"
               },
               "intraday": [],
@@ -693749,9 +693751,9 @@
               "change_pct": 1.0,
               "market_cap": 45228412892.0,
               "ext_session": {
-                "price": 168.59,
-                "change": -0.01,
-                "change_pct": -0.01,
+                "price": 169.14,
+                "change": 0.54,
+                "change_pct": 0.32,
                 "label": "盤前"
               },
               "intraday": [],
@@ -694999,7 +695001,7 @@
                 },
                 {
                   "date": "2026-01-26",
-                  "close": 65.52
+                  "close": 65.51
                 },
                 {
                   "date": "2026-01-27",
@@ -704617,9 +704619,9 @@
               "change_pct": 0.42,
               "market_cap": 407651721083.0,
               "ext_session": {
-                "price": 177.56,
-                "change": 1.68,
-                "change_pct": 0.96,
+                "price": 177.78,
+                "change": 1.9,
+                "change_pct": 1.08,
                 "label": "盤前"
               },
               "intraday": [],
@@ -705726,9 +705728,9 @@
               "change_pct": 0.92,
               "market_cap": 411778097595.0,
               "ext_session": {
-                "price": 96.66,
-                "change": 0.94,
-                "change_pct": 0.98,
+                "price": 96.74,
+                "change": 1.02,
+                "change_pct": 1.07,
                 "label": "盤前"
               },
               "intraday": [],
@@ -706835,9 +706837,9 @@
               "change_pct": -0.96,
               "market_cap": 188289933754.0,
               "ext_session": {
-                "price": 139.58,
-                "change": 1.41,
-                "change_pct": 1.02,
+                "price": 139.69,
+                "change": 1.52,
+                "change_pct": 1.1,
                 "label": "盤前"
               },
               "intraday": [],
@@ -707945,9 +707947,9 @@
               "change_pct": 1.37,
               "market_cap": 297110930419.0,
               "ext_session": {
-                "price": 191.93,
-                "change": 1.31,
-                "change_pct": 0.69,
+                "price": 191.73,
+                "change": 1.11,
+                "change_pct": 0.58,
                 "label": "盤前"
               },
               "intraday": [],
@@ -709054,9 +709056,9 @@
               "change_pct": -3.69,
               "market_cap": 51599633491.0,
               "ext_session": {
-                "price": 34.84,
-                "change": 0.1,
-                "change_pct": 0.29,
+                "price": 34.93,
+                "change": 0.19,
+                "change_pct": 0.55,
                 "label": "盤前"
               },
               "intraday": [],
@@ -717730,9 +717732,9 @@
               "change_pct": 0.89,
               "market_cap": 489675655996.0,
               "ext_session": {
-                "price": 1115.07,
-                "change": 10.03,
-                "change_pct": 0.91,
+                "price": 1115.02,
+                "change": 9.98,
+                "change_pct": 0.9,
                 "label": "盤前"
               },
               "intraday": [],
@@ -718063,7 +718065,7 @@
                 },
                 {
                   "date": "2026-04-06",
-                  "close": 986.26
+                  "close": 986.25
                 },
                 {
                   "date": "2026-04-07",
