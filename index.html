@@ -1090,15 +1090,62 @@
       URL.revokeObjectURL(url);
     }
 
-    const MACRO_CALENDAR_CATEGORIES = [
-      { id: "fomc", categoryName: "🏦 FOMC 利率決策", badgeColor: "bg-blue-500/20 text-blue-300 border-blue-500/30", accentBorder: "border-l-4 border-l-blue-500", schedule: [{ title: "12月 FOMC 利率決策 & 點陣圖", time: "2026-12-10T03:00:00+08:00", note: "含經濟預測摘要 (SEP) 與主席記者會" }], latestRelease: { period: "2026年10月 FOMC 會議 (10/28 發布)", actual: "3.75% – 4.00%", momText: "本月變動：0 bps (按兵不動)", expected: "3.75% – 4.00%", prior: "3.75% – 4.00% (9月升1碼)", priorNote: "2026年9月會議升息 +25 bps", verdictBadge: "符合預期・鷹派暫停", verdictColor: "text-amber-300 bg-amber-500/20 border-amber-500/30", subMetrics: [{ label: "聯邦資金利率目標區間", val: "3.75% – 4.00%" }, { label: "12月會議市場隱含升息機率", val: "約 80% – 88% 機率升息 25 bps" }], impacts: ["聯準會在 9 月升息 1 碼後，於 10 月會議選擇暫停觀察，保留後續彈性。"], sourceName: "美國聯準會 (Federal Reserve Board)", sourceLinks: [{ label: "Fed FOMC 官方聲明", url: "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm" }] } },
-      { id: "nfp", categoryName: "👷 美國非農就業 (NFP)", badgeColor: "bg-emerald-500/20 text-emerald-300 border-emerald-500/30", accentBorder: "border-l-4 border-l-emerald-500", schedule: [{ title: "美國 11 月非農就業報告", time: "2026-12-04T21:30:00+08:00", note: "BLS 官方公布就業人數與失業率" }], latestRelease: { period: "2026年10月 非農就業報告 (11/06 發布)", actual: "+16.5 萬人 (失業率 4.1%)", momText: "總就業月增率：+0.10% MoM", expected: "+6.5 萬人 (失業率 4.2%)", prior: "+6.0 萬人 (上修)", priorNote: "9月初值 +2.9萬上修至 +6.0萬", verdictBadge: "遠超預期 (+10萬人)", verdictColor: "text-rose-300 bg-rose-500/20 border-rose-500/30", subMetrics: [{ label: "10月非農新增就業人數", val: "+165,000 人" }, { label: "10月官方失業率 (U-3)", val: "4.1%" }], impacts: ["10 月非農新增就業達 16.5 萬人，遠超市場預期，破除經濟衰退疑慮。"], sourceName: "美國勞工統計局 (BLS)", sourceLinks: [{ label: "BLS 就業報告 PDF", url: "https://www.bls.gov/news.release/pdf/empsit.pdf" }] } },
-      { id: "cpi", categoryName: "🔥 美國 CPI 通膨數據", badgeColor: "bg-rose-500/20 text-rose-300 border-rose-500/30", accentBorder: "border-l-4 border-l-rose-500", schedule: [{ title: "美國 11 月 CPI 消費者物價指數", time: "2026-12-10T21:30:00+08:00", note: "FOMC 會後隔日關鍵通膨驗證" }], latestRelease: { period: "2026年10月 CPI 報告 (11/10 發布)", actual: "整體月增 +0.4% MoM", momText: "核心 CPI 月增：+0.3% MoM", expected: "整體 +0.3% / 核心 +0.2%", prior: "整體 +0.6% / 核心 +0.3%", priorNote: "9月整體月增 +0.6%", verdictBadge: "高於預期 (+0.1%)", verdictColor: "text-rose-300 bg-rose-500/20 border-rose-500/30", subMetrics: [{ label: "10月整體 CPI 月增率", val: "+0.4% MoM" }, { label: "10月核心 CPI 月增率", val: "+0.3% MoM" }], impacts: ["10 月整體 CPI 月增 +0.4%，核心 CPI 連三個月 +0.3% MoM。"], sourceName: "美國勞工統計局 (BLS)", sourceLinks: [{ label: "BLS CPI 報告 PDF", url: "https://www.bls.gov/news.release/pdf/cpi.pdf" }] } },
-      { id: "ppi", categoryName: "🏭 美國 PPI 生產者物價", badgeColor: "bg-amber-500/20 text-amber-300 border-amber-500/30", accentBorder: "border-l-4 border-l-amber-500", schedule: [{ title: "美國 11 月 PPI 生產者物價指數", time: "2026-12-15T21:30:00+08:00", note: "PCE 通膨領先指標與供應鏈成本" }], latestRelease: { period: "2026年10月 PPI 報告 (11/13 發布)", actual: "年增 +6.5% YoY", momText: "月增率：+0.3% MoM (核心 +0.3%)", expected: "月增 +0.4% MoM", prior: "年增 +6.3% / 月增 +1.4%", priorNote: "9月 PPI 月增 +1.4%", verdictBadge: "月增降溫・年增創高", verdictColor: "text-emerald-300 bg-emerald-500/20 border-emerald-500/30", subMetrics: [{ label: "10月最終需求 PPI", val: "+0.3% MoM / +6.5% YoY" }, { label: "核心 PPI", val: "+0.5% MoM / +4.9% YoY" }], impacts: ["10 月最終需求 PPI 月增率回落至 +0.3%，帶來短線喘息空間。"], sourceName: "美國勞工統計局 (BLS)", sourceLinks: [{ label: "BLS PPI 報告 PDF", url: "https://www.bls.gov/news.release/pdf/ppi.pdf" }] } },
-      { id: "pce", categoryName: "💳 美國 PCE 物價指數", badgeColor: "bg-cyan-500/20 text-cyan-300 border-cyan-500/30", accentBorder: "border-l-4 border-l-cyan-500", schedule: [{ title: "美國 11 月 PCE 個人消費支出物價", time: "2026-12-23T21:30:00+08:00", note: "聯準會最重視之核心通膨指標 (BEA)" }, { title: "美國 12 月 PCE 個人消費支出物價", time: "2027-02-04T21:30:00+08:00", note: "聯準會最重視之核心通膨指標 (BEA)" }, { title: "美國 1 月 PCE 個人消費支出物價", time: "2027-03-09T21:30:00+08:00", note: "聯準會最重視之核心通膨指標 (BEA)" }], latestRelease: { period: "2026年10月 PCE 報告 (11/25 發布)", actual: "整體 +3.8% / 核心 +3.3%", momText: "月增率：整體 +0.3% / 核心 +0.3% MoM", expected: "核心年增 +3.2% (月增 +0.3%)", prior: "整體 +3.6% / 核心 +3.1%", priorNote: "9月整體 +3.6%、核心 +3.1%", verdictBadge: "核心高於預期 (+0.1%)", verdictColor: "text-rose-300 bg-rose-500/20 border-rose-500/30", subMetrics: [{ label: "10月整體 PCE", val: "+3.8% YoY / +0.3% MoM" }, { label: "10月核心 PCE", val: "+3.3% YoY / +0.3% MoM" }], impacts: ["10 月核心 PCE 年增升至 +3.3%，高於市場預期 +3.2%，強化聯準會對通膨黏性的戒心，市場聚焦 12/23 將公布的 11 月數據。"], sourceName: "美國經濟分析局 (BEA)", sourceLinks: [{ label: "BEA PCE 官方報告專區", url: "https://www.bea.gov/data/personal-consumption-expenditures-price-index" }] } },
-      { id: "retail", categoryName: "🛍️ 美國零售銷售數據", badgeColor: "bg-pink-500/20 text-pink-300 border-pink-500/30", accentBorder: "border-l-4 border-l-pink-500", schedule: [{ title: "美國 11 月零售銷售 (Retail Sales)", time: "2026-12-16T21:30:00+08:00", note: "佔美國 GDP 近 70% 之內需消費指標" }], latestRelease: { period: "2026年10月 零售銷售 (11/17 發布)", actual: "$7,482 億 (月增 +0.4%)", momText: "月增率：+0.4% MoM (核心 +0.3%)", expected: "月增 +0.3% MoM", prior: "月增 +0.8% MoM", priorNote: "9月月增 +0.8%", verdictBadge: "溫和優於預期 (+0.1%)", verdictColor: "text-emerald-300 bg-emerald-500/20 border-emerald-500/30", subMetrics: [{ label: "10月零售總銷售額", val: "$7,482.10 億美元 (+0.4% MoM)" }, { label: "核心零售銷售", val: "+0.3% MoM / +4.9% YoY" }], impacts: ["10 月零售銷售月增 +0.4% 略優於預期，展現年底消費旺季動能。"], sourceName: "美國人口普查局 (Census Bureau)", sourceLinks: [{ label: "Census 零售銷售 PDF", url: "https://www.census.gov/retail/marts/www/marts_current.pdf" }] } },
-      { id: "earnings", categoryName: "🎙️ 超級財報 / 法說會", badgeColor: "bg-purple-500/20 text-purple-300 border-purple-500/30", accentBorder: "border-l-4 border-l-purple-500", schedule: [{ title: "AVGO 博通財報 & 台積電月營收", time: "2026-12-10T13:30:00+08:00", note: "關注客製化 AI ASIC 與 CoWoS 產能" }], latestRelease: { period: "NVDA 輝達 Q3 財報 & 台積電營收實績", actual: "營收年增 +78.4% YoY", momText: "資料中心季增：+17.5% QoQ", expected: "毛利率財測 74.5%–75.5%", prior: "實際毛利率 75.0%", priorNote: "Blackwell 全面放量出貨", verdictBadge: "營收與財測雙雙優於預期", verdictColor: "text-amber-300 bg-amber-500/20 border-amber-500/30", subMetrics: [{ label: "2330 台積電 10月營收", val: "3,142.4 億元 (+24.8% MoM)" }, { label: "NVDA 下季營收指引", val: "預估再季增 +12%" }], impacts: ["輝達財報與台積電單月營收雙雙確立 AI 算力基建需求。"], sourceName: "公開資訊觀測站 (MOPS) & NVIDIA IR", sourceLinks: [{ label: "MOPS 官網", url: "https://mops.twse.com.tw/mops/#/web/home" }] } }
+    // 總經日曆：優先直接讀取 update_data.py 自動同步之 globalMarketData.macro_calendar，以下僅作尚未載入 JSON 時的初始備援
+    const DEFAULT_MACRO_CALENDAR_CATEGORIES = [
+      { id: "fomc", categoryName: "🏦 FOMC 利率決策", badgeColor: "bg-blue-500/20 text-blue-300 border-blue-500/30", accentBorder: "border-l-4 border-l-blue-500",
+        schedule: [
+          { title: "12月 FOMC 利率決策 & 點陣圖", time: "2026-12-10T03:00:00+08:00", note: "含經濟預測摘要 (SEP) 與主席記者會" },
+          { title: "1月 FOMC 利率決策會議", time: "2027-01-28T03:00:00+08:00", note: "新年首場聯準會貨幣政策會議" },
+          { title: "3月 FOMC 利率決策 & 點陣圖", time: "2027-03-18T02:00:00+08:00", note: "季度經濟預測摘要與點陣圖更新" }
+        ],
+        latestRelease: { period: "官方數據同步中", actual: "載入中", momText: "自動對接聯準會 / FRED", expected: "依市場共識", prior: "--", priorNote: "", verdictBadge: "自動同步", verdictColor: "text-amber-300 bg-amber-500/20 border-amber-500/30", subMetrics: [], impacts: ["正在從 market_data.json 載入聯準會最新官方排程與實績。"], sourceName: "美國聯準會 (Fed) / FRED", sourceLinks: [{ label: "Fed FOMC 官方日曆", url: "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm" }] }
+      },
+      { id: "nfp", categoryName: "👷 美國非農就業 (NFP)", badgeColor: "bg-emerald-500/20 text-emerald-300 border-emerald-500/30", accentBorder: "border-l-4 border-l-emerald-500",
+        schedule: [
+          { title: "美國 12 月非農就業報告", time: "2027-01-08T21:30:00+08:00", note: "BLS 官方公布非農新增就業人數與失業率" },
+          { title: "美國 1 月非農就業報告", time: "2027-02-05T21:30:00+08:00", note: "BLS 官方公布非農新增就業人數與失業率" }
+        ],
+        latestRelease: { period: "官方數據同步中", actual: "載入中", momText: "自動對接 BLS / FRED", expected: "依市場共識", prior: "--", priorNote: "", verdictBadge: "自動同步", verdictColor: "text-emerald-300 bg-emerald-500/20 border-emerald-500/30", subMetrics: [], impacts: ["正在從 market_data.json 載入 BLS 最新非農官方排程與實績。"], sourceName: "美國勞工統計局 (BLS) / FRED", sourceLinks: [{ label: "BLS 就業報告 PDF", url: "https://www.bls.gov/news.release/pdf/empsit.pdf" }] }
+      },
+      { id: "cpi", categoryName: "🔥 美國 CPI 通膨數據", badgeColor: "bg-rose-500/20 text-rose-300 border-rose-500/30", accentBorder: "border-l-4 border-l-rose-500",
+        schedule: [
+          { title: "美國 11 月 CPI 消費者物價指數", time: "2026-12-10T21:30:00+08:00", note: "BLS 官方公布消費者物價指數" },
+          { title: "美國 12 月 CPI 消費者物價指數", time: "2027-01-13T21:30:00+08:00", note: "BLS 官方公布消費者物價指數" }
+        ],
+        latestRelease: { period: "官方數據同步中", actual: "載入中", momText: "自動對接 BLS / FRED", expected: "依市場共識", prior: "--", priorNote: "", verdictBadge: "自動同步", verdictColor: "text-rose-300 bg-rose-500/20 border-rose-500/30", subMetrics: [], impacts: ["正在從 market_data.json 載入 BLS 最新 CPI 官方排程與實績。"], sourceName: "美國勞工統計局 (BLS) / FRED", sourceLinks: [{ label: "BLS CPI 報告 PDF", url: "https://www.bls.gov/news.release/pdf/cpi.pdf" }] }
+      },
+      { id: "ppi", categoryName: "🏭 美國 PPI 生產者物價", badgeColor: "bg-amber-500/20 text-amber-300 border-amber-500/30", accentBorder: "border-l-4 border-l-amber-500",
+        schedule: [
+          { title: "美國 11 月 PPI 生產者物價指數", time: "2026-12-15T21:30:00+08:00", note: "BLS 官方公布生產者物價指數" },
+          { title: "美國 12 月 PPI 生產者物價指數", time: "2027-01-14T21:30:00+08:00", note: "BLS 官方公布生產者物價指數" }
+        ],
+        latestRelease: { period: "官方數據同步中", actual: "載入中", momText: "自動對接 BLS / FRED", expected: "依市場共識", prior: "--", priorNote: "", verdictBadge: "自動同步", verdictColor: "text-amber-300 bg-amber-500/20 border-amber-500/30", subMetrics: [], impacts: ["正在從 market_data.json 載入 BLS 最新 PPI 官方排程與實績。"], sourceName: "美國勞工統計局 (BLS) / FRED", sourceLinks: [{ label: "BLS PPI 報告 PDF", url: "https://www.bls.gov/news.release/pdf/ppi.pdf" }] }
+      },
+      { id: "pce", categoryName: "💳 美國 PCE 物價指數", badgeColor: "bg-cyan-500/20 text-cyan-300 border-cyan-500/30", accentBorder: "border-l-4 border-l-cyan-500",
+        schedule: [
+          { title: "美國 11 月 PCE 個人消費支出物價", time: "2026-12-23T21:30:00+08:00", note: "聯準會最重視之核心通膨指標 (BEA)" },
+          { title: "美國 12 月 PCE 個人消費支出物價", time: "2027-02-04T21:30:00+08:00", note: "聯準會最重視之核心通膨指標 (BEA)" }
+        ],
+        latestRelease: { period: "官方數據同步中", actual: "載入中", momText: "自動對接 BEA / FRED", expected: "依市場共識", prior: "--", priorNote: "", verdictBadge: "自動同步", verdictColor: "text-cyan-300 bg-cyan-500/20 border-cyan-500/30", subMetrics: [], impacts: ["正在從 market_data.json 載入 BEA 最新 PCE 官方排程與實績。"], sourceName: "美國經濟分析局 (BEA) / FRED", sourceLinks: [{ label: "BEA PCE 官方報告專區", url: "https://www.bea.gov/data/personal-consumption-expenditures-price-index" }] }
+      },
+      { id: "retail", categoryName: "🛍️ 美國零售銷售數據", badgeColor: "bg-pink-500/20 text-pink-300 border-pink-500/30", accentBorder: "border-l-4 border-l-pink-500",
+        schedule: [
+          { title: "美國 11 月零售銷售 (Retail Sales)", time: "2026-12-16T21:30:00+08:00", note: "佔美國 GDP 近 70% 之內需消費指標" },
+          { title: "美國 12 月零售銷售 (Retail Sales)", time: "2027-01-15T21:30:00+08:00", note: "美國人口普查局官方公布" }
+        ],
+        latestRelease: { period: "官方數據同步中", actual: "載入中", momText: "自動對接 Census / FRED", expected: "依市場共識", prior: "--", priorNote: "", verdictBadge: "自動同步", verdictColor: "text-pink-300 bg-pink-500/20 border-pink-500/30", subMetrics: [], impacts: ["正在從 market_data.json 載入 Census 最新零售銷售官方排程與實績。"], sourceName: "美國人口普查局 (Census) / FRED", sourceLinks: [{ label: "Census 零售銷售 PDF", url: "https://www.census.gov/retail/marts/www/marts_current.pdf" }] }
+      },
+      { id: "earnings", categoryName: "🎙️ 超級財報 / 法說會", badgeColor: "bg-purple-500/20 text-purple-300 border-purple-500/30", accentBorder: "border-l-4 border-l-purple-500",
+        schedule: [{ title: "台積電月營收公布 (每月10日前)", time: "2026-12-10T13:30:00+08:00", note: "公開資訊觀測站 (MOPS) 自動同步" }],
+        latestRelease: { period: "2330 台積電官方月營收同步中", actual: "載入中", momText: "自動對接證交所 OpenAPI", expected: "MOPS 即時同步", prior: "--", priorNote: "", verdictBadge: "自動同步", verdictColor: "text-purple-300 bg-purple-500/20 border-purple-500/30", subMetrics: [], impacts: ["正在從公開資訊觀測站同步台積電最新單月營收實績。"], sourceName: "公開資訊觀測站 (MOPS OpenAPI)", sourceLinks: [{ label: "MOPS 官網", url: "https://mops.twse.com.tw/mops/#/web/home" }] }
+      }
     ];
+
+    function getActiveMacroCalendarCategories() {
+      const live = globalMarketData?.macro_calendar;
+      if (Array.isArray(live) && live.length >= 7) return live;
+      return DEFAULT_MACRO_CALENDAR_CATEGORIES;
+    }
 
     // ==================== 重大政經與巨頭新聞專區 & 互動式每日深度報告 ====================
     function switchHighImpactNewsTab(tabKey) {
@@ -1286,6 +1333,28 @@
       const usTopSyms = usTopSectors.slice(0, 2).flatMap(s => (s.leaders || []).slice(0, 2).map(l => l.symbol));
       const nowStr = new Date().toLocaleString("zh-TW", { timeZone: "Asia/Taipei", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", hour12: false });
 
+      // 動態從自動同步的總經日曆抽出最近 3 場即將公布的總經事件
+      const nowMs = Date.now();
+      const upcomingMacroAuto = getActiveMacroCalendarCategories()
+        .filter(c => c.id !== "earnings")
+        .map(c => {
+          const nextEvt = (c.schedule || []).find(e => new Date(e.time).getTime() > nowMs);
+          if (!nextEvt) return null;
+          const dt = new Date(nextEvt.time);
+          const dateLabel = `${String(dt.getMonth() + 1).padStart(2, "0")}/${String(dt.getDate()).padStart(2, "0")} ${String(dt.getHours()).padStart(2, "0")}:${String(dt.getMinutes()).padStart(2, "0")}`;
+          return {
+            ts: dt.getTime(),
+            date: dateLabel,
+            event: `${c.categoryName.split(" ")[0]} ${nextEvt.title}`,
+            consensus: `最新實績：${c.latestRelease?.actual || "同步中"}`,
+            impact: nextEvt.note || "牽動美債殖利率與聯準會政策預期",
+            macroId: c.id
+          };
+        })
+        .filter(Boolean)
+        .sort((a, b) => a.ts - b.ts)
+        .slice(0, 3);
+
       const reportObj = {
         report_date: `${nowStr} CST`,
         headline: `台股加權報 ${twii.price} (${twii.pct})、櫃買報 ${twoii.price} (${twoii.pct})、納斯達克 100 指數報 ${ndx.price} (${ndx.pct})、上市融資維持率 ${ratePt.val ?? '--'}%`,
@@ -1358,12 +1427,12 @@
             symbols: ["^TNX", "US2Y", "^NDX", "NVDA"]
           }
         ],
-        upcoming_macro_week: [
-          { date: "每週四 21:30", event: "👷 美國初領失業金人數 (Initial Jobless Claims)", consensus: "高頻追蹤美國勞動市場", impact: "牽動美債殖利率與聯準會政策預期", macroId: "nfp" },
-          { date: "12/23 21:30", event: "💳 美國 11 月核心 PCE 物價指數", consensus: "聯準會首選核心通膨指標", impact: "驗證通膨黏性與後續利率路徑", macroId: "pce" }
+        upcoming_macro_week: upcomingMacroAuto.length ? upcomingMacroAuto : [
+          { date: "自動同步中", event: "📊 總經排程自動對接官方日曆", consensus: "Fed / BLS / BEA / Census", impact: "點擊上方總經日曆卡片檢視最新實績", macroId: "fomc" }
         ],
         upcoming_earnings_week: [
-          { date: "近期追蹤", ticker: "DELL", name: "戴爾 (Dell) 財報法說會", focus: "AI 伺服器在手訂單積壓金額 (Backlog) 與毛利率" }
+          { date: "每月 10 日前", ticker: "2330.TW", name: "台積電官方月營收公布 (MOPS)", focus: "先進製程稼動率與 AI 伺服器訂單動能" },
+          { date: "焦點追蹤", ticker: "NVDA", name: "輝達 (NVIDIA) 與美股 AI 權值動態", focus: "資料中心 GPU 出貨節奏與毛利率表現" }
         ]
       };
       lastBuiltDailyReport = reportObj;
@@ -1512,6 +1581,7 @@
       return {
         last_updated: "正在同步最新市場數據...",
         index_constituents: { tw0050: [], sp500: [], ndx100: [] },
+        macro_calendar: [],
         high_impact_news: [],
         indices: [mk("^GSPC", "S&P 500 指數", "index"), mk("^DJI", "道瓊工業指數", "index"), mk("^NDX", "納斯達克 100 指數", "index"), mk("^SOX", "費城半導體指數", "index"), mk("^RUT", "羅素 2000 指數", "index"), mk("^TWII", "台灣加權指數", "index"), mk("^TWOII", "台灣櫃買指數", "index"), mk("^N225", "日經 225 指數", "index"), mk("^KS11", "韓國 KOSPI 指數", "index"), mk("^FTSE", "英國富時 100", "index"), mk("^GDAXI", "德國 DAX 指數", "index"), mk("^FCHI", "法國 CAC 40", "index")],
         vix_indices: [mk("^VIX", "美國 CBOE VIX 恐慌指數", "vix_index"), mk("^VIXTWN", "臺指選擇權波動率指數 (VIXTWN)", "vix_index")],
@@ -1994,7 +2064,7 @@
     }
 
     function openMacroModal(catId) {
-      const cat = MACRO_CALENDAR_CATEGORIES.find(c => c.id === catId);
+      const cat = getActiveMacroCalendarCategories().find(c => c.id === catId);
       if (!cat || !cat.latestRelease) return;
       const rel = cat.latestRelease, badgeEl = document.getElementById("macro-modal-badge");
       badgeEl.textContent = cat.categoryName; badgeEl.className = `text-xs font-bold px-2.5 py-0.5 rounded border ${cat.badgeColor}`;
@@ -2016,8 +2086,8 @@
     function closeMacroModal() { document.getElementById("macro-detail-modal").classList.add("hidden"); }
 
     function buildSingleMacroCardHtml(cat, nowMs, customEarn) {
-      const list = (cat.id === "earnings" && customEarn) ? [...customEarn, ...cat.schedule] : cat.schedule;
-      let activeEvt = list.find(e => new Date(e.time).getTime() + 7200000 > nowMs) || list[list.length - 1];
+      const list = (cat.id === "earnings" && customEarn) ? [...customEarn, ...(cat.schedule || [])] : (cat.schedule || []);
+      let activeEvt = list.find(e => new Date(e.time).getTime() + 7200000 > nowMs) || list[list.length - 1] || { title: cat.categoryName, time: new Date(nowMs + 86400000).toISOString(), note: "" };
       const targetMs = new Date(activeEvt.time).getTime(), diffMs = targetMs - nowMs;
       let countdownHtml = "", urgencyBadge = "";
       if (diffMs <= 0 && diffMs > -7200000) {
@@ -2029,7 +2099,7 @@
         urgencyBadge = isSoon ? `<span class="text-[10px] px-2 py-0.5 rounded bg-rose-500/30 text-rose-300 border border-rose-500/40 font-bold">即將登場</span>` : `<span class="text-[10px] text-slate-400 mono">下次倒數</span>`;
         countdownHtml = `<div class="flex items-baseline gap-1 mono ${isSoon ? 'text-amber-300' : 'text-white'}"><span class="text-xl font-bold">${days}</span><span class="text-xs text-slate-400 mr-1">天</span><span class="text-lg font-bold">${pad(hours)}</span>:<span class="text-lg font-bold">${pad(mins)}</span>:<span class="text-lg font-bold text-emerald-400">${pad(secs)}</span></div>`;
       } else countdownHtml = `<div class="text-xs text-slate-400 mono">等待更新</div>`;
-      const dtObj = new Date(activeEvt.time), formattedDate = `${String(dtObj.getMonth() + 1).padStart(2, "0")}/${String(dtObj.getDate()).padStart(2, "0")} ${String(dtObj.getHours()).padStart(2, "0")}:${String(dtObj.getMinutes()).padStart(2, "0")}`, rel = cat.latestRelease;
+      const dtObj = new Date(activeEvt.time), formattedDate = `${String(dtObj.getMonth() + 1).padStart(2, "0")}/${String(dtObj.getDate()).padStart(2, "0")} ${String(dtObj.getHours()).padStart(2, "0")}:${String(dtObj.getMinutes()).padStart(2, "0")}`, rel = cat.latestRelease || {};
       return `
         <div onclick="openMacroModal('${cat.id}')" class="bg-slate-900/90 hover:bg-slate-900 rounded-xl p-4 border border-slate-800 hover:border-indigo-500/60 ${cat.accentBorder} flex flex-col justify-between cursor-pointer transition-all hover:-translate-y-0.5 shadow-md">
           <div>
@@ -2037,21 +2107,21 @@
             <h3 class="text-sm font-bold text-white leading-snug">${activeEvt.title}</h3>
             <div class="mt-2 mb-2.5 flex items-baseline justify-between bg-slate-950/50 px-3 py-2 rounded-lg border border-slate-800/70">${countdownHtml}<span class="text-[11px] text-slate-400 mono">📅 ${formattedDate}</span></div>
             <div class="mt-2 bg-slate-950/80 rounded-xl p-3 border border-slate-800/90 space-y-2">
-              <div class="flex items-center justify-between border-b border-slate-800 pb-1.5"><span class="text-[11px] text-slate-300 font-bold">📌 ${rel.period}</span><span class="px-2 py-0.5 rounded border text-[10px] font-bold ${rel.verdictColor}">${rel.verdictBadge}</span></div>
-              <div class="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1 pt-0.5"><div><span class="text-[10px] text-indigo-300 font-semibold block">本期實際數據</span><span class="text-base font-bold text-white mono">${rel.actual}</span></div><span class="text-[11px] font-bold text-emerald-400 mono bg-emerald-500/10 px-2 py-0.5 rounded border border-emerald-500/20 inline-block">${rel.momText}</span></div>
-              <div class="grid grid-cols-2 gap-2.5 pt-2 border-t border-slate-800/80 text-xs mono"><div class="bg-slate-900/70 p-2 rounded border border-slate-800/60"><span class="text-[10px] text-slate-400 block mb-0.5">🎯 市場預期</span><span class="text-slate-100 font-bold">${rel.expected}</span></div><div class="bg-slate-900/70 p-2 rounded border border-slate-800/60"><span class="text-[10px] text-slate-400 block mb-0.5">⏪ 上個月數據</span><span class="text-slate-300 font-bold">${rel.prior}</span></div></div>
+              <div class="flex items-center justify-between border-b border-slate-800 pb-1.5"><span class="text-[11px] text-slate-300 font-bold">📌 ${rel.period || '同步中'}</span><span class="px-2 py-0.5 rounded border text-[10px] font-bold ${rel.verdictColor || ''}">${rel.verdictBadge || ''}</span></div>
+              <div class="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1 pt-0.5"><div><span class="text-[10px] text-indigo-300 font-semibold block">本期實際數據</span><span class="text-base font-bold text-white mono">${rel.actual || '--'}</span></div><span class="text-[11px] font-bold text-emerald-400 mono bg-emerald-500/10 px-2 py-0.5 rounded border border-emerald-500/20 inline-block">${rel.momText || ''}</span></div>
+              <div class="grid grid-cols-2 gap-2.5 pt-2 border-t border-slate-800/80 text-xs mono"><div class="bg-slate-900/70 p-2 rounded border border-slate-800/60"><span class="text-[10px] text-slate-400 block mb-0.5">🎯 參考基準</span><span class="text-slate-100 font-bold">${rel.expected || '--'}</span></div><div class="bg-slate-900/70 p-2 rounded border border-slate-800/60"><span class="text-[10px] text-slate-400 block mb-0.5">⏪ 上個月數據</span><span class="text-slate-300 font-bold">${rel.prior || '--'}</span></div></div>
             </div>
           </div>
-          <div class="mt-3 pt-2 border-t border-slate-800/80 flex items-center justify-between text-xs"><span class="text-slate-400 text-[11px] truncate">${rel.sourceName}</span><span class="text-indigo-400 font-bold hover:underline shrink-0">📊 影響分析 &rarr;</span></div>
+          <div class="mt-3 pt-2 border-t border-slate-800/80 flex items-center justify-between text-xs"><span class="text-slate-400 text-[11px] truncate">${rel.sourceName || ''}</span><span class="text-indigo-400 font-bold hover:underline shrink-0">📊 影響分析 &rarr;</span></div>
         </div>`;
     }
 
     function renderMacroCountdowns() {
       const row1 = document.getElementById("macro-countdown-row-1"), row2 = document.getElementById("macro-countdown-row-2");
       if (!row1 || !row2) return;
-      const nowMs = Date.now(), customEarn = getCustomEarningsList();
-      row1.innerHTML = MACRO_CALENDAR_CATEGORIES.slice(0, 4).map(cat => buildSingleMacroCardHtml(cat, nowMs, customEarn)).join("");
-      row2.innerHTML = MACRO_CALENDAR_CATEGORIES.slice(4, 7).map(cat => buildSingleMacroCardHtml(cat, nowMs, customEarn)).join("");
+      const nowMs = Date.now(), customEarn = getCustomEarningsList(), cats = getActiveMacroCalendarCategories();
+      row1.innerHTML = cats.slice(0, 4).map(cat => buildSingleMacroCardHtml(cat, nowMs, customEarn)).join("");
+      row2.innerHTML = cats.slice(4, 7).map(cat => buildSingleMacroCardHtml(cat, nowMs, customEarn)).join("");
     }
 
     function getLatestUsdTwdRate() { const twdItem = allAssetsMap["TWD=X"], p = twdItem && twdItem.price ? Number(twdItem.price) : 0; return (p > 25 && p < 40) ? p : 32.5; }
@@ -3045,6 +3115,7 @@
         syncTradingViewUsScannerInBrowser(), syncDirectBinanceCryptoPrices(), syncTaifexVixAndTxfLiveInBrowser(),
         syncLatestTwChipsInBrowser(), syncAllFuturesAndFxLiveInBrowser(), syncUs2yLiveInBrowser()
       ]);
+      renderMacroCountdowns();
       renderDailyMarketReport();
       renderTopPerformingSectors();
       if (currentAppView === "supplychain") renderSupplyChainView();
@@ -3169,6 +3240,7 @@
       globalMarketData.tw_chips_visual = ensureCompleteTwChipsData(globalMarketData.tw_chips_visual);
 
       document.getElementById("last-updated").textContent = `最後更新：${globalMarketData.last_updated || '即時連線'}`;
+      renderMacroCountdowns();
       document.getElementById("grid-indices").innerHTML = (globalMarketData.indices || []).map(i => createQuoteCard(i, false)).join("");
       document.getElementById("grid-vix-indices").innerHTML = (globalMarketData.vix_indices || []).map(v => createVixRichCard(v)).join("");
       document.getElementById("grid-us-bonds").innerHTML = (globalMarketData.us_bonds || []).map(b => createQuoteCard(b, false)).join("");
