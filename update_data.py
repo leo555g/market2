@@ -1,4 +1,4 @@
-import os, re, sys, io, json, math, time, datetime
+import os, re, sys, io, json, math, time, datetime, calendar
 import html as html_lib
 import xml.etree.ElementTree as ET
 from email.utils import parsedate_to_datetime
@@ -283,16 +283,19 @@ FUTURES_AND_COMMODITIES = {
     "ETH-USD": {"name": "以太幣 (ETH)", "group": "crypto_assets"}
 }
 
-# 0. 讀取既有 market_data.json 作為報價防漏備援、公司簡介與成分股快取
+# 0. 讀取既有 market_data.json 作為報價防漏備援、公司簡介、成分股與總經日曆快取
 def load_previous_cache():
     old_assets = {}
     cached_tw_biz = {}
     cached_us_wiki = {}
     old_idx_sets = {"tw0050": set(), "sp500": set(), "ndx100": set()}
+    old_macro_cal = []
     if os.path.exists("data/market_data.json"):
         try:
             with open("data/market_data.json", "r", encoding="utf-8") as f:
                 old_data = json.load(f) or {}
+            if isinstance(old_data.get("macro_calendar"), list):
+                old_macro_cal = old_data["macro_calendar"]
             ic = old_data.get("index_constituents") or {}
             for k in ("tw0050", "sp500", "ndx100"):
                 if isinstance(ic.get(k), list):
@@ -325,7 +328,473 @@ def load_previous_cache():
                         cached_us_wiki[sym] = prof["summary"]
         except Exception:
             pass
-    return old_assets, cached_tw_biz, cached_us_wiki, old_idx_sets
+    return old_assets, cached_tw_biz, cached_us_wiki, old_idx_sets, old_macro_cal
+
+# 0.3 全自動總經日曆：官方排程抓取 (Fed / BLS .ics / BEA / Census) + FRED 官方實績數據
+MONTH_NAME_MAP = {
+    "jan": 1, "january": 1, "feb": 2, "february": 2, "mar": 3, "march": 3,
+    "apr": 4, "april": 4, "may": 5, "jun": 6, "june": 6, "jul": 7, "july": 7,
+    "aug": 8, "august": 8, "sep": 9, "sept": 9, "september": 9, "oct": 10, "october": 10,
+    "nov": 11, "november": 11, "dec": 12, "december": 12
+}
+
+def _et_to_tw_iso(y, m, d, hour=8, minute=30):
+    dt_et = ny_tz.localize(datetime.datetime(y, m, d, hour, minute))
+    return dt_et.astimezone(tw_tz).isoformat()
+
+def _tw_to_iso(y, m, d, hour=13, minute=30):
+    return tw_tz.localize(datetime.datetime(y, m, d, hour, minute)).isoformat()
+
+def _nearest_business_day(y, m, d):
+    last_d = calendar.monthrange(y, m)[1]
+    d = min(d, last_d)
+    dt = datetime.date(y, m, d)
+    if dt.weekday() == 5:
+        dt = dt - datetime.timedelta(days=1)
+    elif dt.weekday() == 6:
+        dt = dt + datetime.timedelta(days=1)
+    return dt
+
+def _first_friday(y, m):
+    d = datetime.date(y, m, 1)
+    while d.weekday() != 4:
+        d += datetime.timedelta(days=1)
+    return d
+
+def _last_friday(y, m):
+    d = datetime.date(y, m, calendar.monthrange(y, m)[1])
+    while d.weekday() != 4:
+        d -= datetime.timedelta(days=1)
+    return d
+
+def _prev_month_label(y, m):
+    pm = 12 if m == 1 else m - 1
+    return f"{pm} 月"
+
+def _filter_future_events(evts, max_items=4):
+    cutoff = now_tw - datetime.timedelta(hours=2)
+    valid = []
+    seen = set()
+    for e in evts:
+        try:
+            dt = datetime.datetime.fromisoformat(e["time"])
+            if dt.tzinfo is None:
+                dt = tw_tz.localize(dt)
+            if dt > cutoff:
+                key = e["time"][:10]
+                if key not in seen:
+                    seen.add(key)
+                    valid.append((dt, e))
+        except Exception:
+            continue
+    valid.sort(key=lambda x: x[0])
+    return [x[1] for x in valid[:max_items]]
+
+def _generate_rolling_schedule(cat_id, months_ahead=4):
+    out = []
+    y, m = now_tw.year, now_tw.month
+    for off in range(0, months_ahead + 2):
+        nm = (m - 1 + off) % 12 + 1
+        ny = y + (m - 1 + off) // 12
+        ref_m = _prev_month_label(ny, nm)
+        if cat_id == "nfp":
+            dt = _first_friday(ny, nm)
+            out.append({"title": f"美國 {ref_m}非農就業報告", "time": _et_to_tw_iso(dt.year, dt.month, dt.day, 8, 30), "note": "BLS 官方公布非農新增就業人數與失業率"})
+        elif cat_id == "cpi":
+            dt = _nearest_business_day(ny, nm, 12)
+            out.append({"title": f"美國 {ref_m} CPI 消費者物價指數", "time": _et_to_tw_iso(dt.year, dt.month, dt.day, 8, 30), "note": "BLS 官方公布消費者物價指數"})
+        elif cat_id == "ppi":
+            dt = _nearest_business_day(ny, nm, 14)
+            out.append({"title": f"美國 {ref_m} PPI 生產者物價指數", "time": _et_to_tw_iso(dt.year, dt.month, dt.day, 8, 30), "note": "BLS 官方公布生產者物價指數"})
+        elif cat_id == "pce":
+            dt = _last_friday(ny, nm)
+            out.append({"title": f"美國 {ref_m} PCE 個人消費支出物價", "time": _et_to_tw_iso(dt.year, dt.month, dt.day, 8, 30), "note": "聯準會最重視之核心通膨指標 (BEA)"})
+        elif cat_id == "retail":
+            dt = _nearest_business_day(ny, nm, 16)
+            out.append({"title": f"美國 {ref_m}零售銷售 (Retail Sales)", "time": _et_to_tw_iso(dt.year, dt.month, dt.day, 8, 30), "note": "佔美國 GDP 近 70% 之內需消費指標"})
+        elif cat_id == "earnings":
+            dt = _nearest_business_day(ny, nm, 10)
+            out.append({"title": f"台積電 {ref_m}營收公布 (每月10日前)", "time": _tw_to_iso(dt.year, dt.month, dt.day, 13, 30), "note": "公開資訊觀測站 (MOPS) 同步更新"})
+    return _filter_future_events(out, 4)
+
+def _scrape_fomc_schedule():
+    evts = []
+    try:
+        r = requests.get("https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm", headers={"User-Agent": "Mozilla/5.0"}, timeout=10)
+        if r.status_code == 200:
+            html_s = r.text
+            panels = re.split(r'<div[^>]+class="panel panel-default"[^>]*>', html_s)[1:]
+            for pnl in panels:
+                my = re.search(r'(20\d{2})\s+FOMC\s+Meetings', pnl)
+                if not my:
+                    continue
+                yr = int(my.group(1))
+                if yr < now_tw.year:
+                    continue
+                rows = re.findall(r'fomc-meeting__month[^>]*>.*?<strong>([^<]+)</strong>.*?fomc-meeting__date[^>]*>([^<]+)<', pnl, flags=re.S | re.I)
+                for m_raw, d_raw in rows:
+                    m_clean = m_raw.strip().lower()
+                    d_clean = d_raw.strip()
+                    has_sep = "*" in d_clean
+                    nums = re.findall(r'\d+', d_clean)
+                    if not nums:
+                        continue
+                    end_day = int(nums[-1])
+                    start_day = int(nums[0])
+                    m_parts = [p.strip() for p in re.split(r'[/\-]', m_clean) if p.strip()]
+                    if len(m_parts) >= 2 and end_day < start_day:
+                        m_num = MONTH_NAME_MAP.get(m_parts[-1], 0)
+                    else:
+                        m_num = MONTH_NAME_MAP.get(m_parts[0], 0)
+                    if 1 <= m_num <= 12 and 1 <= end_day <= 31:
+                        sep_txt = " & 點陣圖" if has_sep else ""
+                        evts.append({
+                            "title": f"{m_num}月 FOMC 利率決策{sep_txt}",
+                            "time": _et_to_tw_iso(yr, m_num, end_day, 14, 0),
+                            "note": "含經濟預測摘要 (SEP) 與主席記者會" if has_sep else "聯準會利率決策聲明與主席記者會"
+                        })
+    except Exception:
+        pass
+    # 聯準會 2026/11/12 公告之 2026-2027 正式會議日期保底
+    if len(_filter_future_events(evts, 4)) < 2:
+        official_fomc = [
+            (2026, 12, 9, True), (2027, 1, 27, False), (2027, 3, 17, True),
+            (2027, 4, 28, False), (2027, 6, 9, True), (2027, 7, 28, False),
+            (2027, 9, 15, True), (2027, 11, 17, False), (2028, 1, 26, False)
+        ]
+        for yr, mo, dy, sep in official_fomc:
+            evts.append({
+                "title": f"{mo}月 FOMC 利率決策{' & 點陣圖' if sep else ''}",
+                "time": _et_to_tw_iso(yr, mo, dy, 14, 0),
+                "note": "含經濟預測摘要 (SEP) 與主席記者會" if sep else "聯準會利率決策聲明與主席記者會"
+            })
+    return _filter_future_events(evts, 4)
+
+def _scrape_bls_ics_schedules():
+    res = {"nfp": [], "cpi": [], "ppi": []}
+    try:
+        r = requests.get("https://www.bls.gov/schedule/news_release/bls.ics", headers={"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36"}, timeout=12)
+        if r.status_code == 200 and "BEGIN:VEVENT" in r.text:
+            unfolded = re.sub(r'\r?\n[ \t]', '', r.text)
+            for blk in unfolded.split("BEGIN:VEVENT")[1:]:
+                ms = re.search(r'SUMMARY(?:;[^:]*)?:([^\r\n]+)', blk)
+                md = re.search(r'DTSTART(?:;[^:]*)?:(\d{8})(?:T(\d{6})(Z)?)?', blk)
+                if not ms or not md:
+                    continue
+                summ = ms.group(1).strip()
+                ymd, hms, is_z = md.group(1), md.group(2), md.group(3)
+                yr, mo, dy = int(ymd[:4]), int(ymd[4:6]), int(ymd[6:8])
+                if hms:
+                    hh, mm = int(hms[:2]), int(hms[2:4])
+                    if is_z:
+                        dt_tw = pytz.utc.localize(datetime.datetime(yr, mo, dy, hh, mm)).astimezone(tw_tz)
+                    else:
+                        dt_tw = ny_tz.localize(datetime.datetime(yr, mo, dy, hh, mm)).astimezone(tw_tz)
+                    t_iso = dt_tw.isoformat()
+                else:
+                    t_iso = _et_to_tw_iso(yr, mo, dy, 8, 30)
+                ref_m = _prev_month_label(yr, mo)
+                s_low = summ.lower()
+                if "employment situation" in s_low and not any(x in s_low for x in ["metropolitan", "state", "veterans"]):
+                    res["nfp"].append({"title": f"美國 {ref_m}非農就業報告", "time": t_iso, "note": "BLS 官方行事曆自動同步"})
+                elif "consumer price index" in s_low:
+                    res["cpi"].append({"title": f"美國 {ref_m} CPI 消費者物價指數", "time": t_iso, "note": "BLS 官方行事曆自動同步"})
+                elif "producer price index" in s_low:
+                    res["ppi"].append({"title": f"美國 {ref_m} PPI 生產者物價指數", "time": t_iso, "note": "BLS 官方行事曆自動同步"})
+    except Exception:
+        pass
+    for k in ("nfp", "cpi", "ppi"):
+        filtered = _filter_future_events(res[k], 4)
+        res[k] = filtered if filtered else _generate_rolling_schedule(k, 4)
+    return res
+
+def _scrape_bea_pce_schedule():
+    evts = []
+    ua = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36"
+    for url, def_yr in [("https://www.bea.gov/news/schedule", now_tw.year), ("https://www.bea.gov/news/schedule/next-year", now_tw.year + 1)]:
+        try:
+            r = requests.get(url, headers={"User-Agent": ua}, timeout=10)
+            if r.status_code == 200:
+                parser = SimpleTableParser()
+                parser.feed(r.text)
+                for row in parser.rows:
+                    joined = " ".join(row)
+                    if "Personal Income and Outlays" not in joined:
+                        continue
+                    md = re.search(r'(January|February|March|April|May|June|July|August|September|October|November|December)\s+(\d{1,2})(?:,?\s*(20\d{2}))?', joined)
+                    if md:
+                        mo = MONTH_NAME_MAP.get(md.group(1).lower(), 0)
+                        dy = int(md.group(2))
+                        yr = int(md.group(3)) if md.group(3) else def_yr
+                        if 1 <= mo <= 12:
+                            m_ref = re.search(r'Personal Income and Outlays,?\s*(January|February|March|April|May|June|July|August|September|October|November|December)', joined)
+                            ref_txt = f"{MONTH_NAME_MAP.get(m_ref.group(1).lower())} 月" if m_ref else _prev_month_label(yr, mo)
+                            evts.append({"title": f"美國 {ref_txt} PCE 個人消費支出物價", "time": _et_to_tw_iso(yr, mo, dy, 8, 30), "note": "BEA 官方排程自動同步"})
+        except Exception:
+            pass
+    filtered = _filter_future_events(evts, 4)
+    return filtered if filtered else _generate_rolling_schedule("pce", 4)
+
+def _scrape_census_retail_schedule():
+    evts = []
+    try:
+        r = requests.get("https://www.census.gov/retail/index.html", headers={"User-Agent": "Mozilla/5.0"}, timeout=10)
+        if r.status_code == 200:
+            txt = html_lib.unescape(re.sub(r'<[^>]+>', ' ', r.text))
+            for m in re.finditer(r'(?:Next Release|Release Date)[^A-Za-z0-9]{0,15}(January|February|March|April|May|June|July|August|September|October|November|December)\s+(\d{1,2}),?\s*(20\d{2})', txt, flags=re.I):
+                mo = MONTH_NAME_MAP.get(m.group(1).lower(), 0)
+                dy, yr = int(m.group(2)), int(m.group(3))
+                if 1 <= mo <= 12:
+                    evts.append({"title": f"美國 {_prev_month_label(yr, mo)}零售銷售 (Retail Sales)", "time": _et_to_tw_iso(yr, mo, dy, 8, 30), "note": "美國人口普查局官方排程同步"})
+    except Exception:
+        pass
+    filtered = _filter_future_events(evts, 4)
+    return filtered if filtered else _generate_rolling_schedule("retail", 4)
+
+def _fetch_fred_series(series_id, tail_n=18):
+    try:
+        r = requests.get(f"https://fred.stlouisfed.org/graph/fredgraph.csv?id={series_id}", headers={"User-Agent": "Mozilla/5.0"}, timeout=10)
+        if r.status_code == 200 and "," in r.text:
+            df = pd.read_csv(io.StringIO(r.text))
+            if len(df.columns) >= 2:
+                d_col, v_col = df.columns[0], df.columns[1]
+                df[v_col] = pd.to_numeric(df[v_col], errors="coerce")
+                df = df.dropna().tail(tail_n)
+                return [(str(row[d_col]).strip(), float(row[v_col])) for _, row in df.iterrows()]
+    except Exception:
+        pass
+    return []
+
+def _fmt_ym_zh(iso_date):
+    try:
+        y, m = int(iso_date[:4]), int(iso_date[5:7])
+        return f"{y}年{m}月"
+    except Exception:
+        return iso_date
+
+def _calc_mom_yoy(series):
+    if len(series) < 2:
+        return None, None, None, None, None
+    cur_d, cur_v = series[-1]
+    prev_v = series[-2][1]
+    mom = ((cur_v - prev_v) / prev_v) * 100.0 if prev_v else 0.0
+    prev_mom = ((series[-2][1] - series[-3][1]) / series[-3][1]) * 100.0 if len(series) >= 3 and series[-3][1] else None
+    yoy = ((cur_v - series[-13][1]) / series[-13][1]) * 100.0 if len(series) >= 13 and series[-13][1] else None
+    prev_yoy = ((series[-2][1] - series[-14][1]) / series[-14][1]) * 100.0 if len(series) >= 14 and series[-14][1] else None
+    return cur_d, mom, yoy, prev_mom, prev_yoy
+
+def fetch_macro_calendar_auto(rev_map, old_macro_cal):
+    old_by_id = {c.get("id"): c for c in (old_macro_cal or []) if isinstance(c, dict) and c.get("id")}
+    fred_ids = ["DFEDTARL", "DFEDTARU", "PAYEMS", "UNRATE", "CPIAUCSL", "CPILFESL", "PPIFIS", "PCEPI", "PCEPILFE", "RSAFS"]
+    fred_data = {}
+    with ThreadPoolExecutor(max_workers=6) as ex:
+        f_sched_fomc = ex.submit(_scrape_fomc_schedule)
+        f_sched_bls = ex.submit(_scrape_bls_ics_schedules)
+        f_sched_pce = ex.submit(_scrape_bea_pce_schedule)
+        f_sched_ret = ex.submit(_scrape_census_retail_schedule)
+        fred_futs = {ex.submit(_fetch_fred_series, sid, 18): sid for sid in fred_ids}
+
+        fomc_sched = f_sched_fomc.result()
+        bls_sched = f_sched_bls.result()
+        pce_sched = f_sched_pce.result()
+        ret_sched = f_sched_ret.result()
+        for fut, sid in fred_futs.items():
+            try:
+                fred_data[sid] = fut.result()
+            except Exception:
+                fred_data[sid] = []
+
+    def _keep_or_build(cat_id, default_rel):
+        if default_rel:
+            return default_rel
+        return (old_by_id.get(cat_id) or {}).get("latestRelease") or {
+            "period": "官方數據同步中", "actual": "同步中", "momText": "自動抓取 FRED 官方數據",
+            "expected": "依市場共識", "prior": "--", "priorNote": "",
+            "verdictBadge": "官方自動同步", "verdictColor": "text-sky-300 bg-sky-500/20 border-sky-500/30",
+            "subMetrics": [], "impacts": ["系統將於每次排程自動從聯準會與 FRED 同步最新一期官方數據。"],
+            "sourceName": "FRED / 官方機構", "sourceLinks": []
+        }
+
+    # 1. FOMC 實績 (FRED DFEDTARL / DFEDTARU)
+    fomc_rel = None
+    lo_s, hi_s = fred_data.get("DFEDTARL") or [], fred_data.get("DFEDTARU") or []
+    if lo_s and hi_s:
+        cur_d, cur_lo, cur_hi = lo_s[-1][0], lo_s[-1][1], hi_s[-1][1]
+        prev_lo, prev_hi = lo_s[0][1], hi_s[0][1]
+        for i in range(len(lo_s) - 2, -1, -1):
+            if lo_s[i][1] != cur_lo:
+                prev_lo, prev_hi = lo_s[i][1], hi_s[min(i, len(hi_s) - 1)][1]
+                break
+        diff_bps = int(round((cur_lo - prev_lo) * 100))
+        verdict = f"近期調整 {diff_bps:+d} bps" if diff_bps != 0 else "維持目標區間"
+        fomc_rel = {
+            "period": f"聯邦基準利率最新水準 (FRED {cur_d})",
+            "actual": f"{cur_lo:.2f}% – {cur_hi:.2f}%",
+            "momText": f"前次變動：{diff_bps:+d} bps",
+            "expected": "依 CME FedWatch",
+            "prior": f"{prev_lo:.2f}% – {prev_hi:.2f}%",
+            "priorNote": "前一次目標區間水準",
+            "verdictBadge": verdict,
+            "verdictColor": "text-amber-300 bg-amber-500/20 border-amber-500/30",
+            "subMetrics": [
+                {"label": "聯邦資金利率下限 (DFEDTARL)", "val": f"{cur_lo:.2f}%"},
+                {"label": "聯邦資金利率上限 (DFEDTARU)", "val": f"{cur_hi:.2f}%"}
+            ],
+            "impacts": [f"聯準會目前維持聯邦資金利率目標區間於 {cur_lo:.2f}% – {cur_hi:.2f}%，下次決策時間已自動同步聯準會官方行事曆。"],
+            "sourceName": "美國聯準會 (Fed) / FRED",
+            "sourceLinks": [{"label": "Fed FOMC 官方日曆", "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"}]
+        }
+
+    # 2. NFP 實績 (FRED PAYEMS / UNRATE)
+    nfp_rel = None
+    pay_s, unr_s = fred_data.get("PAYEMS") or [], fred_data.get("UNRATE") or []
+    if len(pay_s) >= 3 and unr_s:
+        cur_d = pay_s[-1][0]
+        gain_k = pay_s[-1][1] - pay_s[-2][1]
+        prev_gain_k = pay_s[-2][1] - pay_s[-3][1]
+        u_cur = unr_s[-1][1]
+        u_prev = unr_s[-2][1] if len(unr_s) >= 2 else u_cur
+        mom_pct = (gain_k / pay_s[-2][1]) * 100.0 if pay_s[-2][1] else 0.0
+        nfp_rel = {
+            "period": f"{_fmt_ym_zh(cur_d)} 非農就業報告 (FRED 實績)",
+            "actual": f"{gain_k / 10.0:+.1f} 萬人 (失業率 {u_cur:.1f}%)",
+            "momText": f"總就業月增率：{mom_pct:+.2f}% MoM",
+            "expected": "FRED 官方實績同步",
+            "prior": f"{prev_gain_k / 10.0:+.1f} 萬人 (失業率 {u_prev:.1f}%)",
+            "priorNote": f"前月修正後新增 {prev_gain_k:+.0f} 千人",
+            "verdictBadge": "就業穩健擴張" if gain_k >= 100 else "就業動能放緩",
+            "verdictColor": "text-emerald-300 bg-emerald-500/20 border-emerald-500/30" if gain_k >= 100 else "text-rose-300 bg-rose-500/20 border-rose-500/30",
+            "subMetrics": [
+                {"label": "非農新增就業人數 (PAYEMS)", "val": f"{int(round(gain_k * 1000)):+,} 人"},
+                {"label": "官方失業率 (UNRATE)", "val": f"{u_cur:.1f}% (前值 {u_prev:.1f}%)"}
+            ],
+            "impacts": [f"{_fmt_ym_zh(cur_d)} 美國非農新增就業 {gain_k / 10.0:+.1f} 萬人、失業率 {u_cur:.1f}%；下次公布日已自動對接 BLS 官方行事曆。"],
+            "sourceName": "美國勞工統計局 (BLS) / FRED",
+            "sourceLinks": [{"label": "BLS 就業報告 PDF", "url": "https://www.bls.gov/news.release/pdf/empsit.pdf"}]
+        }
+
+    # 3. CPI 實績 (FRED CPIAUCSL / CPILFESL)
+    cpi_rel = None
+    c_d, c_mom, c_yoy, c_pmom, c_pyoy = _calc_mom_yoy(fred_data.get("CPIAUCSL") or [])
+    cc_d, cc_mom, cc_yoy, cc_pmom, cc_pyoy = _calc_mom_yoy(fred_data.get("CPILFESL") or [])
+    if c_d and c_mom is not None:
+        cpi_rel = {
+            "period": f"{_fmt_ym_zh(c_d)} CPI 報告 (FRED 實績)",
+            "actual": f"年增 {c_yoy:+.1f}% / 月增 {c_mom:+.2f}%" if c_yoy is not None else f"月增 {c_mom:+.2f}%",
+            "momText": f"核心 CPI：年增 {cc_yoy:+.1f}% / 月增 {cc_mom:+.2f}%" if (cc_yoy is not None and cc_mom is not None) else f"月增 {c_mom:+.2f}%",
+            "expected": "FRED 官方實績同步",
+            "prior": f"年增 {c_pyoy:+.1f}% / 月增 {c_pmom:+.2f}%" if (c_pyoy is not None and c_pmom is not None) else "--",
+            "priorNote": f"前月核心年增 {cc_pyoy:+.1f}%" if cc_pyoy is not None else "",
+            "verdictBadge": "通膨偏熱警戒" if (c_yoy or 0) >= 3.0 else "通膨溫和可控",
+            "verdictColor": "text-rose-300 bg-rose-500/20 border-rose-500/30" if (c_yoy or 0) >= 3.0 else "text-emerald-300 bg-emerald-500/20 border-emerald-500/30",
+            "subMetrics": [
+                {"label": "整體 CPI (CPIAUCSL)", "val": f"{c_yoy:+.2f}% YoY / {c_mom:+.2f}% MoM" if c_yoy is not None else f"{c_mom:+.2f}% MoM"},
+                {"label": "核心 CPI (CPILFESL)", "val": f"{cc_yoy:+.2f}% YoY / {cc_mom:+.2f}% MoM" if (cc_yoy is not None and cc_mom is not None) else "N/A"}
+            ],
+            "impacts": [f"{_fmt_ym_zh(c_d)} 美國整體 CPI 年增 {c_yoy:+.1f}%、核心 CPI 年增 {cc_yoy:+.1f}%；下次公布日自動同步 BLS 行事曆。" if (c_yoy is not None and cc_yoy is not None) else "自動同步 BLS CPI 實績與排程。"],
+            "sourceName": "美國勞工統計局 (BLS) / FRED",
+            "sourceLinks": [{"label": "BLS CPI 報告 PDF", "url": "https://www.bls.gov/news.release/pdf/cpi.pdf"}]
+        }
+
+    # 4. PPI 實績 (FRED PPIFIS)
+    ppi_rel = None
+    p_d, p_mom, p_yoy, p_pmom, p_pyoy = _calc_mom_yoy(fred_data.get("PPIFIS") or [])
+    if p_d and p_mom is not None:
+        ppi_rel = {
+            "period": f"{_fmt_ym_zh(p_d)} PPI 報告 (FRED 實績)",
+            "actual": f"年增 {p_yoy:+.1f}% YoY" if p_yoy is not None else f"月增 {p_mom:+.2f}%",
+            "momText": f"月增率：{p_mom:+.2f}% MoM",
+            "expected": "FRED 官方實績同步",
+            "prior": f"年增 {p_pyoy:+.1f}% / 月增 {p_pmom:+.2f}%" if (p_pyoy is not None and p_pmom is not None) else "--",
+            "priorNote": "前期最終需求 PPI 實績",
+            "verdictBadge": "生產端物價偏高" if (p_yoy or 0) >= 3.0 else "生產端成本可控",
+            "verdictColor": "text-rose-300 bg-rose-500/20 border-rose-500/30" if (p_yoy or 0) >= 3.0 else "text-emerald-300 bg-emerald-500/20 border-emerald-500/30",
+            "subMetrics": [
+                {"label": "最終需求 PPI (PPIFIS)", "val": f"{p_yoy:+.2f}% YoY / {p_mom:+.2f}% MoM" if p_yoy is not None else f"{p_mom:+.2f}% MoM"}
+            ],
+            "impacts": [f"{_fmt_ym_zh(p_d)} 美國最終需求 PPI 月增 {p_mom:+.2f}%，作為 PCE 先行指標牽動市場通膨預期。"],
+            "sourceName": "美國勞工統計局 (BLS) / FRED",
+            "sourceLinks": [{"label": "BLS PPI 報告 PDF", "url": "https://www.bls.gov/news.release/pdf/ppi.pdf"}]
+        }
+
+    # 5. PCE 實績 (FRED PCEPI / PCEPILFE)
+    pce_rel = None
+    e_d, e_mom, e_yoy, e_pmom, e_pyoy = _calc_mom_yoy(fred_data.get("PCEPI") or [])
+    ec_d, ec_mom, ec_yoy, ec_pmom, ec_pyoy = _calc_mom_yoy(fred_data.get("PCEPILFE") or [])
+    if e_d and e_mom is not None:
+        pce_rel = {
+            "period": f"{_fmt_ym_zh(e_d)} PCE 報告 (FRED 實績)",
+            "actual": f"整體 {e_yoy:+.1f}% / 核心 {ec_yoy:+.1f}%" if (e_yoy is not None and ec_yoy is not None) else f"月增 {e_mom:+.2f}%",
+            "momText": f"月增率：整體 {e_mom:+.2f}% / 核心 {ec_mom:+.2f}% MoM" if ec_mom is not None else f"月增 {e_mom:+.2f}%",
+            "expected": "FRED 官方實績同步",
+            "prior": f"整體 {e_pyoy:+.1f}% / 核心 {ec_pyoy:+.1f}%" if (e_pyoy is not None and ec_pyoy is not None) else "--",
+            "priorNote": "前期 PCE 年增實績",
+            "verdictBadge": "核心高於2%目標" if (ec_yoy or 0) > 2.5 else "接近聯準會目標",
+            "verdictColor": "text-rose-300 bg-rose-500/20 border-rose-500/30" if (ec_yoy or 0) > 2.5 else "text-emerald-300 bg-emerald-500/20 border-emerald-500/30",
+            "subMetrics": [
+                {"label": "整體 PCE (PCEPI)", "val": f"{e_yoy:+.2f}% YoY / {e_mom:+.2f}% MoM" if e_yoy is not None else f"{e_mom:+.2f}% MoM"},
+                {"label": "核心 PCE (PCEPILFE)", "val": f"{ec_yoy:+.2f}% YoY / {ec_mom:+.2f}% MoM" if (ec_yoy is not None and ec_mom is not None) else "N/A"}
+            ],
+            "impacts": [f"{_fmt_ym_zh(e_d)} 美國核心 PCE 年增 {ec_yoy:+.1f}%、月增 {ec_mom:+.2f}%；下次公布日已自動對接 BEA 官方排程。" if (ec_yoy is not None and ec_mom is not None) else "自動同步 BEA PCE 實績與排程。"],
+            "sourceName": "美國經濟分析局 (BEA) / FRED",
+            "sourceLinks": [{"label": "BEA PCE 官方報告專區", "url": "https://www.bea.gov/data/personal-consumption-expenditures-price-index"}]
+        }
+
+    # 6. Retail Sales 實績 (FRED RSAFS)
+    ret_rel = None
+    ret_s = fred_data.get("RSAFS") or []
+    r_d, r_mom, r_yoy, r_pmom, r_pyoy = _calc_mom_yoy(ret_s)
+    if r_d and r_mom is not None:
+        tot_b = ret_s[-1][1] / 100.0
+        ret_rel = {
+            "period": f"{_fmt_ym_zh(r_d)} 零售銷售 (FRED 實績)",
+            "actual": f"${tot_b:,.0f} 億 (月增 {r_mom:+.1f}%)",
+            "momText": f"年增率：{r_yoy:+.1f}% YoY" if r_yoy is not None else f"月增 {r_mom:+.2f}%",
+            "expected": "FRED 官方實績同步",
+            "prior": f"月增 {r_pmom:+.1f}% MoM" if r_pmom is not None else "--",
+            "priorNote": f"前月年增 {r_pyoy:+.1f}%" if r_pyoy is not None else "",
+            "verdictBadge": "內需消費穩健" if r_mom >= 0 else "消費動能轉弱",
+            "verdictColor": "text-emerald-300 bg-emerald-500/20 border-emerald-500/30" if r_mom >= 0 else "text-rose-300 bg-rose-500/20 border-rose-500/30",
+            "subMetrics": [
+                {"label": "零售總銷售額 (RSAFS)", "val": f"${tot_b:,.2f} 億美元 ({r_mom:+.2f}% MoM)"},
+                {"label": "零售銷售年增率", "val": f"{r_yoy:+.2f}% YoY" if r_yoy is not None else "N/A"}
+            ],
+            "impacts": [f"{_fmt_ym_zh(r_d)} 美國零售銷售月增 {r_mom:+.2f}%，反映佔美國 GDP 近七成之消費動能變化。"],
+            "sourceName": "美國人口普查局 (Census) / FRED",
+            "sourceLinks": [{"label": "Census 零售銷售 PDF", "url": "https://www.census.gov/retail/marts/www/marts_current.pdf"}]
+        }
+
+    # 7. 台積電月營收 / 超級財報 (直接連動證交所 OpenAPI rev_map["2330"])
+    tsmc_rev = (rev_map or {}).get("2330")
+    earn_rel = None
+    if tsmc_rev:
+        earn_rel = {
+            "period": f"2330 台積電 {tsmc_rev['month']}官方月營收實績",
+            "actual": tsmc_rev["revenue_yi"],
+            "momText": f"月增：{tsmc_rev['mom']:+.2f}% MoM",
+            "expected": "MOPS 官方即時同步",
+            "prior": f"年增 {tsmc_rev['yoy']:+.2f}% YoY",
+            "priorNote": f"累計年增 {tsmc_rev.get('cum_yoy', 0.0):+.2f}%",
+            "verdictBadge": "年增正成長" if tsmc_rev["yoy"] >= 0 else "年增承壓",
+            "verdictColor": "text-amber-300 bg-amber-500/20 border-amber-500/30" if tsmc_rev["yoy"] >= 0 else "text-rose-300 bg-rose-500/20 border-rose-500/30",
+            "subMetrics": [
+                {"label": f"2330 台積電 {tsmc_rev['month']}營收", "val": f"{tsmc_rev['revenue_yi']} ({tsmc_rev['mom']:+.2f}% MoM)"},
+                {"label": "單月年增 / 累計年增", "val": f"{tsmc_rev['yoy']:+.2f}% / {tsmc_rev.get('cum_yoy', 0.0):+.2f}%"}
+            ],
+            "impacts": ["台積電每月 10 日前於公開資訊觀測站公布最新單月營收，為全球 AI 算力與先進製程景氣最直接的風向球。"],
+            "sourceName": "公開資訊觀測站 (MOPS OpenAPI)",
+            "sourceLinks": [{"label": "MOPS 官網", "url": "https://mops.twse.com.tw/mops/#/web/home"}]
+        }
+
+    return [
+        {"id": "fomc", "categoryName": "🏦 FOMC 利率決策", "badgeColor": "bg-blue-500/20 text-blue-300 border-blue-500/30", "accentBorder": "border-l-4 border-l-blue-500", "schedule": fomc_sched, "latestRelease": _keep_or_build("fomc", fomc_rel)},
+        {"id": "nfp", "categoryName": "👷 美國非農就業 (NFP)", "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/30", "accentBorder": "border-l-4 border-l-emerald-500", "schedule": bls_sched["nfp"], "latestRelease": _keep_or_build("nfp", nfp_rel)},
+        {"id": "cpi", "categoryName": "🔥 美國 CPI 通膨數據", "badgeColor": "bg-rose-500/20 text-rose-300 border-rose-500/30", "accentBorder": "border-l-4 border-l-rose-500", "schedule": bls_sched["cpi"], "latestRelease": _keep_or_build("cpi", cpi_rel)},
+        {"id": "ppi", "categoryName": "🏭 美國 PPI 生產者物價", "badgeColor": "bg-amber-500/20 text-amber-300 border-amber-500/30", "accentBorder": "border-l-4 border-l-amber-500", "schedule": bls_sched["ppi"], "latestRelease": _keep_or_build("ppi", ppi_rel)},
+        {"id": "pce", "categoryName": "💳 美國 PCE 物價指數", "badgeColor": "bg-cyan-500/20 text-cyan-300 border-cyan-500/30", "accentBorder": "border-l-4 border-l-cyan-500", "schedule": pce_sched, "latestRelease": _keep_or_build("pce", pce_rel)},
+        {"id": "retail", "categoryName": "🛍️ 美國零售銷售數據", "badgeColor": "bg-pink-500/20 text-pink-300 border-pink-500/30", "accentBorder": "border-l-4 border-l-pink-500", "schedule": ret_sched, "latestRelease": _keep_or_build("retail", ret_rel)},
+        {"id": "earnings", "categoryName": "🎙️ 超級財報 / 法說會", "badgeColor": "bg-purple-500/20 text-purple-300 border-purple-500/30", "accentBorder": "border-l-4 border-l-purple-500", "schedule": _generate_rolling_schedule("earnings", 4), "latestRelease": _keep_or_build("earnings", earn_rel)}
+    ]
 
 # 0.5 動態抓取 0050、標普 500、納斯達克 100 成分股清單
 def fetch_index_constituents(old_idx_sets):
@@ -649,8 +1118,6 @@ def fetch_tw_main_business_3channels(code, sym, debug=False):
             headers={"User-Agent": ua, "Accept-Language": "zh-TW,zh;q=0.9"},
             timeout=10
         )
-        if debug:
-            print(f"[TW Biz Debug] {code} YahooProfile HTTP={r_y.status_code} bytes={len(r_y.content)}")
         if r_y.status_code == 200:
             raw = r_y.text
             for pat in [r'"mainBusiness"\s*:\s*"([^"\\]*(?:\\.[^"\\]*)*)"', r'"主要經營業務"\s*:\s*"([^"\\]*(?:\\.[^"\\]*)*)"']:
@@ -833,7 +1300,7 @@ def fetch_google_news_rss_for_stock(query_str, max_items=3):
         pass
     return news_list
 
-# 4. 恐懼與貪婪指數 (零寫死日期)
+# 4. 恐懼與貪婪指數
 def classify_fg_label(score):
     s = float(score)
     if s <= 25:
@@ -1432,10 +1899,8 @@ def download_all_yf_histories_and_ext(symbols_list, us_eq_list):
                         yf_map[sym]["change_pct"] = pct
                         yf_map[sym]["ext_session"] = {"price": settle_p, "change": 0.0, "change_pct": 0.0, "label": "前日結算"}
                     else:
-                        # 美股依美東時間嚴格切分正規盤 (09:30–16:00) 與盤前/盤後，絕不混用前一日收盤價
                         idx_ny = closes.index.tz_convert(ny_tz) if closes.index.tz is not None else closes.index.tz_localize("UTC").tz_convert(ny_tz)
                         latest_ts = idx_ny[-1]
-                        latest_day = latest_ts.date()
                         mins_arr = idx_ny.hour * 60 + idx_ny.minute
                         reg_mask = (mins_arr >= 570) & (mins_arr < 960)
                         reg_closes = closes[reg_mask]
@@ -1749,7 +2214,6 @@ def build_asset_object(symbol, display_name, asset_type, future_group, yf_map, o
                 else:
                     hist[-1]["close"] = p_val
 
-    # 美股優先採用 TradingView America Scanner 最新正規盤收盤價與同基準盤前/盤後報價
     if asset_type == "us_stock" and symbol in us_quotes_map:
         uq = us_quotes_map[symbol]
         if uq["price"] > 0:
@@ -1852,7 +2316,7 @@ def build_asset_object(symbol, display_name, asset_type, future_group, yf_map, o
 def main():
     t0 = time.time()
     os.makedirs("data", exist_ok=True)
-    old_assets, cached_tw_biz, cached_us_wiki, old_idx_sets = load_previous_cache()
+    old_assets, cached_tw_biz, cached_us_wiki, old_idx_sets, old_macro_cal = load_previous_cache()
     idx_sets = fetch_index_constituents(old_idx_sets)
 
     payload = {
@@ -1862,6 +2326,7 @@ def main():
             "sp500": sorted(idx_sets["sp500"]),
             "ndx100": sorted(idx_sets["ndx100"])
         },
+        "macro_calendar": [],
         "high_impact_news": fetch_high_impact_market_news(),
         "indices": [], "vix_indices": [], "fear_greed": fetch_fear_and_greed_indices(),
         "us_bonds": [], "fx_rates": [], "fx_bonds": [],
@@ -1875,6 +2340,8 @@ def main():
         all_tw_syms = [m["ticker"] for m in TW_STOCKS.values()] + [s for s in sc_items_map.keys() if (s.endswith(".TW") or s.endswith(".TWO"))]
 
         rev_map = fetch_official_tw_monthly_revenues()
+        payload["macro_calendar"] = fetch_macro_calendar_auto(rev_map, old_macro_cal)
+
         mops_by_code, mops_general = fetch_official_mops_material_news()
         payload["mops_general"] = mops_general
 
@@ -1938,7 +2405,7 @@ def main():
 
     with open("data/market_data.json", "w", encoding="utf-8") as f:
         json.dump(clean_json_nans(payload), f, ensure_ascii=False, indent=2, allow_nan=False)
-    print(f"Success! Completed in {time.time()-t0:.1f}s. US quotes: {len(us_quotes_map)}, High-impact news: {len(payload['high_impact_news'])} | 0050: {len(idx_sets['tw0050'])}, SP500: {len(idx_sets['sp500'])}, NDX100: {len(idx_sets['ndx100'])}")
+    print(f"Success! Completed in {time.time()-t0:.1f}s. Macro cal: {len(payload['macro_calendar'])}, US quotes: {len(us_quotes_map)}, High-impact news: {len(payload['high_impact_news'])}")
 
 if __name__ == "__main__":
     main()
