@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08 14:50:28 CST",
+  "last_updated": "2026-12-08 16:06:18 CST",
   "index_constituents": {
     "tw0050": [
       "0062",
@@ -1069,13 +1069,41 @@
   ],
   "high_impact_news": [
     {
+      "category": "tw_gov",
+      "category_label": "🇹🇼 台灣政府與監理政策",
+      "title": "聯準會利率決策12/10公佈！FOMC升息1碼機率、點陣圖與台股影響",
+      "source": "TVBS新聞",
+      "date": "12/08 15:43",
+      "ts": 1796715780,
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0xc0MtZ28yLUtoMkJwaXZXTElaOXdTSWJ1OEFubjRKMXY4ckpjNVB6VmVMbkstTEtrNVNVczI0VWI3cUdRaG1Wd240R2VoZGc?oc=5",
+      "related_symbols": [
+        "^TNX",
+        "US2Y",
+        "^GSPC",
+        "^TWII"
+      ]
+    },
+    {
       "category": "tech_giants",
       "category_label": "⚡ 科技巨頭與市場大事",
-      "title": "輝達 AI 晶片走私路線大洗牌 改道歐洲轉運至中國 靠一招避審查 | 國際焦點 | 國際",
+      "title": "輝達生死72小時！黃仁勳財報、國會連兩關",
+      "source": "Yahoo新聞",
+      "date": "12/08 14:48",
+      "ts": 1796712485,
+      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPRmlUblpKRXdrR0g4S0s1Z19RaHJBWGtvNjZKR1R5b0ZfbVJGaHNzUnRYc3pfS2Y5OG12a0tyS1BHTDFaQjdaS01BTE15ZUpLQUdaRDNwc0lLQ0hOX3RVbURlUXpWOVhzQ19vbjRkcW5faGtkOGg1Yks5eXlxS1FSck1ZcUw0eVh4T3lldTM5MldzNEdBbkMzb0Z1Y29ZZHI3Mk5hY2V6VVdzeGJBaFA3enRCQTBRYURkQ051QTFUdlVNcXZNMHF5MXZJcERXdFVvQklNS0pLVnduWHltQlFESXoyQ21OMHg4aHpvakgydXNjRWo1UWFNcDVYNUFlMzh3R1VtN0RkNDdqc1E1Qjh2OUo3UEFFSVlh?oc=5",
+      "related_symbols": [
+        "NVDA",
+        "^SOX"
+      ]
+    },
+    {
+      "category": "tech_giants",
+      "category_label": "⚡ 科技巨頭與市場大事",
+      "title": "輝達 AI 晶片走私路線大洗牌 改道歐洲轉運至中國 靠一招避審查",
       "source": "經濟日報",
       "date": "12/08 14:09",
       "ts": 1796710175,
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBIN3BDclRTY25vb041TzVKdkNfT2theTNMTzhGQVUyMGNxQUZ6MkdMVG1aSmJlUjZZUzMzbDlNYnFUZ3FNZlBBOU91dkRrajVpTDhhWWJjSm83UQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBIN3BDclRTY25vb041TzVKdkNfT2theTNMTzhGQVUyMGNxQUZ6MkdMVG1aSmJlUjZZUzMzbDlNYnFUZ3FNZlBBOU91dkRrajVpTDhhWWJjSm83UdIBX0FVX3lxTFBlNDZjZnZ0M1dQX0ZGSWJkVXp6TjVmRDhydGVobEhuN2hEdUdRQ3FjZWNJZnJyVXE4S0w4a25ibVc5dDhEWmU2a0o4ZlF6UjJ4akstYUpsMEtOaUp5VnI0?oc=5",
       "related_symbols": [
         "NVDA",
         "^SOX"
@@ -1096,6 +1124,21 @@
       ]
     },
     {
+      "category": "us_gov",
+      "category_label": "🇺🇸 美國政經與聯準會",
+      "title": "Fed升息估1碼、2027年動幾次？黃仁勳本週難關一次盤點…危機沒結束，台廠能跳閃身步？｜今周重磅| 今週刊",
+      "source": "LINE TODAY",
+      "date": "12/08 14:00",
+      "ts": 1796709614,
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBiT0hnal83SXdRUUxhQURlYkRlQjRuR0txdTdzMEdtQS00TVNQaWZDUXVMWmRVTFNPWGJCeDktTjFWMk05YVFRRkY4YW9ROXEzSExoYUZR?oc=5",
+      "related_symbols": [
+        "NVDA",
+        "^SOX",
+        "^TNX",
+        "US2Y"
+      ]
+    },
+    {
       "category": "tech_giants",
       "category_label": "⚡ 科技巨頭與市場大事",
       "title": "輝達財報補繳新變數！傳部分董事喊煞車「原因曝光」 1,500億美元股票回購恐受影響- 國際",
@@ -1106,20 +1149,6 @@
       "related_symbols": [
         "NVDA",
         "^SOX"
-      ]
-    },
-    {
-      "category": "us_gov",
-      "category_label": "🇺🇸 美國政經與聯準會",
-      "title": "通膨陰霾始終不退 聯準會鷹派官員要求積極應對：一碼不夠、直接升息二碼才有效 | 謝駒蕥 | 新聞",
-      "source": "風傳媒",
-      "date": "12/08 13:36",
-      "ts": 1796708160,
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5rN093cUFIZE5nMlZLUU1wTnRneEdoeWx3SmxvbnAydVVsWi16OWpqemdPSHh1RERCN0VIMkRRT0dPVGpGa053dlctOXNyUQ?oc=5",
-      "related_symbols": [
-        "^TNX",
-        "US2Y",
-        "^GSPC"
       ]
     },
     {
@@ -1153,20 +1182,6 @@
       ]
     },
     {
-      "category": "tech_giants",
-      "category_label": "⚡ 科技巨頭與市場大事",
-      "title": "怕晶片遭繞道轉運中國！輝達法務長國會證實：曾多次攔截美超微交易",
-      "source": "Yahoo股市",
-      "date": "12/08 12:50",
-      "ts": 1796705417,
-      "url": "https://news.google.com/rss/articles/CBMiugNBVV95cUxQdFZDVXNIenZSZUpGMGJHZ2k3U2RlSm5rYW1oVlZiS3doaXlVbGNBdjFPUF9YcVdzYVFrdlVKSU4tTklNTnF1bVV3SWlnbHV4X1F5Q3dCR2wySFNfYnNXNDJTLTNxMDFSMmFNdnc0OTU0UEVjY1NUMlo3TzJ6dWQ2XzdySjlFdlZHS25HenpNSVhtQWZDQWdsV0dWNUJqRWRWZ1BqWnlSUDdXN2dNdXd5ZmZrNWhlcWktUVUtQXp0NFk5dnd4eTBzYkZMOHhzWmF1M2pNUmtpMDBHMTRvSjA1ZFNqWE9Memc3cWpOUEF4QTdmY01rMGQzOFlBX1VNUGEwSGtFYVdxeHdMMUFIOGRBamZCTk45OEd2NTJ6U1J1OHZXOGJTV2FWMWcyTm5NRzhtV09ZWWFfbnhlRDhuU3dwNjZFLVN6VXV4enAzTWtMb0dBLVEwWnJCSkF5MWdoN2wtNFlxWmwzR1JLQlVRdjFPLVlSUEh5Z1Z0d3ZZZ1VJcE9lR0U5SkNrYWtqaDZVSE9UUG1La050QktzU0tRb1R2QnRySFRUcWNfLXVuX0tISmxWbTF3TmFOU3d3?oc=5",
-      "related_symbols": [
-        "NVDA",
-        "^SOX",
-        "AMD"
-      ]
-    },
-    {
       "category": "us_gov",
       "category_label": "🇺🇸 美國政經與聯準會",
       "title": "鉅亨投資雷達》美國通膨創近年新高！高通膨下的股市怎看？",
@@ -1175,20 +1190,6 @@
       "ts": 1796705249,
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA5VXYwVk9SRF96VE9OalRja1dLZk5fempKNmVzM3JRQTRZVmltakZCa0Q1ZnFHWDNoWlNPd21VRVh3ZWUyZTNCZUVOeXlBVUU4Z21HX3R0UWY1M0dKSW1FSkhYMlY?oc=5",
       "related_symbols": []
-    },
-    {
-      "category": "us_gov",
-      "category_label": "🇺🇸 美國政經與聯準會",
-      "title": "【美國】12 月聯準會會議即將召開！三大重點前瞻 FOMC 決策 | 財經Ｍ平方短評",
-      "source": "LINE TODAY",
-      "date": "12/08 12:30",
-      "ts": 1796704237,
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9FSS1oZGowWXlDUnhvaDMtZ3RLZjR0NE9qMENURERMX253S1NfMzBJR3JtUkdxU3VoVFRkOXpMUFY5M1V4b3hBLUY3X012dS14aHVXaUNn?oc=5",
-      "related_symbols": [
-        "^TNX",
-        "US2Y",
-        "^GSPC"
-      ]
     },
     {
       "category": "tech_giants",
@@ -1263,6 +1264,19 @@
     {
       "category": "tech_giants",
       "category_label": "⚡ 科技巨頭與市場大事",
+      "title": "輝達爆會計風暴！PwC突撤內控背書 新加坡交易恐逼財報重編",
+      "source": "自由財經",
+      "date": "12/08 08:44",
+      "ts": 1796690651,
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBoT2ktMFJhMUNZQWhzbURoRTJvN0NFSUVoMU9WS3pHQi1qZ2x6WXNXMW1HTE81NDEzN29ZZHRPdDh0dDJYbVdlNVMwSU1FdXdJYUpBMUYtdE5weFVlT0VZ0gFkQVVfeXFMT2FTTWVsUGNmQ2xnNzU5RGI4ZzRwMHkyQ1RITVdGODFicGlDMmlweDRRZzBKemNBSWVraVN1eXFRZ19NTDhlaTRVWkkzNWYyYXJTY2xqNmI0eXBZaGxTMGN6dGVabw?oc=5",
+      "related_symbols": [
+        "NVDA",
+        "^SOX"
+      ]
+    },
+    {
+      "category": "tech_giants",
+      "category_label": "⚡ 科技巨頭與市場大事",
       "title": "黃仁勳再離職機率近五五波 輝達財報風波再添變數",
       "source": "鉅亨網",
       "date": "12/08 07:01",
@@ -1302,16 +1316,17 @@
       ]
     },
     {
-      "category": "tech_giants",
-      "category_label": "⚡ 科技巨頭與市場大事",
-      "title": "輝達晶片走私3／黃仁勳改口「搭載輝達晶片整機遭走私」 技嘉AI機櫃輸中害慘供應鏈",
-      "source": "鏡週刊Mirror Media",
-      "date": "12/08 06:28",
-      "ts": 1796682536,
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xcGVvdno0blY2MDhfQmtxRUhxSlV0WEZVWkNybUhMZzFMYUp1akZvTG1ocHpra1BETVpBTnpoX2lnOTJWTEtqTEhxZFZIeHNKWUp5VTZxa0JKUkk?oc=5",
+      "category": "us_gov",
+      "category_label": "🇺🇸 美國政經與聯準會",
+      "title": "聯準會升息前夕美元回檔 市場聚焦利率點陣圖與通膨數據",
+      "source": "民視財經網",
+      "date": "12/08 04:08",
+      "ts": 1796674126,
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5zSWRZc3U0OS1wQ2g3OTBWeWx0SExQZXhHdUQyRG9ycHF6d3ppSWg2WW91Y2pPOHBhTDByTDE2T2hfSFVLM0phdUZtREY1LWY2RWJqMlQ5cWctS1JtMjBqeWZZU0tiUQ?oc=5",
       "related_symbols": [
-        "NVDA",
-        "^SOX"
+        "^TNX",
+        "US2Y",
+        "^GSPC"
       ]
     },
     {
@@ -1350,20 +1365,6 @@
       "date": "12/07 18:14",
       "ts": 1796638479,
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9zZ1hNWlQxNUZqN014VUdud2xHUTJ3dVBvX2M5Qnc0clB0MTBEaWdYU0M1VHMtMVBOUXQyUVkxU3pMV2lfdXZtVlVtQ1V0SFE?oc=5",
-      "related_symbols": [
-        "^TWII",
-        "^TWOII",
-        "TWD=X"
-      ]
-    },
-    {
-      "category": "tw_gov",
-      "category_label": "🇹🇼 台灣政府與監理政策",
-      "title": "快訊／資安連環爆！金管會出手　網銀OTP驗證明年Q1底逐步退場",
-      "source": "ETtoday財經雲",
-      "date": "12/07 17:42",
-      "ts": 1796636520,
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1EelFBUUMwVHhqRDZsejFtZkw0Rnl4THlxOVlQSGdnYTB3aE9LNUt4UEhWSGNYOFdEOVN1LUZsRDNTMURJVk9RelNqaGlEN0Q4TnfSAVBBVV95cUxOd1ZmZWFhXzNIaXd6dHVtN2xKbVVxcmYxNFFrSGpnSENYWVhSTDF3UU1KOXVlSk03NWtrNXZmRXZQNDYyX19ZVHY0blJreGptUg?oc=5",
       "related_symbols": [
         "^TWII",
         "^TWOII",
@@ -14843,10 +14844,10 @@
       "name": "美國 2 年期公債殖利率",
       "asset_type": "us_bond",
       "future_group": null,
-      "price": 4.8,
+      "price": 4.81,
       "prev_close": 4.8,
-      "change": 0.0,
-      "change_pct": 0.0,
+      "change": 0.01,
+      "change_pct": 0.21,
       "market_cap": 0,
       "ext_session": null,
       "intraday": [],
@@ -19005,10 +19006,10 @@
       "name": "美元/台幣 (USD/TWD)",
       "asset_type": "fx_rate",
       "future_group": null,
-      "price": 32.98,
+      "price": 32.97,
       "prev_close": 33.04,
-      "change": -0.06,
-      "change_pct": -0.18,
+      "change": -0.07,
+      "change_pct": -0.21,
       "market_cap": 0,
       "ext_session": null,
       "intraday": [],
@@ -20051,7 +20052,7 @@
         },
         {
           "date": "2026-12-08",
-          "close": 32.98
+          "close": 32.97
         }
       ],
       "fundamentals": {
@@ -20072,10 +20073,10 @@
       "name": "澳幣/美元 (AUD/USD)",
       "asset_type": "fx_rate",
       "future_group": null,
-      "price": 0.6577,
+      "price": 0.658,
       "prev_close": 0.6586,
-      "change": -0.0009,
-      "change_pct": -0.14,
+      "change": -0.0006,
+      "change_pct": -0.09,
       "market_cap": 0,
       "ext_session": null,
       "intraday": [],
@@ -21118,7 +21119,7 @@
         },
         {
           "date": "2026-12-08",
-          "close": 0.6577
+          "close": 0.658
         }
       ],
       "fundamentals": {
@@ -21139,10 +21140,10 @@
       "name": "美元/瑞士法郎 (USD/CHF)",
       "asset_type": "fx_rate",
       "future_group": null,
-      "price": 0.8533,
+      "price": 0.8537,
       "prev_close": 0.8536,
-      "change": -0.0003,
-      "change_pct": -0.04,
+      "change": 0.0001,
+      "change_pct": 0.01,
       "market_cap": 0,
       "ext_session": null,
       "intraday": [],
@@ -22185,7 +22186,7 @@
         },
         {
           "date": "2026-12-08",
-          "close": 0.8533
+          "close": 0.8537
         }
       ],
       "fundamentals": {
@@ -22206,10 +22207,10 @@
       "name": "美元/日圓 (USD/JPY)",
       "asset_type": "fx_rate",
       "future_group": null,
-      "price": 160.46,
+      "price": 160.49,
       "prev_close": 160.74,
-      "change": -0.28,
-      "change_pct": -0.17,
+      "change": -0.25,
+      "change_pct": -0.16,
       "market_cap": 0,
       "ext_session": null,
       "intraday": [],
@@ -23252,7 +23253,7 @@
         },
         {
           "date": "2026-12-08",
-          "close": 160.46
+          "close": 160.49
         }
       ],
       "fundamentals": {
@@ -23273,10 +23274,10 @@
       "name": "歐元/美元 (EUR/USD)",
       "asset_type": "fx_rate",
       "future_group": null,
-      "price": 1.0873,
+      "price": 1.0867,
       "prev_close": 1.0822,
-      "change": 0.0051,
-      "change_pct": 0.47,
+      "change": 0.0045,
+      "change_pct": 0.42,
       "market_cap": 0,
       "ext_session": null,
       "intraday": [],
@@ -24319,7 +24320,7 @@
         },
         {
           "date": "2026-12-08",
-          "close": 1.0873
+          "close": 1.0867
         }
       ],
       "fundamentals": {
@@ -24340,10 +24341,10 @@
       "name": "英鎊/美元 (GBP/USD)",
       "asset_type": "fx_rate",
       "future_group": null,
-      "price": 1.2991,
+      "price": 1.2998,
       "prev_close": 1.2985,
-      "change": 0.0006,
-      "change_pct": 0.05,
+      "change": 0.0013,
+      "change_pct": 0.1,
       "market_cap": 0,
       "ext_session": null,
       "intraday": [],
@@ -25386,7 +25387,7 @@
         },
         {
           "date": "2026-12-08",
-          "close": 1.2991
+          "close": 1.2998
         }
       ],
       "fundamentals": {
@@ -25407,10 +25408,10 @@
       "name": "美元/人民幣 (USD/CNY)",
       "asset_type": "fx_rate",
       "future_group": null,
-      "price": 6.6726,
+      "price": 6.6719,
       "prev_close": 6.6701,
-      "change": 0.0025,
-      "change_pct": 0.04,
+      "change": 0.0018,
+      "change_pct": 0.03,
       "market_cap": 0,
       "ext_session": null,
       "intraday": [],
@@ -26453,7 +26454,7 @@
         },
         {
           "date": "2026-12-08",
-          "close": 6.6726
+          "close": 6.6719
         }
       ],
       "fundamentals": {
@@ -26474,10 +26475,10 @@
       "name": "美元指數 (DXY)",
       "asset_type": "fx_rate",
       "future_group": null,
-      "price": 104.67,
+      "price": 104.71,
       "prev_close": 104.64,
-      "change": 0.03,
-      "change_pct": 0.03,
+      "change": 0.07,
+      "change_pct": 0.07,
       "market_cap": 0,
       "ext_session": null,
       "intraday": [],
@@ -27488,7 +27489,7 @@
         },
         {
           "date": "2026-12-08",
-          "close": 104.67
+          "close": 104.71
         }
       ],
       "fundamentals": {
@@ -28542,10 +28543,10 @@
       "name": "美國 2 年期公債殖利率",
       "asset_type": "us_bond",
       "future_group": null,
-      "price": 4.8,
+      "price": 4.81,
       "prev_close": 4.8,
-      "change": 0.0,
-      "change_pct": 0.0,
+      "change": 0.01,
+      "change_pct": 0.21,
       "market_cap": 0,
       "ext_session": null,
       "intraday": [],
@@ -32702,10 +32703,10 @@
       "name": "美元/台幣 (USD/TWD)",
       "asset_type": "fx_rate",
       "future_group": null,
-      "price": 32.98,
+      "price": 32.97,
       "prev_close": 33.04,
-      "change": -0.06,
-      "change_pct": -0.18,
+      "change": -0.07,
+      "change_pct": -0.21,
       "market_cap": 0,
       "ext_session": null,
       "intraday": [],
@@ -33748,7 +33749,7 @@
         },
         {
           "date": "2026-12-08",
-          "close": 32.98
+          "close": 32.97
         }
       ],
       "fundamentals": {
@@ -33769,10 +33770,10 @@
       "name": "澳幣/美元 (AUD/USD)",
       "asset_type": "fx_rate",
       "future_group": null,
-      "price": 0.6577,
+      "price": 0.658,
       "prev_close": 0.6586,
-      "change": -0.0009,
-      "change_pct": -0.14,
+      "change": -0.0006,
+      "change_pct": -0.09,
       "market_cap": 0,
       "ext_session": null,
       "intraday": [],
@@ -34815,7 +34816,7 @@
         },
         {
           "date": "2026-12-08",
-          "close": 0.6577
+          "close": 0.658
         }
       ],
       "fundamentals": {
@@ -34836,10 +34837,10 @@
       "name": "美元/瑞士法郎 (USD/CHF)",
       "asset_type": "fx_rate",
       "future_group": null,
-      "price": 0.8533,
+      "price": 0.8537,
       "prev_close": 0.8536,
-      "change": -0.0003,
-      "change_pct": -0.04,
+      "change": 0.0001,
+      "change_pct": 0.01,
       "market_cap": 0,
       "ext_session": null,
       "intraday": [],
@@ -35882,7 +35883,7 @@
         },
         {
           "date": "2026-12-08",
-          "close": 0.8533
+          "close": 0.8537
         }
       ],
       "fundamentals": {
@@ -35903,10 +35904,10 @@
       "name": "美元/日圓 (USD/JPY)",
       "asset_type": "fx_rate",
       "future_group": null,
-      "price": 160.46,
+      "price": 160.49,
       "prev_close": 160.74,
-      "change": -0.28,
-      "change_pct": -0.17,
+      "change": -0.25,
+      "change_pct": -0.16,
       "market_cap": 0,
       "ext_session": null,
       "intraday": [],
@@ -36949,7 +36950,7 @@
         },
         {
           "date": "2026-12-08",
-          "close": 160.46
+          "close": 160.49
         }
       ],
       "fundamentals": {
@@ -36970,10 +36971,10 @@
       "name": "歐元/美元 (EUR/USD)",
       "asset_type": "fx_rate",
       "future_group": null,
-      "price": 1.0873,
+      "price": 1.0867,
       "prev_close": 1.0822,
-      "change": 0.0051,
-      "change_pct": 0.47,
+      "change": 0.0045,
+      "change_pct": 0.42,
       "market_cap": 0,
       "ext_session": null,
       "intraday": [],
@@ -38016,7 +38017,7 @@
         },
         {
           "date": "2026-12-08",
-          "close": 1.0873
+          "close": 1.0867
         }
       ],
       "fundamentals": {
@@ -38037,10 +38038,10 @@
       "name": "英鎊/美元 (GBP/USD)",
       "asset_type": "fx_rate",
       "future_group": null,
-      "price": 1.2991,
+      "price": 1.2998,
       "prev_close": 1.2985,
-      "change": 0.0006,
-      "change_pct": 0.05,
+      "change": 0.0013,
+      "change_pct": 0.1,
       "market_cap": 0,
       "ext_session": null,
       "intraday": [],
@@ -39083,7 +39084,7 @@
         },
         {
           "date": "2026-12-08",
-          "close": 1.2991
+          "close": 1.2998
         }
       ],
       "fundamentals": {
@@ -39104,10 +39105,10 @@
       "name": "美元/人民幣 (USD/CNY)",
       "asset_type": "fx_rate",
       "future_group": null,
-      "price": 6.6726,
+      "price": 6.6719,
       "prev_close": 6.6701,
-      "change": 0.0025,
-      "change_pct": 0.04,
+      "change": 0.0018,
+      "change_pct": 0.03,
       "market_cap": 0,
       "ext_session": null,
       "intraday": [],
@@ -40150,7 +40151,7 @@
         },
         {
           "date": "2026-12-08",
-          "close": 6.6726
+          "close": 6.6719
         }
       ],
       "fundamentals": {
@@ -40171,10 +40172,10 @@
       "name": "美元指數 (DXY)",
       "asset_type": "fx_rate",
       "future_group": null,
-      "price": 104.67,
+      "price": 104.71,
       "prev_close": 104.64,
-      "change": 0.03,
-      "change_pct": 0.03,
+      "change": 0.07,
+      "change_pct": 0.07,
       "market_cap": 0,
       "ext_session": null,
       "intraday": [],
@@ -41185,7 +41186,7 @@
         },
         {
           "date": "2026-12-08",
-          "close": 104.67
+          "close": 104.71
         }
       ],
       "fundamentals": {
@@ -41647,7 +41648,7 @@
         },
         {
           "date": "2026-05-12",
-          "close": 219.92
+          "close": 219.93
         },
         {
           "date": "2026-05-13",
@@ -42261,9 +42262,9 @@
             "date": "SEC Filings / Yahoo Finance (NVDA)"
           },
           {
-            "title": "S&P 500, Nasdaq End Lower, Pulled Down By Weakness In Nvidia, Tesla — NVDA, TSLA, SPCX, MSFT In Focus - TradingView",
-            "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQdXFLYXgxaG9mZ3M5Q1ZaTHRRcmRQckdIaGdGSVlkb0w5MzZtMGtCMUM5VlpzSHJXODZzV3FtSjBjX0xmTG8yM09ncXpJM0h4Wmgxay1uaU05ZW9qQ1pudDhDMDdUcEh2SElaMDBhUVNHVWNvNEo5YmowaVI2Z2FtSVhQWWwyWGZqRGhrVk1HOW1adHJQaFNxSFBOZnBGcEpQa1F2b1RxcWpLVmpRMjFmLV9GMVNBelNrNkhwenVFbVdabzdyTm1GUGZWSDN1MVZSakN6R0NuVm1OTzJjcThUS0l0VFJmMi1q?oc=5",
-            "date": "TradingView・Tue, 08 Dec 2026"
+            "title": "Nvidia stock sinks as a troubling new development rattles Wall Street - TradingView",
+            "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQOVJ2R3g2X3dZOEdwaG1DLUVQODcxaGNfRjhuaWprTlAxVGVxRm4tTFZheUFESXN4NzZQdU5mbmp0eVlVa19WSGtxMnViWlIwUHBQQ3BWNEVtRTRJdEJXa203cXZVbjFXR1dldTdDWVMyakZ3N0d3R2t2SkdiaDV6RzdQRDd1UGRycjFMTDlDbWlkdjFXVTJTMkJ3TEZJQ0hsaHJnblhpNmx2ZnVBay0tSXF2V0F5eDByVkJKSnVZYWFzeTZ3ZTZB?oc=5",
+            "date": "TradingView・Mon, 07 Dec 2026"
           }
         ],
         "bearish": [
@@ -42300,9 +42301,9 @@
             "label": "📰 產業與個股新聞時事 (附來源連結)",
             "bullish": [
               {
-                "title": "S&P 500, Nasdaq End Lower, Pulled Down By Weakness In Nvidia, Tesla — NVDA, TSLA, SPCX, MSFT In Focus - TradingView",
-                "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQdXFLYXgxaG9mZ3M5Q1ZaTHRRcmRQckdIaGdGSVlkb0w5MzZtMGtCMUM5VlpzSHJXODZzV3FtSjBjX0xmTG8yM09ncXpJM0h4Wmgxay1uaU05ZW9qQ1pudDhDMDdUcEh2SElaMDBhUVNHVWNvNEo5YmowaVI2Z2FtSVhQWWwyWGZqRGhrVk1HOW1adHJQaFNxSFBOZnBGcEpQa1F2b1RxcWpLVmpRMjFmLV9GMVNBelNrNkhwenVFbVdabzdyTm1GUGZWSDN1MVZSakN6R0NuVm1OTzJjcThUS0l0VFJmMi1q?oc=5",
-                "date": "TradingView・Tue, 08 Dec 2026"
+                "title": "Nvidia stock sinks as a troubling new development rattles Wall Street - TradingView",
+                "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQOVJ2R3g2X3dZOEdwaG1DLUVQODcxaGNfRjhuaWprTlAxVGVxRm4tTFZheUFESXN4NzZQdU5mbmp0eVlVa19WSGtxMnViWlIwUHBQQ3BWNEVtRTRJdEJXa203cXZVbjFXR1dldTdDWVMyakZ3N0d3R2t2SkdiaDV6RzdQRDd1UGRycjFMTDlDbWlkdjFXVTJTMkJ3TEZJQ0hsaHJnblhpNmx2ZnVBay0tSXF2V0F5eDByVkJKSnVZYWFzeTZ3ZTZB?oc=5",
+                "date": "TradingView・Mon, 07 Dec 2026"
               },
               {
                 "title": "據報Nvidia(NVDA.US)AI晶片改道運往歐洲再轉運至中國 - AAstocks",
@@ -43995,9 +43996,9 @@
             "date": "SEC Filings / Yahoo Finance (SPCX)"
           },
           {
-            "title": "TSLA Stock Falls, SPCX Shares Rise After Elon Musk’s Companies Scrap Merger Plans Over Valuation - TradingView",
-            "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPVHREVkZFX0lMUzY5UFlPSTNOVFppSzJyZzUxY2FPektWTjdCWDZRUDJwQUZEZDJGU3BGQl9wUVNsMVBqdGpjcTBaVEhIVHpqejN0bTZVOVEyQXdtdHNyQ1dvMGFMNkl6bnd0MjByU3lKd00zaGU4eTR4dkUwTnVRTnhQZXVKYzZpUUd4VktQN05wTmVfM2V2THhqOTFTcFdzRzQyZjdIaFlncGJuSTZXMVNpS1J6b1lMbTVtRkVRSW9JdmxRT2ladGxjVi1QeEZ2N21SUlhLRGR4WkE2TExFcm9hcDFGTmJZVVBB?oc=5",
-            "date": "TradingView・Mon, 07 Dec 2026"
+            "title": "SpaceX（SPCX）2027年股價預測：SPCX股票現在值得買嗎？ - TOP1markets",
+            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOam5uZThBa3lrTnJPQ1MxRF9ZVE1EWDRTcXFGcEpIMmRvbE5vQUltYmpoRUI1aGxwWi1Ka0Z0RktNSUNFSnVlMXBvZ2xzSk8zZVA5X3NnMjJZTm9WanNRVjVUalgyakM1ZUVtUnRWWUlubTZneDJZV29uTThNaTBMSW5xeUQtalk4OHpF?oc=5",
+            "date": "TOP1markets・Tue, 08 Dec 2026"
           }
         ],
         "bearish": [
@@ -44034,24 +44035,24 @@
             "label": "📰 產業與個股新聞時事 (附來源連結)",
             "bullish": [
               {
+                "title": "SpaceX（SPCX）2027年股價預測：SPCX股票現在值得買嗎？ - TOP1markets",
+                "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOam5uZThBa3lrTnJPQ1MxRF9ZVE1EWDRTcXFGcEpIMmRvbE5vQUltYmpoRUI1aGxwWi1Ka0Z0RktNSUNFSnVlMXBvZ2xzSk8zZVA5X3NnMjJZTm9WanNRVjVUalgyakM1ZUVtUnRWWUlubTZneDJZV29uTThNaTBMSW5xeUQtalk4OHpF?oc=5",
+                "date": "TOP1markets・Tue, 08 Dec 2026"
+              },
+              {
                 "title": "TSLA Stock Falls, SPCX Shares Rise After Elon Musk’s Companies Scrap Merger Plans Over Valuation - TradingView",
-                "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPVHREVkZFX0lMUzY5UFlPSTNOVFppSzJyZzUxY2FPektWTjdCWDZRUDJwQUZEZDJGU3BGQl9wUVNsMVBqdGpjcTBaVEhIVHpqejN0bTZVOVEyQXdtdHNyQ1dvMGFMNkl6bnd0MjByU3lKd00zaGU4eTR4dkUwTnVRTnhQZXVKYzZpUUd4VktQN05wTmVfM2V2THhqOTFTcFdzRzQyZjdIaFlncGJuSTZXMVNpS1J6b1lMbTVtRkVRSW9JdmxRT2ladGxjVi1QeEZ2N21SUlhLRGR4WkE2TExFcm9hcDFGTmJZVVBB?oc=5",
+                "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOdWcwUFhCQlFseEJHaGhWZG1TcXZQMmdDdUZVdnVDSmxmNHFwYjY1VEhLRDdHaEFjSVBMb0FrUFB3N3BlYzVBWklSZzZZWDBmOWRZTmZLeGtfdEpxbVo3N2c5X0otaVk3OEhMVEpqUTNJWVlzSXpqM2FGNEwySkx3Y0Z5ZzZCWFFMNjVQZl9uM3pMYTd1cmN1TTkyX0FrcWJJODA5SUg1QTlHSlBLRXlvTi1EcUprTDVWQ0JxWmFHRUw5U01ELWp3MTZnMFdNZEhkeGJqWnlZMjBXS0RoX1JCTnV0WU9EYVZxOWhVVEd0WmNnUUJ2SFdYbVFRZm91VWRSTmlmWA?oc=5",
                 "date": "TradingView・Mon, 07 Dec 2026"
               },
               {
-                "title": "《大行》富瑞：SpaceX(SPCX.US)與特斯拉合併談判終止 維持「買入」評級 - AAstocks",
-                "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNDBoNFlkeW92dGlGV3lTaGZyb1BibC1ObTBpRVZwaDFMeXA2TUdNM3R5a0xxQ3pKUUZoTEhQRGlGY3NkRVZIcjBGeTU3WEdRN0xGeXhLU2xOX3lzOHhzN3N6QXVKek1wOGkxU2ljODljMXRrQVRVaE5Yd0Q2OVpobzFNb0tGejE0a2EzMDctT3VjZllMaGFQbWtYaTJoLUZmcVE?oc=5",
+                "title": "《大行》大摩：SpaceX(SPCX.US)與特斯拉(TSLA.US)終止合併談判 估值爭議為主因 - AAstocks",
+                "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOalprVHNURmFiOFJHNkdoNklhYTdZYWhKcmJOLXA3Uk5mWVZ5RXV0dWRJZW5nVjJ6S3BuTmhsaVVtN2liWnpyTnVVVEVEVkVLTDJWYWZaRG16bmZUbEd3S2duUDJjVzV3djFDa2Fsazk5VjZVd2xvWDlKdFRBQlQ0ZGNjOE5yY0FNWEFXOHNlcGU1UG5yRnB4cjE5ZUtGUHdHbnc?oc=5",
                 "date": "AAstocks・Tue, 08 Dec 2026"
               },
               {
                 "title": "馬斯克也有過不了的關！《巴隆週刊》解讀特斯拉、SpaceX合併破局 - Yahoo股市",
                 "url": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxOZDVXcTV5T3RRTTE1SUNBUnRHbER0M0N0d0FoMHEzNFRZRXVLT0tYblFLb01aSjhYSWIzZ3h2ek1GRVdmTmduWHV4Z0pBa1lkV1NGRF9TLUs3UzlwQUpwZjFUMGVGZjZLQ3lHVDFzYUptOWM4V002alNjUjdxXzAyY19kYnNZRW8yazNCUGEwRFdkNnVDbGwwbEdxODdzWTk0QkpOekFzanJMTktCY0toUFVfazVONWRhQjc3R3pZaHBqS3VxR25hZ1BxTnA2YTA5VE05aEo1cjc1bjM5Sm40ZFZ2akVLallnb1loMlNFNnVtU0hYUUQzbjRIT3pDN3J6b0daVlNtZEttMklTMmQxWEhpbV9kYkNraUhVMGJmV3RVWk4wcHdyRVdlV01VUWdfaE1FTmc0X3RzYjR0WkQyamVFSGFXbVRlZVlBMktRal95TjVQeHZKb3dYUi1oVXpOQkRhRjd2N2poYTlSeDhhN0JZcHlYdVZEc3Mw?oc=5",
                 "date": "Yahoo股市・Mon, 07 Dec 2026"
-              },
-              {
-                "title": "SpaceX CDR (CAD Hedged)(SPCX) Stock Price Today | Quotes & News - Moomoo",
-                "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNNUNuaktRcG0xckhMTjZucHJXQjlQQ01vcEI1Wnh5ZVhOZkIxb3RPZ2k3N2dIWlJWLTB4c2IzdWVvUWRCcUVXcmVWS0JZTDhQdms5c2RiUTVpdG41VldzN1RTTUMzbVhlcUY2OHJsTWNjNzlPdjNYUVFORWtwejFQV2hXcUFxZlQ2VE9lUUJYTURqa05HR2hLN1lWMUxLeDBMUElQYjhRR3hEcVdOMG1BLVdJVFliY0NrRk1FdXZKaFBtZU9nUzhoXzhvOFhCQXVKQ3dIZ3ppRWJkTlFacXpZX3R5OTZfb2ZlODBpUG8zcUJuSnpWcGpjVURVWXZhR25mOThEWVE5QUZtNTlWMjdqNFUxQXRCLWV6cUJ3bHdqcGFZbFUtNmdqT285Yy1uZW5PV1VramRHLXRrQU0?oc=5",
-                "date": "Moomoo・Fri, 04 Dec 2026"
               }
             ],
             "bearish": [
@@ -45565,7 +45566,7 @@
         },
         {
           "date": "2026-04-16",
-          "close": 335.34
+          "close": 335.35
         },
         {
           "date": "2026-04-17",
@@ -47380,7 +47381,7 @@
           },
           {
             "title": "Meta stock rises over 4% as this analyst reiterates 'Overweight' rating - TradingView",
-            "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZS0tSG80MWNvRGZQclRMOEF3SmhmZkRtd2Y2U1Fua1pnX0RwelRsZTRUOUpJbXkzNnpUNFh0NE9Zb0c2dm43cGlWcUYwa3BQRjVYSl9qcVJLZkFaak51U2xVdDV0LUFrRXRnakFlWk9RUWloZTBOMTdvVFRadUJDdVhuMGtCSjEyU1Y0U0V2WlJTVlNZcVFfanFNb2UwcmhBbWs5Q01UT21SUHF2d1kzVXR0UVlOS05tM3JVdUFGMWE1NzhYNWo2RDlaRFp3d2R6d2gwMXJrTEJZLXM?oc=5",
+            "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOclNvRXdRMjg3cE9Jd2VjUi1LRlpobFMwY3JIaTgtOHYxU0lEbVdJV3p6UmM2RWJ3SmxVWkdRSnc1T0NaOXh4SzJLbEVGVGxXWWxDSDRjYWlJNl8wV1lkRnZEMTlJb1dReWRVb1d0V19PSk5rc19lZWlPalh3Y2hxcUJNTmt1UWZ5emdLcnI5X05tWTU4VHVmSDNTMnVzZzdBOFdNRkt1UTZOcS1oOWxBTEp6UEc5RDVsZG1XRjdYdnhDZw?oc=5",
             "date": "TradingView・Mon, 07 Dec 2026"
           }
         ],
@@ -47419,7 +47420,7 @@
             "bullish": [
               {
                 "title": "Meta stock rises over 4% as this analyst reiterates 'Overweight' rating - TradingView",
-                "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZS0tSG80MWNvRGZQclRMOEF3SmhmZkRtd2Y2U1Fua1pnX0RwelRsZTRUOUpJbXkzNnpUNFh0NE9Zb0c2dm43cGlWcUYwa3BQRjVYSl9qcVJLZkFaak51U2xVdDV0LUFrRXRnakFlWk9RUWloZTBOMTdvVFRadUJDdVhuMGtCSjEyU1Y0U0V2WlJTVlNZcVFfanFNb2UwcmhBbWs5Q01UT21SUHF2d1kzVXR0UVlOS05tM3JVdUFGMWE1NzhYNWo2RDlaRFp3d2R6d2gwMXJrTEJZLXM?oc=5",
+                "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOclNvRXdRMjg3cE9Jd2VjUi1LRlpobFMwY3JIaTgtOHYxU0lEbVdJV3p6UmM2RWJ3SmxVWkdRSnc1T0NaOXh4SzJLbEVGVGxXWWxDSDRjYWlJNl8wV1lkRnZEMTlJb1dReWRVb1d0V19PSk5rc19lZWlPalh3Y2hxcUJNTmt1UWZ5emdLcnI5X05tWTU4VHVmSDNTMnVzZzdBOFdNRkt1UTZOcS1oOWxBTEp6UEc5RDVsZG1XRjdYdnhDZw?oc=5",
                 "date": "TradingView・Mon, 07 Dec 2026"
               },
               {
@@ -48556,9 +48557,9 @@
                 "date": "AAstocks・Tue, 08 Dec 2026"
               },
               {
-                "title": "S&P 500, Nasdaq End Lower, Pulled Down By Weakness In Nvidia, Tesla — NVDA, TSLA, SPCX, MSFT In Focus - TradingView",
-                "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQdXFLYXgxaG9mZ3M5Q1ZaTHRRcmRQckdIaGdGSVlkb0w5MzZtMGtCMUM5VlpzSHJXODZzV3FtSjBjX0xmTG8yM09ncXpJM0h4Wmgxay1uaU05ZW9qQ1pudDhDMDdUcEh2SElaMDBhUVNHVWNvNEo5YmowaVI2Z2FtSVhQWWwyWGZqRGhrVk1HOW1adHJQaFNxSFBOZnBGcEpQa1F2b1RxcWpLVmpRMjFmLV9GMVNBelNrNkhwenVFbVdabzdyTm1GUGZWSDN1MVZSakN6R0NuVm1OTzJjcThUS0l0VFJmMi1q?oc=5",
-                "date": "TradingView・Tue, 08 Dec 2026"
+                "title": "馬斯克也有過不了的關！《巴隆週刊》解讀特斯拉、SpaceX合併破局 - Yahoo股市",
+                "url": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxOZDVXcTV5T3RRTTE1SUNBUnRHbER0M0N0d0FoMHEzNFRZRXVLT0tYblFLb01aSjhYSWIzZ3h2ek1GRVdmTmduWHV4Z0pBa1lkV1NGRF9TLUs3UzlwQUpwZjFUMGVGZjZLQ3lHVDFzYUptOWM4V002alNjUjdxXzAyY19kYnNZRW8yazNCUGEwRFdkNnVDbGwwbEdxODdzWTk0QkpOekFzanJMTktCY0toUFVfazVONWRhQjc3R3pZaHBqS3VxR25hZ1BxTnA2YTA5VE05aEo1cjc1bjM5Sm40ZFZ2akVLallnb1loMlNFNnVtU0hYUUQzbjRIT3pDN3J6b0daVlNtZEttMklTMmQxWEhpbV9kYkNraUhVMGJmV3RVWk4wcHdyRVdlV01VUWdfaE1FTmc0X3RzYjR0WkQyamVFSGFXbVRlZVlBMktRal95TjVQeHZKb3dYUi1oVXpOQkRhRjd2N2poYTlSeDhhN0JZcHlYdVZEc3Mw?oc=5",
+                "date": "Yahoo股市・Mon, 07 Dec 2026"
               }
             ],
             "bearish": [
@@ -50753,9 +50754,9 @@
             "date": "SEC Filings / Yahoo Finance (AMZN)"
           },
           {
-            "title": "Amazon.com CDR (CAD Hedged)(AMZN) Stock Price Today | Quotes & News - Moomoo",
-            "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQeEY2Y1lUSXRXOFdWZXpjcnR5ZHFrUGhNZlk4Wkx5ZVowQVhMZm1Ma1o4NFhXT1hvckFRNnJFYjVRSGVjZmxjSnRFUUYtLUF0ZmpTdmlDcjlGVXNiVHRxTW5hc0V4bjZWbUJYT09UZm5LdDdfZVo3LXB5ZjRhaXBIU1A4YjkyVUI4V09BNHgtbHNOcDB5VThQdG9PQm5FbWlrSVRYbmloT291WjBFNmJfRTlvaGMzckt3TVlIdUdSS1lTMm0wMDhqa2tFdmJLNEx0SFdIclJhRGZlTTRJTjVyX2dVdWcwTHNLOTVqSGJ0Q0ZFbkwzbWZaSjlQQVJGNExiNlVyNWZQSHlnc0xRWWJFeXZMQVpPWk1OREUxWWx0S1gwVzUxMUs2aXg0R0hpZTZlNW5j?oc=5",
-            "date": "Moomoo・Fri, 04 Dec 2026"
+            "title": "TD Cowen Names AMZN Stock Its Top 2027 Mega-Cap Internet Pick — Here’s What The Analyst Expects - TradingView",
+            "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNNjNPSkJHT3lha21IbEVoYURjWGlqNVhuQjRISTlmUFY1dkJsTm54S0JvVExLSmNnLUVsbHdWbGYtV241X3BVcUpEOHRscWxOMEkwLVFnZXRJRDVVYW5SS1NfRElUQnl0djBHUlhRb0pwQ2dkQXUxRHZBVG1Ma0pKTGtzUkU1UF8wQlRWWjlveDZPV2l5UVhiV3NNS2NTanhSZHgzb3FwdUphc2RZYzJuM0lKZmRQV3dzM09HaE9uRVBkVjVGc3g0LXpmUUxrdG5TbFZxS013ZzZtRVY5clJlWTh3djFvYWRU?oc=5",
+            "date": "TradingView・Mon, 07 Dec 2026"
           }
         ],
         "bearish": [
@@ -50792,24 +50793,24 @@
             "label": "📰 產業與個股新聞時事 (附來源連結)",
             "bullish": [
               {
+                "title": "TD Cowen Names AMZN Stock Its Top 2027 Mega-Cap Internet Pick — Here’s What The Analyst Expects - TradingView",
+                "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNNjNPSkJHT3lha21IbEVoYURjWGlqNVhuQjRISTlmUFY1dkJsTm54S0JvVExLSmNnLUVsbHdWbGYtV241X3BVcUpEOHRscWxOMEkwLVFnZXRJRDVVYW5SS1NfRElUQnl0djBHUlhRb0pwQ2dkQXUxRHZBVG1Ma0pKTGtzUkU1UF8wQlRWWjlveDZPV2l5UVhiV3NNS2NTanhSZHgzb3FwdUphc2RZYzJuM0lKZmRQV3dzM09HaE9uRVBkVjVGc3g0LXpmUUxrdG5TbFZxS013ZzZtRVY5clJlWTh3djFvYWRU?oc=5",
+                "date": "TradingView・Mon, 07 Dec 2026"
+              },
+              {
                 "title": "Amazon.com CDR (CAD Hedged)(AMZN) Stock Price Today | Quotes & News - Moomoo",
                 "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQeEY2Y1lUSXRXOFdWZXpjcnR5ZHFrUGhNZlk4Wkx5ZVowQVhMZm1Ma1o4NFhXT1hvckFRNnJFYjVRSGVjZmxjSnRFUUYtLUF0ZmpTdmlDcjlGVXNiVHRxTW5hc0V4bjZWbUJYT09UZm5LdDdfZVo3LXB5ZjRhaXBIU1A4YjkyVUI4V09BNHgtbHNOcDB5VThQdG9PQm5FbWlrSVRYbmloT291WjBFNmJfRTlvaGMzckt3TVlIdUdSS1lTMm0wMDhqa2tFdmJLNEx0SFdIclJhRGZlTTRJTjVyX2dVdWcwTHNLOTVqSGJ0Q0ZFbkwzbWZaSjlQQVJGNExiNlVyNWZQSHlnc0xRWWJFeXZMQVpPWk1OREUxWWx0S1gwVzUxMUs2aXg0R0hpZTZlNW5j?oc=5",
                 "date": "Moomoo・Fri, 04 Dec 2026"
               },
               {
-                "title": "Stock Futures Slide As AI Fears Rattle Tech — NVDA, S, AMZN In Focus, While Jobs Data Looms - TradingView",
-                "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQdnBGMHVMaUZwTnBHSVhsRmEwczdJZmpnUHdpQi1FMnZtWXBZcU9FSzVtNE5WcFF3UDgxZ3pUU1M4MDY2M2N3TnFDU2h6dmUySV9ueTVldFg5ZEJ3M3VyZnZwVllucXhXSXJOOVBSdmJ6b3NTbDBWbi1oN1RhVlBNc19zWFByMVdfQlF0NDh5andkVlNMWVY2eWs2Znp2MU56TEx3UExLYmU3V0RXbFdEZ0VfYmpDeGUwWjFMdlNtNDZZekdVNDl5SHE0OXhiLTQ3MUtrQXNHWEtGT0ZSOTcw?oc=5",
-                "date": "TradingView・Fri, 04 Dec 2026"
+                "title": "藍色起源募資逾100億美元！亞馬遜、輝達、OpenAI聯手押注貝索斯太空事業 - AAstocks",
+                "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTFRQbEhSS3NwN19GeWtoS0UtZmdhRGxHczZoeWFJRE5tcDJyb2IyMVZnNGJlYU1KdnZiZEVaWlBWdEtGY2FnM205dlNnVm1BNHYzRmgzaHpPdVpMOThZbWIzQ3V6V2FMYjhkalZJYWgwRlQ5RFh3YkVKQ3hGb2RycXpLd3dYalhkeEl6RE1WUU5UMHVPODJ4ZWtvTjZOUE0?oc=5",
+                "date": "AAstocks・Mon, 07 Dec 2026"
               },
               {
                 "title": "Amazon (Securitize Tokenized Stock) 價格： AMZN 今日即時價格 | AMZN 市值與圖表分析 - Bybit",
                 "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE01V1ptOGhDZlg3enV1ZFBYZEVNSnJBX0tqWmNiYU51bno4bHhxNDN1dGtjRGVGVG9PNW5IV3d6Z19sOTlwVDMtY09LTnMxcWFBMmpla19vWGVPTENhdjk3ay15YW1aT0ZNOVVUNFJZaGRtOGM2QlNV?oc=5",
                 "date": "Bybit・Sun, 06 Dec 2026"
-              },
-              {
-                "title": "亞馬遜(AMZN.US)加碼向Blue Origin訂購120次發射 加速部署Leo衛星網絡 - AAstocks",
-                "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxON3JhUEVkX0lxUFJDd3FaY05TTXMySVU2QlFtZHZtTWxaSml0MS1vRDJGN0VHeFJSNUQwOEZGaVM0NkNqVVRIc0lMaWV3OWhGMFZMQ0tBSWh2TWZ5MGR0aHhzc3Z2RHdXanZZVVB0ZmN1cVh1Uk9Jb0pWTzREeGpKbUJ4OE1SNmV1Zmxj?oc=5",
-                "date": "AAstocks・Fri, 04 Dec 2026"
               }
             ],
             "bearish": [
@@ -51881,9 +51882,9 @@
             "date": "SEC Filings / Yahoo Finance (AAPL)"
           },
           {
-            "title": "Apple Stock Rises as Evercore Calls It a Rare Safe Haven in Big Tech - TradingView",
-            "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSFQwQmg1NXF5NEt1c3ctWGV1QUF6VXo4NWR4LTVJTXU5TWlhRUw2MngxbERzS1ROekhzLUlZRlZsdWZoajY1RXJlaHVDOGhiUWdsZUxGU2RGTm5VNjJob28xQ2hEN3dSR0wxUk1pVWdWWnZVZHFGdnIwMVM5bFRXQUZXd2h5d0Z2NHRPcWg5aDh4bS1jV2NIeDdYOEhLYWRNbjhDWlpqd2lCajV5NkppS2ZkN3BCa19LWlFxb25WMk82RmRaSVE?oc=5",
-            "date": "TradingView・Mon, 07 Dec 2026"
+            "title": "Apple(AAPL) Stock Price Today | Quotes & News - Moomoo",
+            "url": "https://news.google.com/rss/articles/CBMilgNBVV95cUxPSG8yNTVrbkhNaDJ0VzZzenBZTURsSkpZLWxFVmpuc3phRFhOb3c5WHlVZGgtQlpxb1RUNzI2dlRNUnZubl9kUXphMmVQcEJZVlJYRlRHZ05pSXlMZ0UzOE4wYm5wd014TkZnU3ZGbW1GZHhHRjBWcXVoV2U3em12eVZNcExIenNPSnhmLTRNS09VWWMzVm9CZkp4aW9XaEpGYXMwRk82TURLRl9rSVRpVUh1M0xWX2lDaFJwQ2FFMF9pQjJSWDlxNU5IbXRoVGZzWlBNTWNGNV9FbjhXcG5zUjJEQllpdnljNjBwd3h1cnFRNjVqZzVQVEpmNFh5SmlSaWVkUlI0TzJHeEw5SllzdGFZa2FaUU50ZTYtQzdaQjgwY0s3ME53ZFRGalVJVW5LbDR2b3NENmhBeUVubXJXSmdoVVdYZU1tRjdLcnhjNUR0OUxnRXM1S0VDZndKUEVjVGlXRzBwN3pTWlM2WTBXOUtXcFlUNm9LRERsaUJEQUkwNUNnVzdJTkh4MDRpeWhacUNIUHJ3?oc=5",
+            "date": "Moomoo・Fri, 04 Dec 2026"
           }
         ],
         "bearish": [
@@ -51920,14 +51921,14 @@
             "label": "📰 產業與個股新聞時事 (附來源連結)",
             "bullish": [
               {
-                "title": "Apple Stock Rises as Evercore Calls It a Rare Safe Haven in Big Tech - TradingView",
-                "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSFQwQmg1NXF5NEt1c3ctWGV1QUF6VXo4NWR4LTVJTXU5TWlhRUw2MngxbERzS1ROekhzLUlZRlZsdWZoajY1RXJlaHVDOGhiUWdsZUxGU2RGTm5VNjJob28xQ2hEN3dSR0wxUk1pVWdWWnZVZHFGdnIwMVM5bFRXQUZXd2h5d0Z2NHRPcWg5aDh4bS1jV2NIeDdYOEhLYWRNbjhDWlpqd2lCajV5NkppS2ZkN3BCa19LWlFxb25WMk82RmRaSVE?oc=5",
-                "date": "TradingView・Mon, 07 Dec 2026"
-              },
-              {
                 "title": "Apple(AAPL) Stock Price Today | Quotes & News - Moomoo",
                 "url": "https://news.google.com/rss/articles/CBMilgNBVV95cUxPSG8yNTVrbkhNaDJ0VzZzenBZTURsSkpZLWxFVmpuc3phRFhOb3c5WHlVZGgtQlpxb1RUNzI2dlRNUnZubl9kUXphMmVQcEJZVlJYRlRHZ05pSXlMZ0UzOE4wYm5wd014TkZnU3ZGbW1GZHhHRjBWcXVoV2U3em12eVZNcExIenNPSnhmLTRNS09VWWMzVm9CZkp4aW9XaEpGYXMwRk82TURLRl9rSVRpVUh1M0xWX2lDaFJwQ2FFMF9pQjJSWDlxNU5IbXRoVGZzWlBNTWNGNV9FbjhXcG5zUjJEQllpdnljNjBwd3h1cnFRNjVqZzVQVEpmNFh5SmlSaWVkUlI0TzJHeEw5SllzdGFZa2FaUU50ZTYtQzdaQjgwY0s3ME53ZFRGalVJVW5LbDR2b3NENmhBeUVubXJXSmdoVVdYZU1tRjdLcnhjNUR0OUxnRXM1S0VDZndKUEVjVGlXRzBwN3pTWlM2WTBXOUtXcFlUNm9LRERsaUJEQUkwNUNnVzdJTkh4MDRpeWhacUNIUHJ3?oc=5",
                 "date": "Moomoo・Fri, 04 Dec 2026"
+              },
+              {
+                "title": "TrendForce：蘋果(AAPL.US)入局帶動 明年摺疊手機滲透率有望增至2.3% - AAstocks",
+                "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdE14QkhkdGhoa3MxYW0zVEMxRFFTZGEwSVhwbnZTemVobGxuaDFfeGp6clZNdVQxN0ZpaU5KLW1HNEctaUNFUDB3U2NwMkRhQXFBcUh6bVZMMVBkN0F2TEdrSzZtQ0RsUFZaaHdoTWJCWGlOZUl2V1ZXX0sweXhYNGhlbTI1anNKRkw0?oc=5",
+                "date": "AAstocks・Tue, 08 Dec 2026"
               },
               {
                 "title": "Apple CDR (CAD Hedged)(AAPL) Stock Price Today | Quotes & News - Moomoo",
@@ -53004,8 +53005,8 @@
             "date": "SEC Filings / Yahoo Finance (MSFT)"
           },
           {
-            "title": "MSFT Suffers Worst Week In Over 6 Years: CEO Satya Nadella Pushes For Affordable AI - TradingView",
-            "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQTUpLVDJfc2JRRko5QUltMTZkeEFTSzgwaEpDUzZmX0EzTEJ5d0VfdXhKOEtKME5uSUQ4QlRyUTZDWUgxM3cydWFwTktBc210U1JCUll6czFtNGRtRVkyWjlhVTdIbEM4bHVVSWhFaXN4NXhTeks4UHU2Y3ZqUW9BbklPUEVQYVFsUGlFRU1PamVmWVBmbXNBcTMtRVlmQzVLbGNyQkNsZVV5RkN5bXhzT2RZc0NRZWxWeklDdi1FQkxQbUVTblFxUFJYaFhOdktrSkgxaURyMHRNQQ?oc=5",
+            "title": "Stock Futures Mixed As Investors Brace For Fed Decision — MSFT, NVDA, ORCL, SOFI In Focus - TradingView",
+            "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPMDktNFlkX0xnTVRfell6Rl9EVHpoWFFDRFk5bkR1MTN2TTVHRDNKTk1YOUFnOTBUdnpsTW85cVBqOTR6eWJUWU1zMG1MVEJqbzJ3V2NWcGdkcFRHUVVldUtNQUphSG14YW54TFNQakF2RmtpXzJHZ0VsbmxwSHU4QVJIaC16OG9IUEpvOFZRQ3paV2k0cjRZbFpzNDVtZ081OXo5Rjk5bjVGUEZQZUFTVzNSNGJ4WHlrNHhEQ29KcmZyeVNXRDFIaGYxdEVoREZ1aDN3SjBvSWp5c2dZ?oc=5",
             "date": "TradingView・Mon, 07 Dec 2026"
           }
         ],
@@ -53043,8 +53044,8 @@
             "label": "📰 產業與個股新聞時事 (附來源連結)",
             "bullish": [
               {
-                "title": "MSFT Suffers Worst Week In Over 6 Years: CEO Satya Nadella Pushes For Affordable AI - TradingView",
-                "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQTUpLVDJfc2JRRko5QUltMTZkeEFTSzgwaEpDUzZmX0EzTEJ5d0VfdXhKOEtKME5uSUQ4QlRyUTZDWUgxM3cydWFwTktBc210U1JCUll6czFtNGRtRVkyWjlhVTdIbEM4bHVVSWhFaXN4NXhTeks4UHU2Y3ZqUW9BbklPUEVQYVFsUGlFRU1PamVmWVBmbXNBcTMtRVlmQzVLbGNyQkNsZVV5RkN5bXhzT2RZc0NRZWxWeklDdi1FQkxQbUVTblFxUFJYaFhOdktrSkgxaURyMHRNQQ?oc=5",
+                "title": "Stock Futures Mixed As Investors Brace For Fed Decision — MSFT, NVDA, ORCL, SOFI In Focus - TradingView",
+                "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPMDktNFlkX0xnTVRfell6Rl9EVHpoWFFDRFk5bkR1MTN2TTVHRDNKTk1YOUFnOTBUdnpsTW85cVBqOTR6eWJUWU1zMG1MVEJqbzJ3V2NWcGdkcFRHUVVldUtNQUphSG14YW54TFNQakF2RmtpXzJHZ0VsbmxwSHU4QVJIaC16OG9IUEpvOFZRQ3paV2k0cjRZbFpzNDVtZ081OXo5Rjk5bjVGUEZQZUFTVzNSNGJ4WHlrNHhEQ29KcmZyeVNXRDFIaGYxdEVoREZ1aDN3SjBvSWp5c2dZ?oc=5",
                 "date": "TradingView・Mon, 07 Dec 2026"
               },
               {
@@ -54097,9 +54098,9 @@
             "date": "證交所/櫃買中心 OpenAPI"
           },
           {
-            "title": "【零股排行榜】 盤中零股成交量TOP 20｜0050 元大台灣50、00919 群益台灣精選高息、2330 台積電、00406A 主動中信台灣收益、0056 元大高股息(1208)｜豐雲學堂2026 年 12 月 - 永豐金證券",
-            "url": "https://news.google.com/rss/articles/CBMipgVBVV95cUxOcUxuNUlBUktkN3lBa0lHdGhVaXU0UFRXckJEeEJ5SjVuMTVOakVRdXhnUEhQM2h1Rk9rLWtQVUdhdlRPeWxBdzFRSjl1SXFUTlNxd3ZIMnBoRGlBYTNJSWt0Q0E1OEdVRDhCUmE4RzZlcDBDWC0zcGVJdzQ4RmNkWEZTdHlHam9MQVllZXRWdlNiMjhzU1lsV3p4eGUxUk5TSnVCdktYVDgycnVtRFZuX2FiaHNPN1RqTmJzWnhZT2lSNjBaeGNpX2xQOVhJWDc1YTVQTEk0MElxWHF2YXRaczU3Rk5BUE9CVjNpQU0yTF9ySVViMFlGNHp3NXJuNDNXTVFWdHFEck5DVUQwOVBJLWVvbE5mNmhhUDZoNm8zeDNEUGxTVERaRnJxZjRBN3FtYjNTV3RpeWZoNTNkSUpaUzE4Y29XMk1xZTJ4YWFzbjdwa2JnX1Zmc1pUQ3hfXzh2N3g4S2pmb1J3NG4xVHYwQ3lpMFhzbFJzMjhtd0xObzAxTDd4cEVVVEd5eWk1SlZVZnJQdDJSMjhpRmNHSjhabGxwTkNBUF9vbUU2V0xSS201NkE2SkdfdlNXdHE1ZjNJdm11WjlHa2JCNXhvQ3VfaERCY1Zzd0pzZ0I0ZnpJWHVNc194TUxpYTVsdGhoaktoZFVFdEhpNXphQ3pZUmZkUER1WW1kQVJWSGJyc0xudWd2LXJVdU9Td0Q5QjdUOTBiZU1LX3RvZE5HMFNIejJJcXUyZHlCSXJHbG5WTUI5YjFjdmhrRTdjUW4weWlGRDJLd0lpeHVmWHBlcUd5X24zQmdvdld1a3d1WDJkdVlRdzNETW9JeDRralktb04wYzhsUHFNRXkzd2pJU0VEbjRQTEhTTGFiQXlQdjMwZHdwcEczTTFOZHc?oc=5",
-            "date": "永豐金證券・Tue, 08 Dec 2026"
+            "title": "台積電(2330) 個股概覽 | 個股 - 股市 - CMoney",
+            "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5SVkxvYUp1Tnk1ZXpiVjE5NnVGN01xajlQOE9obFZzT1hRLTV3OV94MWxlQWpwNkRQenlmVUJXb1ZScEtlc2xUYWs4WjNnRHhpNzlJ?oc=5",
+            "date": "CMoney・Tue, 08 Dec 2026"
           }
         ],
         "bearish": [
@@ -54109,9 +54110,9 @@
             "date": "MOPS 財務報表 / TradingView"
           },
           {
-            "title": "2330 台積電 - 🥰今天國安基金拉抬才能拉的動，昨天散戶恐慌砍單，只能讓散戶- 股市爆料同學會 - CMoney",
-            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9sQjFTMnJQZ2lIem9ybmVmZVlrcnRib0pNTWp5MnVDaGQyQ05jUTVCQkRlSU96Nm5weHR3Zlh6XzlUTzBDTkhmMDVhVVhJVUxja0xnQVFsWEQ?oc=5",
-            "date": "CMoney・Tue, 08 Dec 2026"
+            "title": "🔗 檢視「2330 台積電 (2330.TW)」最新風險與法人籌碼報導",
+            "url": "https://news.google.com/search?q=2330%20%E5%8F%B0%E7%A9%8D%E9%9B%BB&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+            "date": "Google News"
           }
         ],
         "categories": {
@@ -54141,26 +54142,31 @@
             "label": "📰 產業與個股新聞時事 (附來源連結)",
             "bullish": [
               {
+                "title": "台積電(2330) 個股概覽 | 個股 - 股市 - CMoney",
+                "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5SVkxvYUp1Tnk1ZXpiVjE5NnVGN01xajlQOE9obFZzT1hRLTV3OV94MWxlQWpwNkRQenlmVUJXb1ZScEtlc2xUYWs4WjNnRHhpNzlJ?oc=5",
+                "date": "CMoney・Tue, 08 Dec 2026"
+              },
+              {
                 "title": "【零股排行榜】 盤中零股成交量TOP 20｜0050 元大台灣50、00919 群益台灣精選高息、2330 台積電、00406A 主動中信台灣收益、0056 元大高股息(1208)｜豐雲學堂2026 年 12 月 - 永豐金證券",
                 "url": "https://news.google.com/rss/articles/CBMipgVBVV95cUxOcUxuNUlBUktkN3lBa0lHdGhVaXU0UFRXckJEeEJ5SjVuMTVOakVRdXhnUEhQM2h1Rk9rLWtQVUdhdlRPeWxBdzFRSjl1SXFUTlNxd3ZIMnBoRGlBYTNJSWt0Q0E1OEdVRDhCUmE4RzZlcDBDWC0zcGVJdzQ4RmNkWEZTdHlHam9MQVllZXRWdlNiMjhzU1lsV3p4eGUxUk5TSnVCdktYVDgycnVtRFZuX2FiaHNPN1RqTmJzWnhZT2lSNjBaeGNpX2xQOVhJWDc1YTVQTEk0MElxWHF2YXRaczU3Rk5BUE9CVjNpQU0yTF9ySVViMFlGNHp3NXJuNDNXTVFWdHFEck5DVUQwOVBJLWVvbE5mNmhhUDZoNm8zeDNEUGxTVERaRnJxZjRBN3FtYjNTV3RpeWZoNTNkSUpaUzE4Y29XMk1xZTJ4YWFzbjdwa2JnX1Zmc1pUQ3hfXzh2N3g4S2pmb1J3NG4xVHYwQ3lpMFhzbFJzMjhtd0xObzAxTDd4cEVVVEd5eWk1SlZVZnJQdDJSMjhpRmNHSjhabGxwTkNBUF9vbUU2V0xSS201NkE2SkdfdlNXdHE1ZjNJdm11WjlHa2JCNXhvQ3VfaERCY1Zzd0pzZ0I0ZnpJWHVNc194TUxpYTVsdGhoaktoZFVFdEhpNXphQ3pZUmZkUER1WW1kQVJWSGJyc0xudWd2LXJVdU9Td0Q5QjdUOTBiZU1LX3RvZE5HMFNIejJJcXUyZHlCSXJHbG5WTUI5YjFjdmhrRTdjUW4weWlGRDJLd0lpeHVmWHBlcUd5X24zQmdvdld1a3d1WDJkdVlRdzNETW9JeDRralktb04wYzhsUHFNRXkzd2pJU0VEbjRQTEhTTGFiQXlQdjMwZHdwcEczTTFOZHc?oc=5",
                 "date": "永豐金證券・Tue, 08 Dec 2026"
               },
               {
+                "title": "【即時新聞】台積電(2330)零股交易熱度爆發，盤中成交量達186萬躋身前五大！ - CMoney投資網誌",
+                "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUzZUb05iY3dJQzRZYVhQQlAzYWtUUVRWbndFbkl1cVpXQ2ZjMzdEVWt3aldlMlNkTllrRGl4NTNmNFhxSHYyaldTYnVPak9pbE9fd0FsNkpSOV8ycnFFblR6NG1QbEtOTFlOUlprejktWFpzQVpvWUpEeFJ6ZTNZUUE1QkRBU2JwcC1iSEF0Ry0?oc=5",
+                "date": "CMoney投資網誌・Tue, 08 Dec 2026"
+              },
+              {
                 "title": "台積電陷2100元保衛戰！遭黃仁勳、馬斯克夾擊 分析師：小心越撿越煩惱 - Yahoo股市",
                 "url": "https://news.google.com/rss/articles/CBMiygNBVV95cUxQRUU1T0J4X2kxQk1OTHF3OGtBdTlseVNvcU1IRzN6YmJxOWVmdWVLXy1JZld4NGI1eXEyUXFkRmJOaVpHRldlbExvZlRBMkYzVWlUYXRpSjh6MFV0UzVDSXhzNXBDdFlkcFpIMlJMa25TSjdELUVBaF81TGNiYW9BR3VIdmtFZ00ycmp6QUhBZ2NuRjVTVnJCOHNiLXZvUWdDOElFbnBRZmhLTGlCWS13Z1ZpcXptOUkyS3Y2Wko4SjdNMlZVTWF5VWR2MTdOVGlTeG1sSjRCSGZDQWowWks3WlVwMHNOYWN6TVVVQ194Tkpodjg4RHp1ci1WNnBzdFVzOGtoWW9ORzlmWm90aGFTRjdkazE3dGNGcVNNTHdzMnZFblQ1V1FudTk0STE3b29IcGZvR0xGVlR4MmVVZVNtRDc2aXA2VUxtTzZhb0JaYmtJLVZ1d0o2Sy05b19qdDU4TDV0OW05RW9paExpUWlsc1JYVldGeDJySnNJOWdBVHhIZUlLbjFXaFIzRE9kYzRoZVhaYjNFdHQyQnFrNDF3R0Y0TE1UQV96d1FvbmdsWnQ5ejJtQkZ2eUJta01xRlFpb2NMMU1aZGNKdw?oc=5",
                 "date": "Yahoo股市・Tue, 08 Dec 2026"
-              },
-              {
-                "title": "2330 台積電 - 今日台股焦點- 股市爆料同學會 - CMoney",
-                "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBzeHJtdm9mWXliRVRROEk2RVhkbTlZNjlrQUdaNF81TEJLcmRlTHJvdGQ2R2w0cHFFeGU2amtaZlI5SkZCVEFUbXBBZ1Q1ZEItUkVWWDBlZWU?oc=5",
-                "date": "CMoney・Tue, 08 Dec 2026"
               }
             ],
             "bearish": [
               {
-                "title": "2330 台積電 - 🥰今天國安基金拉抬才能拉的動，昨天散戶恐慌砍單，只能讓散戶- 股市爆料同學會 - CMoney",
-                "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9sQjFTMnJQZ2lIem9ybmVmZVlrcnRib0pNTWp5MnVDaGQyQ05jUTVCQkRlSU96Nm5weHR3Zlh6XzlUTzBDTkhmMDVhVVhJVUxja0xnQVFsWEQ?oc=5",
-                "date": "CMoney・Tue, 08 Dec 2026"
+                "title": "🔗 檢視「2330 台積電 (2330.TW)」最新風險與法人籌碼報導",
+                "url": "https://news.google.com/search?q=2330%20%E5%8F%B0%E7%A9%8D%E9%9B%BB&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+                "date": "Google News"
               }
             ]
           }
@@ -55194,9 +55200,9 @@
             "date": "證交所/櫃買中心 OpenAPI"
           },
           {
-            "title": "【即時新聞】聯發科(2454)強彈205元撐盤，這「4檔概念股」買氣爆棚！ - CMoney投資網誌",
-            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNTBKNWhscHNRdE5VR3h3MlZYTWRyY1JZa2w4YnRmT0RUWVhaR3M2U0RCTHp1Sm1iaXdLWXI0VVNURFB2ZU1kaGxsMzcxcmhwVndhamRSVjExRHpBX2k0ZFV5NGVoWDZvN1lGVUxad0txVUF5U3A4T1FxUnh3cWc5cE1IMzBnU0pzUi10RkRycEQ?oc=5",
-            "date": "CMoney投資網誌・Tue, 08 Dec 2026"
+            "title": "🔗 檢視「2454 聯發科 (2454.TW)」Google 新聞最新報導",
+            "url": "https://news.google.com/search?q=2454%20%E8%81%AF%E7%99%BC%E7%A7%91&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+            "date": "Google News"
           }
         ],
         "bearish": [
@@ -55206,9 +55212,9 @@
             "date": "MOPS 財務報表 / TradingView"
           },
           {
-            "title": "皇翔又賣在阿呆谷？才剛砍聯發科83張「認賠1613萬」 今早股價急拉逾百元 - Yahoo股市",
-            "url": "https://news.google.com/rss/articles/CBMizANBVV95cUxOYzV3Zy1ibi1kMG5EYUprTFFxbGNxRThLT2ZScmxleHpEQ1Vrbnc4VWFLSWI3SXBHU0xnLVYxZ29ZVFNGUEt3SU5qOXhOQWxGVUZyTnNfcXFHUVloZzV4cm1jTFVvMHJ2MlBWMGtVZTFSVlFzdk5UMXFyVFV0TmVBV1BIMk9kME03V3A1blFJMnkxemxnRjFHa095V2RwUE1wY2lGX2cyUnFJbmN2bG5Sc1FvbWltZlc0ZTNGUGtKQ0Z1Z3lidzRoMnRZQnRXZ08yWmRFQUI4LXcyUm5XNUV0SXNBVllhMFRlSGxUY3psNF9NSVVjTlNUbF9qOTNMLV94YjZlWVJYMmxSNi1Jc0dGVTJwREhzTjNPTGljVmlOQ29pU192QzQyWWtCNXBnbnJ6QzRLTjVWZm15UWVULW9mYmFOOE5oT3Zuc1V4UUZjQk9EZTE2Y3FiYzdXS0tIQWxxQ1ZoODQtU3ExYXE3ak1jOVBXMHBPWWpKRXpaWGRCS3c4YV83U2RQNHF0ZjRzTHZZU0d4WEMtMG5iemR0c0pMdWxkZmRaY0djYlA0NVlFRlVCdDhZV0V0b3IyalpxT0dWQ21PT3BZV1ZpRU43?oc=5",
-            "date": "Yahoo股市・Tue, 08 Dec 2026"
+            "title": "🔗 檢視「2454 聯發科 (2454.TW)」最新風險與法人籌碼報導",
+            "url": "https://news.google.com/search?q=2454%20%E8%81%AF%E7%99%BC%E7%A7%91&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+            "date": "Google News"
           }
         ],
         "categories": {
@@ -55238,26 +55244,16 @@
             "label": "📰 產業與個股新聞時事 (附來源連結)",
             "bullish": [
               {
-                "title": "【即時新聞】聯發科(2454)強彈205元撐盤，這「4檔概念股」買氣爆棚！ - CMoney投資網誌",
-                "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNTBKNWhscHNRdE5VR3h3MlZYTWRyY1JZa2w4YnRmT0RUWVhaR3M2U0RCTHp1Sm1iaXdLWXI0VVNURFB2ZU1kaGxsMzcxcmhwVndhamRSVjExRHpBX2k0ZFV5NGVoWDZvN1lGVUxad0txVUF5U3A4T1FxUnh3cWc5cE1IMzBnU0pzUi10RkRycEQ?oc=5",
-                "date": "CMoney投資網誌・Tue, 08 Dec 2026"
-              },
-              {
-                "title": "聯發科（2454）做什麼？傳洽談450億聯貸案，股價能否站穩4,000元？AI ASIC成長動能完整解析｜豐雲學堂2026 年 12 月 - 永豐金證券",
-                "url": "https://news.google.com/rss/articles/CBMi7gNBVV95cUxQR0luOWp5UnB5Y0FaamFlclJvTkxEZ2hCcFpPRzRrYWtSMElXQU45c0Zlb1VWTzFmQ3ZCb3dyNVlOZzlpX25yUFRpb05pVWh4czF3Y1JzdmVhU3A0eEdiYzhPZlItbXVGT1lUSVJYN3oxcWZoRmFjem1tMU1ZWEhkWFhZRDlSZDl6OVZINVVPYUlGZDNHTjJKQmh5emdDLUotQm5DYmIyY25oaTJ1OTJ0Z2g3dmJFVm5hcEEyX2lCZ2hUX1RyRWIwdXEzVzNVUEF2ZG1PNmp2eGtnY3VVVlZGeGU3andJRU1BRkoyTDYwVG9aZ1ZEYk9jSmpjQUtTZE1fR1J0aEhpUGo0UEVwNkdMZDd2aDhTM3Q5Q1NtTlR0c2pRTi15NUpaQmZnVjdJUzRKdjVfWmNlbW9qaDNCQ2NWdGJsOENHZGtJRHZqZmt1SDFsdzVqdlZaaUl6Yl8zQXdTd0dGeW5VNjFOTjlRd1ZLX1Q2VFhBeC1xYlRKa3pDUjBoUGptMy02M2hhR2ZrYlZoeVlfa3pwWWI2dXJpMUZJYU5BX0h2cGR4bWl3ZDB3V0lvRU45QURBUDFiRDlPVVhKR2U4X01xRi1EamtMdkNsYlBvTmdBNjJHWkJaNFk3NFVEa2ZINURlQW8wQkRCUQ?oc=5",
-                "date": "永豐金證券・Thu, 03 Dec 2026"
-              },
-              {
-                "title": "【即時新聞】聯發科(2454)強彈205元撐盤，這「4檔概念股」買氣爆棚！ - CMoney",
-                "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE01enUxVHhnbjdSeVdwTU15N1NwejR3N3pEZ3JUY19SazhhTDZ5YU9UaEVJM3pIMUY4VnVaTFZ3TE5vQWhRUUVGR3ktVk5INGtXNHpkS2dyWVcxMUJlLW1xMVBzejBMR0k?oc=5",
-                "date": "CMoney・Tue, 08 Dec 2026"
+                "title": "🔗 檢視「2454 聯發科 (2454.TW)」Google 新聞最新報導",
+                "url": "https://news.google.com/search?q=2454%20%E8%81%AF%E7%99%BC%E7%A7%91&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+                "date": "Google News"
               }
             ],
             "bearish": [
               {
-                "title": "皇翔又賣在阿呆谷？才剛砍聯發科83張「認賠1613萬」 今早股價急拉逾百元 - Yahoo股市",
-                "url": "https://news.google.com/rss/articles/CBMizANBVV95cUxOYzV3Zy1ibi1kMG5EYUprTFFxbGNxRThLT2ZScmxleHpEQ1Vrbnc4VWFLSWI3SXBHU0xnLVYxZ29ZVFNGUEt3SU5qOXhOQWxGVUZyTnNfcXFHUVloZzV4cm1jTFVvMHJ2MlBWMGtVZTFSVlFzdk5UMXFyVFV0TmVBV1BIMk9kME03V3A1blFJMnkxemxnRjFHa095V2RwUE1wY2lGX2cyUnFJbmN2bG5Sc1FvbWltZlc0ZTNGUGtKQ0Z1Z3lidzRoMnRZQnRXZ08yWmRFQUI4LXcyUm5XNUV0SXNBVllhMFRlSGxUY3psNF9NSVVjTlNUbF9qOTNMLV94YjZlWVJYMmxSNi1Jc0dGVTJwREhzTjNPTGljVmlOQ29pU192QzQyWWtCNXBnbnJ6QzRLTjVWZm15UWVULW9mYmFOOE5oT3Zuc1V4UUZjQk9EZTE2Y3FiYzdXS0tIQWxxQ1ZoODQtU3ExYXE3ak1jOVBXMHBPWWpKRXpaWGRCS3c4YV83U2RQNHF0ZjRzTHZZU0d4WEMtMG5iemR0c0pMdWxkZmRaY0djYlA0NVlFRlVCdDhZV0V0b3IyalpxT0dWQ21PT3BZV1ZpRU43?oc=5",
-                "date": "Yahoo股市・Tue, 08 Dec 2026"
+                "title": "🔗 檢視「2454 聯發科 (2454.TW)」最新風險與法人籌碼報導",
+                "url": "https://news.google.com/search?q=2454%20%E8%81%AF%E7%99%BC%E7%A7%91&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+                "date": "Google News"
               }
             ]
           }
@@ -56291,9 +56287,9 @@
             "date": "證交所/櫃買中心 OpenAPI"
           },
           {
-            "title": "台達電（2308）做什麼？從電源零件到 AI 機房供電與液冷的電力電子廠 - 口袋證券",
-            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9tYnV2N1prbXhtSFQyc2xVUXZBRHhGMG4xSm9Qd2dOc1ZxTmhNMVZEYmFrNVVFMXhULVY4NzdDbTFQWVpLb1NGd3paRFdYTl9Nb2dHTHlR?oc=5",
-            "date": "口袋證券・Thu, 03 Dec 2026"
+            "title": "台達電11月營收即將揭曉！700億元是基本門檻？法人財測透露端倪 - 經濟日報",
+            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93ZVpCTWVJeWRDWDFUS2ZOVVl2cE4wSFVISmxKRUtQdGgwNWc5dWRrVDRjSlZMUkk4UmJpTC1maEFtcnRfSW9lLVZpVTRYNGZDeGVadWs0SVFBd9IBX0FVX3lxTE1IeWJtU3ZsQVFZcWVBQ2gtNUNUNUZ1azZ3THphSXdSX0ozTWlyU2h4LVNkQ20xaHZWYndzYXl0eHhMU0N1Y282UFh0Q0xpM3ZLRDdOTGxLaGlqMlZzdHJj?oc=5",
+            "date": "經濟日報・Tue, 08 Dec 2026"
           }
         ],
         "bearish": [
@@ -56303,9 +56299,9 @@
             "date": "MOPS 財務報表 / TradingView"
           },
           {
-            "title": "台達電（2308）做什麼？營收創歷史新高，股價卻重挫跌停？從電源龍頭到 AI 資料中心佈局一次看｜股市話題 - 永豐金證券",
-            "url": "https://news.google.com/rss/articles/CBMi5ARBVV95cUxQOUQ3M19oTVZQV1FGdl9JdFRCcFgweGYtcjQ2bUI4akQwNVpYdTRjR3BMOV9ZTlAyaHFEVTl2RV9RUVdsMFN1XzFwVHZHdUtHczJzdk5UWmJHX1dyWXV2YUV6My0zdjNxcU1YVkM4NnFZX1MyVkpPNzVjb216WVBFSTYtc3BvOG1oVURVTDMyd290dzg2ZXljYlFUdHpnTExCd0hiNXlPRXUyZ2F5eGVaSkl2c3Z0d240d096X0JPWGRBOEpUM0UyblBRbUFIeE1pYUJVSXg5MWxGY2F2RFlMVFdMSFhjNXVGZVZZdG9meENCR0daaVdJTXhSZG5oWVozRTVaQWRwUmZTakF0LWxBNC03ZU9iQlhrMmF6cWxjXzViRHY5cnk1YWtJSktKeTJ5THFrcmc5VWEwLURXN0dOeE9haXFvbERoTy0xZHFabUplWUY4cXJkOUExaXJibEVqejBQbE1mX3dzalJQdHFlbm51b00teHJWWC13WUNVNk10Y00yS2MyeXNjMDNlUXlJLUFGVFdUWUt5ZFFQUjg0YW5hMGowMGtrcVo1TUZzWlZJNHJMOHBrcVBKSk9DV2ZZZkt6XzBTRng4dXNNUk9hVnFwSGExUjUxVHB0dWpPMTIwMndBeV85czFFdlNGYlBReDZtTWlnakZpV1cxWTFNLWJyTnZGbFBDd1pJRFhsMk9PT2NOTUxoX083V1g0MExTTi1hakcyNmx1QURsSkNCSmNBUk41R0tOaHJGSl9RZXo0ejZIVVhXOWwzSVVraEpKb0I4R0JyLVZIeFFISjNnQ3dFYlA?oc=5",
-            "date": "永豐金證券・Mon, 07 Dec 2026"
+            "title": "🔗 檢視「2308 台達電 (2308.TW)」最新風險與法人籌碼報導",
+            "url": "https://news.google.com/search?q=2308%20%E5%8F%B0%E9%81%94%E9%9B%BB&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+            "date": "Google News"
           }
         ],
         "categories": {
@@ -56335,6 +56331,11 @@
             "label": "📰 產業與個股新聞時事 (附來源連結)",
             "bullish": [
               {
+                "title": "台達電11月營收即將揭曉！700億元是基本門檻？法人財測透露端倪 - 經濟日報",
+                "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93ZVpCTWVJeWRDWDFUS2ZOVVl2cE4wSFVISmxKRUtQdGgwNWc5dWRrVDRjSlZMUkk4UmJpTC1maEFtcnRfSW9lLVZpVTRYNGZDeGVadWs0SVFBd9IBX0FVX3lxTE1IeWJtU3ZsQVFZcWVBQ2gtNUNUNUZ1azZ3THphSXdSX0ozTWlyU2h4LVNkQ20xaHZWYndzYXl0eHhMU0N1Y282UFh0Q0xpM3ZLRDdOTGxLaGlqMlZzdHJj?oc=5",
+                "date": "經濟日報・Tue, 08 Dec 2026"
+              },
+              {
                 "title": "台達電（2308）做什麼？從電源零件到 AI 機房供電與液冷的電力電子廠 - 口袋證券",
                 "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9tYnV2N1prbXhtSFQyc2xVUXZBRHhGMG4xSm9Qd2dOc1ZxTmhNMVZEYmFrNVVFMXhULVY4NzdDbTFQWVpLb1NGd3paRFdYTl9Nb2dHTHlR?oc=5",
                 "date": "口袋證券・Thu, 03 Dec 2026"
@@ -56352,9 +56353,9 @@
             ],
             "bearish": [
               {
-                "title": "台達電（2308）做什麼？營收創歷史新高，股價卻重挫跌停？從電源龍頭到 AI 資料中心佈局一次看｜股市話題 - 永豐金證券",
-                "url": "https://news.google.com/rss/articles/CBMi5ARBVV95cUxQOUQ3M19oTVZQV1FGdl9JdFRCcFgweGYtcjQ2bUI4akQwNVpYdTRjR3BMOV9ZTlAyaHFEVTl2RV9RUVdsMFN1XzFwVHZHdUtHczJzdk5UWmJHX1dyWXV2YUV6My0zdjNxcU1YVkM4NnFZX1MyVkpPNzVjb216WVBFSTYtc3BvOG1oVURVTDMyd290dzg2ZXljYlFUdHpnTExCd0hiNXlPRXUyZ2F5eGVaSkl2c3Z0d240d096X0JPWGRBOEpUM0UyblBRbUFIeE1pYUJVSXg5MWxGY2F2RFlMVFdMSFhjNXVGZVZZdG9meENCR0daaVdJTXhSZG5oWVozRTVaQWRwUmZTakF0LWxBNC03ZU9iQlhrMmF6cWxjXzViRHY5cnk1YWtJSktKeTJ5THFrcmc5VWEwLURXN0dOeE9haXFvbERoTy0xZHFabUplWUY4cXJkOUExaXJibEVqejBQbE1mX3dzalJQdHFlbm51b00teHJWWC13WUNVNk10Y00yS2MyeXNjMDNlUXlJLUFGVFdUWUt5ZFFQUjg0YW5hMGowMGtrcVo1TUZzWlZJNHJMOHBrcVBKSk9DV2ZZZkt6XzBTRng4dXNNUk9hVnFwSGExUjUxVHB0dWpPMTIwMndBeV85czFFdlNGYlBReDZtTWlnakZpV1cxWTFNLWJyTnZGbFBDd1pJRFhsMk9PT2NOTUxoX083V1g0MExTTi1hakcyNmx1QURsSkNCSmNBUk41R0tOaHJGSl9RZXo0ejZIVVhXOWwzSVVraEpKb0I4R0JyLVZIeFFISjNnQ3dFYlA?oc=5",
-                "date": "永豐金證券・Mon, 07 Dec 2026"
+                "title": "🔗 檢視「2308 台達電 (2308.TW)」最新風險與法人籌碼報導",
+                "url": "https://news.google.com/search?q=2308%20%E5%8F%B0%E9%81%94%E9%9B%BB&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+                "date": "Google News"
               }
             ]
           }
@@ -57388,8 +57389,8 @@
             "date": "證交所/櫃買中心 OpenAPI"
           },
           {
-            "title": "2317 鴻海 - 鴻家軍，高EPS、低本益比- 股市爆料同學會 - CMoney",
-            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9RNXVNbkF2bGdlSFZaTUZFTERsOThfeHI3SmFpUGdTd3VGX1UycHFLSXNQZjlpMjVIbDJ3LUVYQmxhU2lDZG14b3lfLW55UU1tSXlqN0F0WTE?oc=5",
+            "title": "鴻海(2317) 個股概覽 | 個股 - 股市 - CMoney",
+            "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1uYWE1ZjBSVWJMOWI2TTBsRDZ4R0wyZHBfNUVRMFBUQmhVOFlYTW9FUUJ1UHdMRTBhLXA2cnMwVXhmeEE2d2cxdm5vQVQ1NGFOakJZ?oc=5",
             "date": "CMoney・Tue, 08 Dec 2026"
           }
         ],
@@ -57432,8 +57433,13 @@
             "label": "📰 產業與個股新聞時事 (附來源連結)",
             "bullish": [
               {
-                "title": "2317 鴻海 - 鴻家軍，高EPS、低本益比- 股市爆料同學會 - CMoney",
-                "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9RNXVNbkF2bGdlSFZaTUZFTERsOThfeHI3SmFpUGdTd3VGX1UycHFLSXNQZjlpMjVIbDJ3LUVYQmxhU2lDZG14b3lfLW55UU1tSXlqN0F0WTE?oc=5",
+                "title": "鴻海(2317) 個股概覽 | 個股 - 股市 - CMoney",
+                "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1uYWE1ZjBSVWJMOWI2TTBsRDZ4R0wyZHBfNUVRMFBUQmhVOFlYTW9FUUJ1UHdMRTBhLXA2cnMwVXhmeEE2d2cxdm5vQVQ1NGFOakJZ?oc=5",
+                "date": "CMoney・Tue, 08 Dec 2026"
+              },
+              {
+                "title": "2317 鴻海 - 外資今天網內互打， 總算開始小買超… 美林在緯創、廣達大賣？ - 股市爆料同學會 - CMoney",
+                "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4xMmE1YVpPY3Z4S1Q2ZWVFWDNWLW53bF9aZWJ0T2tSWC0wLVhOV2N0OUJfOExSWVA4bkwzRG9uWTA3cjFGSmZZUDdXUUhqRC1YNzZiRGh0Wm4?oc=5",
                 "date": "CMoney・Tue, 08 Dec 2026"
               },
               {
@@ -57445,11 +57451,6 @@
                 "title": "鴻海不只吃AI！ 高盛點名「3大成長引擎」 最新目標價曝光 - Yahoo股市",
                 "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxObTFJcEVnN2prczNuRHZWa1A1WVp3MDA0bUptNzFienBXaG1yTUpFZlZtQ1hULTJZcDMxLXJ3XzNIWmY3NEh3RzZhVldrTFhzSDh2SXZrTjQtMGs2dGlROU82U0FNb3V4TTI0ZzZhMkJEaVcwS3F4VXJZaHJDaUc0aFpmZTVTUGlFM0hHekx2X21palV1dGpfd2RHdHZ5eFNNMmd6dk4ySHVXTlBocE55dEt2VVNoWGpSR2lYNWhlZV9zRlhLN1pNdlNyNEhzS1plaTlrWElkSjI3QnVhN3dOcmdzSGd6ejh4WmswM2lENDFXZzdUbWhUa29aT1d0SjRGZlpyc3p0TVZBMHNxTWg4NW5LZEFPMXRENUFJdHdSZGk1cFowVG5iTm5EeV92MHdqRVd1QWoxdlAyUUl2OTViQzZFeG5xRDBtaEtrM1gwMm1rVEdJUWhLZVpBNGRyQzA?oc=5",
                 "date": "Yahoo股市・Mon, 07 Dec 2026"
-              },
-              {
-                "title": "鴻海（2317）做什麼？從手機組裝到 AI 伺服器機櫃的電子代工服務商 - 口袋證券",
-                "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBIbnBkNlh2YTQ3LWpUT0lFZ0M3ejdoQW9JMllIbDRWOGVUanc0eEU5WWZpeXo0OXoxZmhpSWNXdWNLM1JnZXBIeFU5d1lQcnBlZHZFLVNB?oc=5",
-                "date": "口袋證券・Tue, 01 Dec 2026"
               }
             ],
             "bearish": [
@@ -58502,9 +58503,9 @@
             "date": "MOPS 財務報表 / TradingView"
           },
           {
-            "title": "3711 日月光投控- 不妙，adr大跌- 股市爆料同學會 - CMoney",
-            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9CS2NrZDZvcEtXQ2RJVFIxbl94SDJhdUtMa1JkWVcxSVFsdmFaR2M1T0hTUWJIZTdhNnRBa2Noa2tyeG81MGhJMFF1S3UzMDhZTjdodkI4akk?oc=5",
-            "date": "CMoney・Mon, 07 Dec 2026"
+            "title": "🔗 檢視「3711 日月光投控 (3711.TW)」最新風險與法人籌碼報導",
+            "url": "https://news.google.com/search?q=3711%20%E6%97%A5%E6%9C%88%E5%85%89%E6%8A%95%E6%8E%A7&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+            "date": "Google News"
           }
         ],
         "categories": {
@@ -58539,21 +58540,26 @@
                 "date": "CMoney・Tue, 08 Dec 2026"
               },
               {
-                "title": "日月光投控：矽品精密工業11/22~12/7取得廠務工程，計約5.76億元 - 台視全球資訊網",
-                "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQT0cyX0VCdmh2eDRDSko3aXJxZi1XYmc1d3JWRElRTVdBT0lINnFzN09QQ3VJUVdaRVFhN3A4RmpyUVItVThQaU81dGk3N3RhZ1VuQmF1dDdRYVdZdWhnUGxXUTdUaUZLODBiZVN3alUzMXlwU2xrZEZzeE1zeko5NXFxblFhWHVvVjRhTzdueE5JZw?oc=5",
-                "date": "台視全球資訊網・Mon, 07 Dec 2026"
+                "title": "日月光投控：ISE Labs董事會通過購買美國San Jose建物，計2268萬美元 - 台視全球資訊網",
+                "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQY0ExRDM5YzQ1MmVkcGhZakc5eVY1c1o5Ul9JOGRpVHlYMDRmT0x6MktzTlo1R0lGSFFKSkpIS204VlB2OXhaZ2tyM1Z2cUtGZE8tRkJ5WU9FX2pmRXEwdnQ1cHdicDlfS19FVWx2eFltY0habnd4bUNjeW9vUUdKT1RTazVoU1BIU3FlQXFoem1RQQ?oc=5",
+                "date": "台視全球資訊網・Tue, 08 Dec 2026"
               },
               {
                 "title": "焦點股》日月光投控：資金歸隊 大漲超過半根停板 - 自由財經",
                 "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1tOFpLZ3VvTVJUZG1CRE5zbHRNR2JpZW8ycUFydk5vdk9QWm1md2pRaTYxRGxfNUI4S1lPTmtGSjNuOGxxTGNoX094bjIzZDZ1RFRtV1FTdW9idEFYU24w0gFkQVVfeXFMT29OOHhSa2R3QnVSc1B5eGxoSzI0U0w5SXZYQmxKNlF0OXNfcjRVYTFidFdMRHQ2Ykl6c0o1bENLTGRPWjNta0ZPQXFlS3JzakEtRllldlhyNFRhdWN6ckNJcnotRg?oc=5",
                 "date": "自由財經・Fri, 04 Dec 2026"
+              },
+              {
+                "title": "日月光投控 3711 2026Q4 CPO說明會重點：2027年CPO營收逾5億美元！何時放量？ - StockFeel 股感",
+                "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMkFTcTdrVTVDazNITDFud29jcUt4NnhIOGkyR2E4c0hwN1lVNF9aVGZEOW1NaS1qLWJkSEJnUDlOb0tzUl9hM1dTX1Y5STNNMzJNZTJkenE3QS1YcjMtZVBnY1hfNkVVaEhXeWh5SDRYc1N3UDhLajQ2bDVfbkNzTHNMRkFLX2cxNjVSYkdhYUxLaVUzcFVpQ2xzYzU0dmFqU1o5OGlrbURVendfcUR6ZktZMTZDVG9XMFE?oc=5",
+                "date": "StockFeel 股感・Thu, 03 Dec 2026"
               }
             ],
             "bearish": [
               {
-                "title": "3711 日月光投控- 不妙，adr大跌- 股市爆料同學會 - CMoney",
-                "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9CS2NrZDZvcEtXQ2RJVFIxbl94SDJhdUtMa1JkWVcxSVFsdmFaR2M1T0hTUWJIZTdhNnRBa2Noa2tyeG81MGhJMFF1S3UzMDhZTjdodkI4akk?oc=5",
-                "date": "CMoney・Mon, 07 Dec 2026"
+                "title": "🔗 檢視「3711 日月光投控 (3711.TW)」最新風險與法人籌碼報導",
+                "url": "https://news.google.com/search?q=3711%20%E6%97%A5%E6%9C%88%E5%85%89%E6%8A%95%E6%8E%A7&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+                "date": "Google News"
               }
             ]
           }
@@ -58573,7 +58579,12 @@
       "change": 90.53,
       "change_pct": 0.23,
       "market_cap": 0,
-      "ext_session": null,
+      "ext_session": {
+        "price": 39038.0,
+        "change": -5.0,
+        "change_pct": -0.01,
+        "label": "夜盤"
+      },
       "intraday": [],
       "history": [
         {
@@ -58599,10 +58610,10 @@
       "name": "小S&P期貨",
       "asset_type": "futures",
       "future_group": "us_index_futures",
-      "price": 7258.0,
+      "price": 7256.0,
       "prev_close": 7231.25,
-      "change": 26.75,
-      "change_pct": 0.37,
+      "change": 24.75,
+      "change_pct": 0.34,
       "market_cap": 0,
       "ext_session": {
         "price": 7231.25,
@@ -59618,7 +59629,7 @@
         },
         {
           "date": "2026-12-08",
-          "close": 7258.5
+          "close": 7255.5
         }
       ],
       "fundamentals": {
@@ -59639,10 +59650,10 @@
       "name": "小納斯達克期貨",
       "asset_type": "futures",
       "future_group": "us_index_futures",
-      "price": 26701.25,
+      "price": 26660.0,
       "prev_close": 26490.75,
-      "change": 210.5,
-      "change_pct": 0.79,
+      "change": 169.25,
+      "change_pct": 0.64,
       "market_cap": 0,
       "ext_session": {
         "price": 26490.75,
@@ -60658,7 +60669,7 @@
         },
         {
           "date": "2026-12-08",
-          "close": 26702.5
+          "close": 26661.0
         }
       ],
       "fundamentals": {
@@ -60679,10 +60690,10 @@
       "name": "小道瓊期貨",
       "asset_type": "futures",
       "future_group": "us_index_futures",
-      "price": 50579.0,
+      "price": 50539.0,
       "prev_close": 50481.0,
-      "change": 98.0,
-      "change_pct": 0.19,
+      "change": 58.0,
+      "change_pct": 0.11,
       "market_cap": 0,
       "ext_session": {
         "price": 50481.0,
@@ -61698,7 +61709,7 @@
         },
         {
           "date": "2026-12-08",
-          "close": 50579.0
+          "close": 50540.0
         }
       ],
       "fundamentals": {
@@ -61719,10 +61730,10 @@
       "name": "黃金期貨",
       "asset_type": "futures",
       "future_group": "metals_futures",
-      "price": 3809.3,
+      "price": 3807.2,
       "prev_close": 3784.8,
-      "change": 24.5,
-      "change_pct": 0.65,
+      "change": 22.4,
+      "change_pct": 0.59,
       "market_cap": 0,
       "ext_session": {
         "price": 3784.8,
@@ -62738,7 +62749,7 @@
         },
         {
           "date": "2026-12-08",
-          "close": 3809.8
+          "close": 3807.6
         }
       ],
       "fundamentals": {
@@ -62759,10 +62770,10 @@
       "name": "白銀期貨",
       "asset_type": "futures",
       "future_group": "metals_futures",
-      "price": 45.96,
+      "price": 45.85,
       "prev_close": 45.06,
-      "change": 0.9,
-      "change_pct": 1.99,
+      "change": 0.79,
+      "change_pct": 1.76,
       "market_cap": 0,
       "ext_session": {
         "price": 45.06,
@@ -63778,7 +63789,7 @@
         },
         {
           "date": "2026-12-08",
-          "close": 45.97
+          "close": 45.85
         }
       ],
       "fundamentals": {
@@ -63801,8 +63812,8 @@
       "future_group": "metals_futures",
       "price": 5.62,
       "prev_close": 5.55,
-      "change": 0.07,
-      "change_pct": 1.31,
+      "change": 0.08,
+      "change_pct": 1.4,
       "market_cap": 0,
       "ext_session": {
         "price": 5.55,
@@ -64839,10 +64850,10 @@
       "name": "鈀金期貨",
       "asset_type": "futures",
       "future_group": "metals_futures",
-      "price": 953.5,
+      "price": 951.5,
       "prev_close": 951.0,
-      "change": 2.5,
-      "change_pct": 0.26,
+      "change": 0.5,
+      "change_pct": 0.05,
       "market_cap": 0,
       "ext_session": {
         "price": 951.0,
@@ -65879,10 +65890,10 @@
       "name": "布蘭特原油期貨",
       "asset_type": "futures",
       "future_group": "energy_futures",
-      "price": 89.67,
+      "price": 90.7,
       "prev_close": 89.89,
-      "change": -0.22,
-      "change_pct": -0.24,
+      "change": 0.81,
+      "change_pct": 0.9,
       "market_cap": 0,
       "ext_session": {
         "price": 89.89,
@@ -66898,7 +66909,7 @@
         },
         {
           "date": "2026-12-08",
-          "close": 89.64
+          "close": 90.7
         }
       ],
       "fundamentals": {
@@ -66919,10 +66930,10 @@
       "name": "WTI 原油期貨",
       "asset_type": "futures",
       "future_group": "energy_futures",
-      "price": 81.29,
+      "price": 82.28,
       "prev_close": 81.59,
-      "change": -0.3,
-      "change_pct": -0.37,
+      "change": 0.69,
+      "change_pct": 0.85,
       "market_cap": 0,
       "ext_session": {
         "price": 81.59,
@@ -67938,7 +67949,7 @@
         },
         {
           "date": "2026-12-08",
-          "close": 81.28
+          "close": 82.3
         }
       ],
       "fundamentals": {
@@ -67959,15 +67970,15 @@
       "name": "黃豆期貨 (CBOT)",
       "asset_type": "futures",
       "future_group": "agri_futures",
-      "price": 1256.0,
+      "price": 1260.25,
       "prev_close": 1254.75,
-      "change": 1.25,
-      "change_pct": 0.1,
+      "change": 5.5,
+      "change_pct": 0.44,
       "market_cap": 0,
       "ext_session": {
-        "price": 1253.75,
-        "change": 1.25,
-        "change_pct": 0.1,
+        "price": 1257.5,
+        "change": 5.0,
+        "change_pct": 0.4,
         "label": "芝商所 ZSH7"
       },
       "intraday": [],
@@ -68978,7 +68989,7 @@
         },
         {
           "date": "2026-12-08",
-          "close": 1256.25
+          "close": 1260.25
         }
       ],
       "fundamentals": {
@@ -69005,9 +69016,9 @@
       "change_pct": -0.85,
       "market_cap": 0,
       "ext_session": {
-        "price": 582.0,
-        "change": 2.25,
-        "change_pct": 0.39,
+        "price": 584.0,
+        "change": 4.25,
+        "change_pct": 0.73,
         "label": "芝商所 ZWH7"
       },
       "intraday": [],
@@ -70018,7 +70029,7 @@
         },
         {
           "date": "2026-12-08",
-          "close": 582.0
+          "close": 584.25
         }
       ],
       "fundamentals": {
@@ -70045,9 +70056,9 @@
       "change_pct": -0.28,
       "market_cap": 0,
       "ext_session": {
-        "price": 458.5,
-        "change": 0.25,
-        "change_pct": 0.05,
+        "price": 459.5,
+        "change": 1.25,
+        "change_pct": 0.27,
         "label": "芝商所 ZCH7"
       },
       "intraday": [],
@@ -71058,7 +71069,7 @@
         },
         {
           "date": "2026-12-08",
-          "close": 458.5
+          "close": 459.75
         }
       ],
       "fundamentals": {
@@ -71079,10 +71090,10 @@
       "name": "比特幣 (BTC)",
       "asset_type": "futures",
       "future_group": "crypto_assets",
-      "price": 47567.49,
-      "prev_close": 46408.95,
-      "change": 1158.54,
-      "change_pct": 2.5,
+      "price": 47569.28,
+      "prev_close": 47403.43,
+      "change": 165.85,
+      "change_pct": 0.35,
       "market_cap": 0,
       "ext_session": null,
       "intraday": [],
@@ -72544,8 +72555,12 @@
           "close": 46408.95
         },
         {
+          "date": "2026-12-07",
+          "close": 47403.43
+        },
+        {
           "date": "2026-12-08",
-          "close": 47563.53
+          "close": 47564.09
         }
       ],
       "fundamentals": {
@@ -72566,10 +72581,10 @@
       "name": "以太幣 (ETH)",
       "asset_type": "futures",
       "future_group": "crypto_assets",
-      "price": 1451.7,
-      "prev_close": 1431.27,
-      "change": 20.43,
-      "change_pct": 1.43,
+      "price": 1440.65,
+      "prev_close": 1442.1,
+      "change": -1.45,
+      "change_pct": -0.1,
       "market_cap": 0,
       "ext_session": null,
       "intraday": [],
@@ -74031,8 +74046,12 @@
           "close": 1431.27
         },
         {
+          "date": "2026-12-07",
+          "close": 1442.1
+        },
+        {
           "date": "2026-12-08",
-          "close": 1451.75
+          "close": 1440.88
         }
       ],
       "fundamentals": {
@@ -75179,9 +75198,9 @@
                     "date": "證交所/櫃買中心 OpenAPI"
                   },
                   {
-                    "title": "【零股排行榜】 盤中零股成交量TOP 20｜0050 元大台灣50、00919 群益台灣精選高息、2330 台積電、00406A 主動中信台灣收益、0056 元大高股息(1208)｜豐雲學堂2026 年 12 月 - 永豐金證券",
-                    "url": "https://news.google.com/rss/articles/CBMipgVBVV95cUxOcUxuNUlBUktkN3lBa0lHdGhVaXU0UFRXckJEeEJ5SjVuMTVOakVRdXhnUEhQM2h1Rk9rLWtQVUdhdlRPeWxBdzFRSjl1SXFUTlNxd3ZIMnBoRGlBYTNJSWt0Q0E1OEdVRDhCUmE4RzZlcDBDWC0zcGVJdzQ4RmNkWEZTdHlHam9MQVllZXRWdlNiMjhzU1lsV3p4eGUxUk5TSnVCdktYVDgycnVtRFZuX2FiaHNPN1RqTmJzWnhZT2lSNjBaeGNpX2xQOVhJWDc1YTVQTEk0MElxWHF2YXRaczU3Rk5BUE9CVjNpQU0yTF9ySVViMFlGNHp3NXJuNDNXTVFWdHFEck5DVUQwOVBJLWVvbE5mNmhhUDZoNm8zeDNEUGxTVERaRnJxZjRBN3FtYjNTV3RpeWZoNTNkSUpaUzE4Y29XMk1xZTJ4YWFzbjdwa2JnX1Zmc1pUQ3hfXzh2N3g4S2pmb1J3NG4xVHYwQ3lpMFhzbFJzMjhtd0xObzAxTDd4cEVVVEd5eWk1SlZVZnJQdDJSMjhpRmNHSjhabGxwTkNBUF9vbUU2V0xSS201NkE2SkdfdlNXdHE1ZjNJdm11WjlHa2JCNXhvQ3VfaERCY1Zzd0pzZ0I0ZnpJWHVNc194TUxpYTVsdGhoaktoZFVFdEhpNXphQ3pZUmZkUER1WW1kQVJWSGJyc0xudWd2LXJVdU9Td0Q5QjdUOTBiZU1LX3RvZE5HMFNIejJJcXUyZHlCSXJHbG5WTUI5YjFjdmhrRTdjUW4weWlGRDJLd0lpeHVmWHBlcUd5X24zQmdvdld1a3d1WDJkdVlRdzNETW9JeDRralktb04wYzhsUHFNRXkzd2pJU0VEbjRQTEhTTGFiQXlQdjMwZHdwcEczTTFOZHc?oc=5",
-                    "date": "永豐金證券・Tue, 08 Dec 2026"
+                    "title": "台積電(2330) 個股概覽 | 個股 - 股市 - CMoney",
+                    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5SVkxvYUp1Tnk1ZXpiVjE5NnVGN01xajlQOE9obFZzT1hRLTV3OV94MWxlQWpwNkRQenlmVUJXb1ZScEtlc2xUYWs4WjNnRHhpNzlJ?oc=5",
+                    "date": "CMoney・Tue, 08 Dec 2026"
                   }
                 ],
                 "bearish": [
@@ -75191,9 +75210,9 @@
                     "date": "MOPS 財務報表 / TradingView"
                   },
                   {
-                    "title": "2330 台積電 - 🥰今天國安基金拉抬才能拉的動，昨天散戶恐慌砍單，只能讓散戶- 股市爆料同學會 - CMoney",
-                    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9sQjFTMnJQZ2lIem9ybmVmZVlrcnRib0pNTWp5MnVDaGQyQ05jUTVCQkRlSU96Nm5weHR3Zlh6XzlUTzBDTkhmMDVhVVhJVUxja0xnQVFsWEQ?oc=5",
-                    "date": "CMoney・Tue, 08 Dec 2026"
+                    "title": "🔗 檢視「2330 台積電 (2330.TW)」最新風險與法人籌碼報導",
+                    "url": "https://news.google.com/search?q=2330%20%E5%8F%B0%E7%A9%8D%E9%9B%BB&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+                    "date": "Google News"
                   }
                 ],
                 "categories": {
@@ -75223,26 +75242,31 @@
                     "label": "📰 產業與個股新聞時事 (附來源連結)",
                     "bullish": [
                       {
+                        "title": "台積電(2330) 個股概覽 | 個股 - 股市 - CMoney",
+                        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5SVkxvYUp1Tnk1ZXpiVjE5NnVGN01xajlQOE9obFZzT1hRLTV3OV94MWxlQWpwNkRQenlmVUJXb1ZScEtlc2xUYWs4WjNnRHhpNzlJ?oc=5",
+                        "date": "CMoney・Tue, 08 Dec 2026"
+                      },
+                      {
                         "title": "【零股排行榜】 盤中零股成交量TOP 20｜0050 元大台灣50、00919 群益台灣精選高息、2330 台積電、00406A 主動中信台灣收益、0056 元大高股息(1208)｜豐雲學堂2026 年 12 月 - 永豐金證券",
                         "url": "https://news.google.com/rss/articles/CBMipgVBVV95cUxOcUxuNUlBUktkN3lBa0lHdGhVaXU0UFRXckJEeEJ5SjVuMTVOakVRdXhnUEhQM2h1Rk9rLWtQVUdhdlRPeWxBdzFRSjl1SXFUTlNxd3ZIMnBoRGlBYTNJSWt0Q0E1OEdVRDhCUmE4RzZlcDBDWC0zcGVJdzQ4RmNkWEZTdHlHam9MQVllZXRWdlNiMjhzU1lsV3p4eGUxUk5TSnVCdktYVDgycnVtRFZuX2FiaHNPN1RqTmJzWnhZT2lSNjBaeGNpX2xQOVhJWDc1YTVQTEk0MElxWHF2YXRaczU3Rk5BUE9CVjNpQU0yTF9ySVViMFlGNHp3NXJuNDNXTVFWdHFEck5DVUQwOVBJLWVvbE5mNmhhUDZoNm8zeDNEUGxTVERaRnJxZjRBN3FtYjNTV3RpeWZoNTNkSUpaUzE4Y29XMk1xZTJ4YWFzbjdwa2JnX1Zmc1pUQ3hfXzh2N3g4S2pmb1J3NG4xVHYwQ3lpMFhzbFJzMjhtd0xObzAxTDd4cEVVVEd5eWk1SlZVZnJQdDJSMjhpRmNHSjhabGxwTkNBUF9vbUU2V0xSS201NkE2SkdfdlNXdHE1ZjNJdm11WjlHa2JCNXhvQ3VfaERCY1Zzd0pzZ0I0ZnpJWHVNc194TUxpYTVsdGhoaktoZFVFdEhpNXphQ3pZUmZkUER1WW1kQVJWSGJyc0xudWd2LXJVdU9Td0Q5QjdUOTBiZU1LX3RvZE5HMFNIejJJcXUyZHlCSXJHbG5WTUI5YjFjdmhrRTdjUW4weWlGRDJLd0lpeHVmWHBlcUd5X24zQmdvdld1a3d1WDJkdVlRdzNETW9JeDRralktb04wYzhsUHFNRXkzd2pJU0VEbjRQTEhTTGFiQXlQdjMwZHdwcEczTTFOZHc?oc=5",
                         "date": "永豐金證券・Tue, 08 Dec 2026"
                       },
                       {
+                        "title": "【即時新聞】台積電(2330)零股交易熱度爆發，盤中成交量達186萬躋身前五大！ - CMoney投資網誌",
+                        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUzZUb05iY3dJQzRZYVhQQlAzYWtUUVRWbndFbkl1cVpXQ2ZjMzdEVWt3aldlMlNkTllrRGl4NTNmNFhxSHYyaldTYnVPak9pbE9fd0FsNkpSOV8ycnFFblR6NG1QbEtOTFlOUlprejktWFpzQVpvWUpEeFJ6ZTNZUUE1QkRBU2JwcC1iSEF0Ry0?oc=5",
+                        "date": "CMoney投資網誌・Tue, 08 Dec 2026"
+                      },
+                      {
                         "title": "台積電陷2100元保衛戰！遭黃仁勳、馬斯克夾擊 分析師：小心越撿越煩惱 - Yahoo股市",
                         "url": "https://news.google.com/rss/articles/CBMiygNBVV95cUxQRUU1T0J4X2kxQk1OTHF3OGtBdTlseVNvcU1IRzN6YmJxOWVmdWVLXy1JZld4NGI1eXEyUXFkRmJOaVpHRldlbExvZlRBMkYzVWlUYXRpSjh6MFV0UzVDSXhzNXBDdFlkcFpIMlJMa25TSjdELUVBaF81TGNiYW9BR3VIdmtFZ00ycmp6QUhBZ2NuRjVTVnJCOHNiLXZvUWdDOElFbnBRZmhLTGlCWS13Z1ZpcXptOUkyS3Y2Wko4SjdNMlZVTWF5VWR2MTdOVGlTeG1sSjRCSGZDQWowWks3WlVwMHNOYWN6TVVVQ194Tkpodjg4RHp1ci1WNnBzdFVzOGtoWW9ORzlmWm90aGFTRjdkazE3dGNGcVNNTHdzMnZFblQ1V1FudTk0STE3b29IcGZvR0xGVlR4MmVVZVNtRDc2aXA2VUxtTzZhb0JaYmtJLVZ1d0o2Sy05b19qdDU4TDV0OW05RW9paExpUWlsc1JYVldGeDJySnNJOWdBVHhIZUlLbjFXaFIzRE9kYzRoZVhaYjNFdHQyQnFrNDF3R0Y0TE1UQV96d1FvbmdsWnQ5ejJtQkZ2eUJta01xRlFpb2NMMU1aZGNKdw?oc=5",
                         "date": "Yahoo股市・Tue, 08 Dec 2026"
-                      },
-                      {
-                        "title": "2330 台積電 - 今日台股焦點- 股市爆料同學會 - CMoney",
-                        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBzeHJtdm9mWXliRVRROEk2RVhkbTlZNjlrQUdaNF81TEJLcmRlTHJvdGQ2R2w0cHFFeGU2amtaZlI5SkZCVEFUbXBBZ1Q1ZEItUkVWWDBlZWU?oc=5",
-                        "date": "CMoney・Tue, 08 Dec 2026"
                       }
                     ],
                     "bearish": [
                       {
-                        "title": "2330 台積電 - 🥰今天國安基金拉抬才能拉的動，昨天散戶恐慌砍單，只能讓散戶- 股市爆料同學會 - CMoney",
-                        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9sQjFTMnJQZ2lIem9ybmVmZVlrcnRib0pNTWp5MnVDaGQyQ05jUTVCQkRlSU96Nm5weHR3Zlh6XzlUTzBDTkhmMDVhVVhJVUxja0xnQVFsWEQ?oc=5",
-                        "date": "CMoney・Tue, 08 Dec 2026"
+                        "title": "🔗 檢視「2330 台積電 (2330.TW)」最新風險與法人籌碼報導",
+                        "url": "https://news.google.com/search?q=2330%20%E5%8F%B0%E7%A9%8D%E9%9B%BB&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+                        "date": "Google News"
                       }
                     ]
                   }
@@ -76276,9 +76300,9 @@
                     "date": "證交所/櫃買中心 OpenAPI"
                   },
                   {
-                    "title": "【即時新聞】聯發科(2454)強彈205元撐盤，這「4檔概念股」買氣爆棚！ - CMoney投資網誌",
-                    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNTBKNWhscHNRdE5VR3h3MlZYTWRyY1JZa2w4YnRmT0RUWVhaR3M2U0RCTHp1Sm1iaXdLWXI0VVNURFB2ZU1kaGxsMzcxcmhwVndhamRSVjExRHpBX2k0ZFV5NGVoWDZvN1lGVUxad0txVUF5U3A4T1FxUnh3cWc5cE1IMzBnU0pzUi10RkRycEQ?oc=5",
-                    "date": "CMoney投資網誌・Tue, 08 Dec 2026"
+                    "title": "🔗 檢視「2454 聯發科 (2454.TW)」Google 新聞最新報導",
+                    "url": "https://news.google.com/search?q=2454%20%E8%81%AF%E7%99%BC%E7%A7%91&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+                    "date": "Google News"
                   }
                 ],
                 "bearish": [
@@ -76288,9 +76312,9 @@
                     "date": "MOPS 財務報表 / TradingView"
                   },
                   {
-                    "title": "皇翔又賣在阿呆谷？才剛砍聯發科83張「認賠1613萬」 今早股價急拉逾百元 - Yahoo股市",
-                    "url": "https://news.google.com/rss/articles/CBMizANBVV95cUxOYzV3Zy1ibi1kMG5EYUprTFFxbGNxRThLT2ZScmxleHpEQ1Vrbnc4VWFLSWI3SXBHU0xnLVYxZ29ZVFNGUEt3SU5qOXhOQWxGVUZyTnNfcXFHUVloZzV4cm1jTFVvMHJ2MlBWMGtVZTFSVlFzdk5UMXFyVFV0TmVBV1BIMk9kME03V3A1blFJMnkxemxnRjFHa095V2RwUE1wY2lGX2cyUnFJbmN2bG5Sc1FvbWltZlc0ZTNGUGtKQ0Z1Z3lidzRoMnRZQnRXZ08yWmRFQUI4LXcyUm5XNUV0SXNBVllhMFRlSGxUY3psNF9NSVVjTlNUbF9qOTNMLV94YjZlWVJYMmxSNi1Jc0dGVTJwREhzTjNPTGljVmlOQ29pU192QzQyWWtCNXBnbnJ6QzRLTjVWZm15UWVULW9mYmFOOE5oT3Zuc1V4UUZjQk9EZTE2Y3FiYzdXS0tIQWxxQ1ZoODQtU3ExYXE3ak1jOVBXMHBPWWpKRXpaWGRCS3c4YV83U2RQNHF0ZjRzTHZZU0d4WEMtMG5iemR0c0pMdWxkZmRaY0djYlA0NVlFRlVCdDhZV0V0b3IyalpxT0dWQ21PT3BZV1ZpRU43?oc=5",
-                    "date": "Yahoo股市・Tue, 08 Dec 2026"
+                    "title": "🔗 檢視「2454 聯發科 (2454.TW)」最新風險與法人籌碼報導",
+                    "url": "https://news.google.com/search?q=2454%20%E8%81%AF%E7%99%BC%E7%A7%91&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+                    "date": "Google News"
                   }
                 ],
                 "categories": {
@@ -76320,26 +76344,16 @@
                     "label": "📰 產業與個股新聞時事 (附來源連結)",
                     "bullish": [
                       {
-                        "title": "【即時新聞】聯發科(2454)強彈205元撐盤，這「4檔概念股」買氣爆棚！ - CMoney投資網誌",
-                        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNTBKNWhscHNRdE5VR3h3MlZYTWRyY1JZa2w4YnRmT0RUWVhaR3M2U0RCTHp1Sm1iaXdLWXI0VVNURFB2ZU1kaGxsMzcxcmhwVndhamRSVjExRHpBX2k0ZFV5NGVoWDZvN1lGVUxad0txVUF5U3A4T1FxUnh3cWc5cE1IMzBnU0pzUi10RkRycEQ?oc=5",
-                        "date": "CMoney投資網誌・Tue, 08 Dec 2026"
-                      },
-                      {
-                        "title": "聯發科（2454）做什麼？傳洽談450億聯貸案，股價能否站穩4,000元？AI ASIC成長動能完整解析｜豐雲學堂2026 年 12 月 - 永豐金證券",
-                        "url": "https://news.google.com/rss/articles/CBMi7gNBVV95cUxQR0luOWp5UnB5Y0FaamFlclJvTkxEZ2hCcFpPRzRrYWtSMElXQU45c0Zlb1VWTzFmQ3ZCb3dyNVlOZzlpX25yUFRpb05pVWh4czF3Y1JzdmVhU3A0eEdiYzhPZlItbXVGT1lUSVJYN3oxcWZoRmFjem1tMU1ZWEhkWFhZRDlSZDl6OVZINVVPYUlGZDNHTjJKQmh5emdDLUotQm5DYmIyY25oaTJ1OTJ0Z2g3dmJFVm5hcEEyX2lCZ2hUX1RyRWIwdXEzVzNVUEF2ZG1PNmp2eGtnY3VVVlZGeGU3andJRU1BRkoyTDYwVG9aZ1ZEYk9jSmpjQUtTZE1fR1J0aEhpUGo0UEVwNkdMZDd2aDhTM3Q5Q1NtTlR0c2pRTi15NUpaQmZnVjdJUzRKdjVfWmNlbW9qaDNCQ2NWdGJsOENHZGtJRHZqZmt1SDFsdzVqdlZaaUl6Yl8zQXdTd0dGeW5VNjFOTjlRd1ZLX1Q2VFhBeC1xYlRKa3pDUjBoUGptMy02M2hhR2ZrYlZoeVlfa3pwWWI2dXJpMUZJYU5BX0h2cGR4bWl3ZDB3V0lvRU45QURBUDFiRDlPVVhKR2U4X01xRi1EamtMdkNsYlBvTmdBNjJHWkJaNFk3NFVEa2ZINURlQW8wQkRCUQ?oc=5",
-                        "date": "永豐金證券・Thu, 03 Dec 2026"
-                      },
-                      {
-                        "title": "【即時新聞】聯發科(2454)強彈205元撐盤，這「4檔概念股」買氣爆棚！ - CMoney",
-                        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE01enUxVHhnbjdSeVdwTU15N1NwejR3N3pEZ3JUY19SazhhTDZ5YU9UaEVJM3pIMUY4VnVaTFZ3TE5vQWhRUUVGR3ktVk5INGtXNHpkS2dyWVcxMUJlLW1xMVBzejBMR0k?oc=5",
-                        "date": "CMoney・Tue, 08 Dec 2026"
+                        "title": "🔗 檢視「2454 聯發科 (2454.TW)」Google 新聞最新報導",
+                        "url": "https://news.google.com/search?q=2454%20%E8%81%AF%E7%99%BC%E7%A7%91&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+                        "date": "Google News"
                       }
                     ],
                     "bearish": [
                       {
-                        "title": "皇翔又賣在阿呆谷？才剛砍聯發科83張「認賠1613萬」 今早股價急拉逾百元 - Yahoo股市",
-                        "url": "https://news.google.com/rss/articles/CBMizANBVV95cUxOYzV3Zy1ibi1kMG5EYUprTFFxbGNxRThLT2ZScmxleHpEQ1Vrbnc4VWFLSWI3SXBHU0xnLVYxZ29ZVFNGUEt3SU5qOXhOQWxGVUZyTnNfcXFHUVloZzV4cm1jTFVvMHJ2MlBWMGtVZTFSVlFzdk5UMXFyVFV0TmVBV1BIMk9kME03V3A1blFJMnkxemxnRjFHa095V2RwUE1wY2lGX2cyUnFJbmN2bG5Sc1FvbWltZlc0ZTNGUGtKQ0Z1Z3lidzRoMnRZQnRXZ08yWmRFQUI4LXcyUm5XNUV0SXNBVllhMFRlSGxUY3psNF9NSVVjTlNUbF9qOTNMLV94YjZlWVJYMmxSNi1Jc0dGVTJwREhzTjNPTGljVmlOQ29pU192QzQyWWtCNXBnbnJ6QzRLTjVWZm15UWVULW9mYmFOOE5oT3Zuc1V4UUZjQk9EZTE2Y3FiYzdXS0tIQWxxQ1ZoODQtU3ExYXE3ak1jOVBXMHBPWWpKRXpaWGRCS3c4YV83U2RQNHF0ZjRzTHZZU0d4WEMtMG5iemR0c0pMdWxkZmRaY0djYlA0NVlFRlVCdDhZV0V0b3IyalpxT0dWQ21PT3BZV1ZpRU43?oc=5",
-                        "date": "Yahoo股市・Tue, 08 Dec 2026"
+                        "title": "🔗 檢視「2454 聯發科 (2454.TW)」最新風險與法人籌碼報導",
+                        "url": "https://news.google.com/search?q=2454%20%E8%81%AF%E7%99%BC%E7%A7%91&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+                        "date": "Google News"
                       }
                     ]
                   }
@@ -77385,9 +77399,9 @@
                     "date": "MOPS 財務報表 / TradingView"
                   },
                   {
-                    "title": "3711 日月光投控- 不妙，adr大跌- 股市爆料同學會 - CMoney",
-                    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9CS2NrZDZvcEtXQ2RJVFIxbl94SDJhdUtMa1JkWVcxSVFsdmFaR2M1T0hTUWJIZTdhNnRBa2Noa2tyeG81MGhJMFF1S3UzMDhZTjdodkI4akk?oc=5",
-                    "date": "CMoney・Mon, 07 Dec 2026"
+                    "title": "🔗 檢視「3711 日月光投控 (3711.TW)」最新風險與法人籌碼報導",
+                    "url": "https://news.google.com/search?q=3711%20%E6%97%A5%E6%9C%88%E5%85%89%E6%8A%95%E6%8E%A7&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+                    "date": "Google News"
                   }
                 ],
                 "categories": {
@@ -77422,21 +77436,26 @@
                         "date": "CMoney・Tue, 08 Dec 2026"
                       },
                       {
-                        "title": "日月光投控：矽品精密工業11/22~12/7取得廠務工程，計約5.76億元 - 台視全球資訊網",
-                        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQT0cyX0VCdmh2eDRDSko3aXJxZi1XYmc1d3JWRElRTVdBT0lINnFzN09QQ3VJUVdaRVFhN3A4RmpyUVItVThQaU81dGk3N3RhZ1VuQmF1dDdRYVdZdWhnUGxXUTdUaUZLODBiZVN3alUzMXlwU2xrZEZzeE1zeko5NXFxblFhWHVvVjRhTzdueE5JZw?oc=5",
-                        "date": "台視全球資訊網・Mon, 07 Dec 2026"
+                        "title": "日月光投控：ISE Labs董事會通過購買美國San Jose建物，計2268萬美元 - 台視全球資訊網",
+                        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQY0ExRDM5YzQ1MmVkcGhZakc5eVY1c1o5Ul9JOGRpVHlYMDRmT0x6MktzTlo1R0lGSFFKSkpIS204VlB2OXhaZ2tyM1Z2cUtGZE8tRkJ5WU9FX2pmRXEwdnQ1cHdicDlfS19FVWx2eFltY0habnd4bUNjeW9vUUdKT1RTazVoU1BIU3FlQXFoem1RQQ?oc=5",
+                        "date": "台視全球資訊網・Tue, 08 Dec 2026"
                       },
                       {
                         "title": "焦點股》日月光投控：資金歸隊 大漲超過半根停板 - 自由財經",
                         "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1tOFpLZ3VvTVJUZG1CRE5zbHRNR2JpZW8ycUFydk5vdk9QWm1md2pRaTYxRGxfNUI4S1lPTmtGSjNuOGxxTGNoX094bjIzZDZ1RFRtV1FTdW9idEFYU24w0gFkQVVfeXFMT29OOHhSa2R3QnVSc1B5eGxoSzI0U0w5SXZYQmxKNlF0OXNfcjRVYTFidFdMRHQ2Ykl6c0o1bENLTGRPWjNta0ZPQXFlS3JzakEtRllldlhyNFRhdWN6ckNJcnotRg?oc=5",
                         "date": "自由財經・Fri, 04 Dec 2026"
+                      },
+                      {
+                        "title": "日月光投控 3711 2026Q4 CPO說明會重點：2027年CPO營收逾5億美元！何時放量？ - StockFeel 股感",
+                        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMkFTcTdrVTVDazNITDFud29jcUt4NnhIOGkyR2E4c0hwN1lVNF9aVGZEOW1NaS1qLWJkSEJnUDlOb0tzUl9hM1dTX1Y5STNNMzJNZTJkenE3QS1YcjMtZVBnY1hfNkVVaEhXeWh5SDRYc1N3UDhLajQ2bDVfbkNzTHNMRkFLX2cxNjVSYkdhYUxLaVUzcFVpQ2xzYzU0dmFqU1o5OGlrbURVendfcUR6ZktZMTZDVG9XMFE?oc=5",
+                        "date": "StockFeel 股感・Thu, 03 Dec 2026"
                       }
                     ],
                     "bearish": [
                       {
-                        "title": "3711 日月光投控- 不妙，adr大跌- 股市爆料同學會 - CMoney",
-                        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9CS2NrZDZvcEtXQ2RJVFIxbl94SDJhdUtMa1JkWVcxSVFsdmFaR2M1T0hTUWJIZTdhNnRBa2Noa2tyeG81MGhJMFF1S3UzMDhZTjdodkI4akk?oc=5",
-                        "date": "CMoney・Mon, 07 Dec 2026"
+                        "title": "🔗 檢視「3711 日月光投控 (3711.TW)」最新風險與法人籌碼報導",
+                        "url": "https://news.google.com/search?q=3711%20%E6%97%A5%E6%9C%88%E5%85%89%E6%8A%95%E6%8E%A7&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+                        "date": "Google News"
                       }
                     ]
                   }
@@ -78470,8 +78489,8 @@
                     "date": "證交所/櫃買中心 OpenAPI"
                   },
                   {
-                    "title": "2317 鴻海 - 鴻家軍，高EPS、低本益比- 股市爆料同學會 - CMoney",
-                    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9RNXVNbkF2bGdlSFZaTUZFTERsOThfeHI3SmFpUGdTd3VGX1UycHFLSXNQZjlpMjVIbDJ3LUVYQmxhU2lDZG14b3lfLW55UU1tSXlqN0F0WTE?oc=5",
+                    "title": "鴻海(2317) 個股概覽 | 個股 - 股市 - CMoney",
+                    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1uYWE1ZjBSVWJMOWI2TTBsRDZ4R0wyZHBfNUVRMFBUQmhVOFlYTW9FUUJ1UHdMRTBhLXA2cnMwVXhmeEE2d2cxdm5vQVQ1NGFOakJZ?oc=5",
                     "date": "CMoney・Tue, 08 Dec 2026"
                   }
                 ],
@@ -78514,8 +78533,13 @@
                     "label": "📰 產業與個股新聞時事 (附來源連結)",
                     "bullish": [
                       {
-                        "title": "2317 鴻海 - 鴻家軍，高EPS、低本益比- 股市爆料同學會 - CMoney",
-                        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9RNXVNbkF2bGdlSFZaTUZFTERsOThfeHI3SmFpUGdTd3VGX1UycHFLSXNQZjlpMjVIbDJ3LUVYQmxhU2lDZG14b3lfLW55UU1tSXlqN0F0WTE?oc=5",
+                        "title": "鴻海(2317) 個股概覽 | 個股 - 股市 - CMoney",
+                        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1uYWE1ZjBSVWJMOWI2TTBsRDZ4R0wyZHBfNUVRMFBUQmhVOFlYTW9FUUJ1UHdMRTBhLXA2cnMwVXhmeEE2d2cxdm5vQVQ1NGFOakJZ?oc=5",
+                        "date": "CMoney・Tue, 08 Dec 2026"
+                      },
+                      {
+                        "title": "2317 鴻海 - 外資今天網內互打， 總算開始小買超… 美林在緯創、廣達大賣？ - 股市爆料同學會 - CMoney",
+                        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4xMmE1YVpPY3Z4S1Q2ZWVFWDNWLW53bF9aZWJ0T2tSWC0wLVhOV2N0OUJfOExSWVA4bkwzRG9uWTA3cjFGSmZZUDdXUUhqRC1YNzZiRGh0Wm4?oc=5",
                         "date": "CMoney・Tue, 08 Dec 2026"
                       },
                       {
@@ -78527,11 +78551,6 @@
                         "title": "鴻海不只吃AI！ 高盛點名「3大成長引擎」 最新目標價曝光 - Yahoo股市",
                         "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxObTFJcEVnN2prczNuRHZWa1A1WVp3MDA0bUptNzFienBXaG1yTUpFZlZtQ1hULTJZcDMxLXJ3XzNIWmY3NEh3RzZhVldrTFhzSDh2SXZrTjQtMGs2dGlROU82U0FNb3V4TTI0ZzZhMkJEaVcwS3F4VXJZaHJDaUc0aFpmZTVTUGlFM0hHekx2X21palV1dGpfd2RHdHZ5eFNNMmd6dk4ySHVXTlBocE55dEt2VVNoWGpSR2lYNWhlZV9zRlhLN1pNdlNyNEhzS1plaTlrWElkSjI3QnVhN3dOcmdzSGd6ejh4WmswM2lENDFXZzdUbWhUa29aT1d0SjRGZlpyc3p0TVZBMHNxTWg4NW5LZEFPMXRENUFJdHdSZGk1cFowVG5iTm5EeV92MHdqRVd1QWoxdlAyUUl2OTViQzZFeG5xRDBtaEtrM1gwMm1rVEdJUWhLZVpBNGRyQzA?oc=5",
                         "date": "Yahoo股市・Mon, 07 Dec 2026"
-                      },
-                      {
-                        "title": "鴻海（2317）做什麼？從手機組裝到 AI 伺服器機櫃的電子代工服務商 - 口袋證券",
-                        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBIbnBkNlh2YTQ3LWpUT0lFZ0M3ejdoQW9JMllIbDRWOGVUanc0eEU5WWZpeXo0OXoxZmhpSWNXdWNLM1JnZXBIeFU5d1lQcnBlZHZFLVNB?oc=5",
-                        "date": "口袋證券・Tue, 01 Dec 2026"
                       }
                     ],
                     "bearish": [
@@ -79572,9 +79591,9 @@
                     "date": "證交所/櫃買中心 OpenAPI"
                   },
                   {
-                    "title": "台達電（2308）做什麼？從電源零件到 AI 機房供電與液冷的電力電子廠 - 口袋證券",
-                    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9tYnV2N1prbXhtSFQyc2xVUXZBRHhGMG4xSm9Qd2dOc1ZxTmhNMVZEYmFrNVVFMXhULVY4NzdDbTFQWVpLb1NGd3paRFdYTl9Nb2dHTHlR?oc=5",
-                    "date": "口袋證券・Thu, 03 Dec 2026"
+                    "title": "台達電11月營收即將揭曉！700億元是基本門檻？法人財測透露端倪 - 經濟日報",
+                    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93ZVpCTWVJeWRDWDFUS2ZOVVl2cE4wSFVISmxKRUtQdGgwNWc5dWRrVDRjSlZMUkk4UmJpTC1maEFtcnRfSW9lLVZpVTRYNGZDeGVadWs0SVFBd9IBX0FVX3lxTE1IeWJtU3ZsQVFZcWVBQ2gtNUNUNUZ1azZ3THphSXdSX0ozTWlyU2h4LVNkQ20xaHZWYndzYXl0eHhMU0N1Y282UFh0Q0xpM3ZLRDdOTGxLaGlqMlZzdHJj?oc=5",
+                    "date": "經濟日報・Tue, 08 Dec 2026"
                   }
                 ],
                 "bearish": [
@@ -79584,9 +79603,9 @@
                     "date": "MOPS 財務報表 / TradingView"
                   },
                   {
-                    "title": "台達電（2308）做什麼？營收創歷史新高，股價卻重挫跌停？從電源龍頭到 AI 資料中心佈局一次看｜股市話題 - 永豐金證券",
-                    "url": "https://news.google.com/rss/articles/CBMi5ARBVV95cUxQOUQ3M19oTVZQV1FGdl9JdFRCcFgweGYtcjQ2bUI4akQwNVpYdTRjR3BMOV9ZTlAyaHFEVTl2RV9RUVdsMFN1XzFwVHZHdUtHczJzdk5UWmJHX1dyWXV2YUV6My0zdjNxcU1YVkM4NnFZX1MyVkpPNzVjb216WVBFSTYtc3BvOG1oVURVTDMyd290dzg2ZXljYlFUdHpnTExCd0hiNXlPRXUyZ2F5eGVaSkl2c3Z0d240d096X0JPWGRBOEpUM0UyblBRbUFIeE1pYUJVSXg5MWxGY2F2RFlMVFdMSFhjNXVGZVZZdG9meENCR0daaVdJTXhSZG5oWVozRTVaQWRwUmZTakF0LWxBNC03ZU9iQlhrMmF6cWxjXzViRHY5cnk1YWtJSktKeTJ5THFrcmc5VWEwLURXN0dOeE9haXFvbERoTy0xZHFabUplWUY4cXJkOUExaXJibEVqejBQbE1mX3dzalJQdHFlbm51b00teHJWWC13WUNVNk10Y00yS2MyeXNjMDNlUXlJLUFGVFdUWUt5ZFFQUjg0YW5hMGowMGtrcVo1TUZzWlZJNHJMOHBrcVBKSk9DV2ZZZkt6XzBTRng4dXNNUk9hVnFwSGExUjUxVHB0dWpPMTIwMndBeV85czFFdlNGYlBReDZtTWlnakZpV1cxWTFNLWJyTnZGbFBDd1pJRFhsMk9PT2NOTUxoX083V1g0MExTTi1hakcyNmx1QURsSkNCSmNBUk41R0tOaHJGSl9RZXo0ejZIVVhXOWwzSVVraEpKb0I4R0JyLVZIeFFISjNnQ3dFYlA?oc=5",
-                    "date": "永豐金證券・Mon, 07 Dec 2026"
+                    "title": "🔗 檢視「2308 台達電 (2308.TW)」最新風險與法人籌碼報導",
+                    "url": "https://news.google.com/search?q=2308%20%E5%8F%B0%E9%81%94%E9%9B%BB&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+                    "date": "Google News"
                   }
                 ],
                 "categories": {
@@ -79616,6 +79635,11 @@
                     "label": "📰 產業與個股新聞時事 (附來源連結)",
                     "bullish": [
                       {
+                        "title": "台達電11月營收即將揭曉！700億元是基本門檻？法人財測透露端倪 - 經濟日報",
+                        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93ZVpCTWVJeWRDWDFUS2ZOVVl2cE4wSFVISmxKRUtQdGgwNWc5dWRrVDRjSlZMUkk4UmJpTC1maEFtcnRfSW9lLVZpVTRYNGZDeGVadWs0SVFBd9IBX0FVX3lxTE1IeWJtU3ZsQVFZcWVBQ2gtNUNUNUZ1azZ3THphSXdSX0ozTWlyU2h4LVNkQ20xaHZWYndzYXl0eHhMU0N1Y282UFh0Q0xpM3ZLRDdOTGxLaGlqMlZzdHJj?oc=5",
+                        "date": "經濟日報・Tue, 08 Dec 2026"
+                      },
+                      {
                         "title": "台達電（2308）做什麼？從電源零件到 AI 機房供電與液冷的電力電子廠 - 口袋證券",
                         "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9tYnV2N1prbXhtSFQyc2xVUXZBRHhGMG4xSm9Qd2dOc1ZxTmhNMVZEYmFrNVVFMXhULVY4NzdDbTFQWVpLb1NGd3paRFdYTl9Nb2dHTHlR?oc=5",
                         "date": "口袋證券・Thu, 03 Dec 2026"
@@ -79633,9 +79657,9 @@
                     ],
                     "bearish": [
                       {
-                        "title": "台達電（2308）做什麼？營收創歷史新高，股價卻重挫跌停？從電源龍頭到 AI 資料中心佈局一次看｜股市話題 - 永豐金證券",
-                        "url": "https://news.google.com/rss/articles/CBMi5ARBVV95cUxQOUQ3M19oTVZQV1FGdl9JdFRCcFgweGYtcjQ2bUI4akQwNVpYdTRjR3BMOV9ZTlAyaHFEVTl2RV9RUVdsMFN1XzFwVHZHdUtHczJzdk5UWmJHX1dyWXV2YUV6My0zdjNxcU1YVkM4NnFZX1MyVkpPNzVjb216WVBFSTYtc3BvOG1oVURVTDMyd290dzg2ZXljYlFUdHpnTExCd0hiNXlPRXUyZ2F5eGVaSkl2c3Z0d240d096X0JPWGRBOEpUM0UyblBRbUFIeE1pYUJVSXg5MWxGY2F2RFlMVFdMSFhjNXVGZVZZdG9meENCR0daaVdJTXhSZG5oWVozRTVaQWRwUmZTakF0LWxBNC03ZU9iQlhrMmF6cWxjXzViRHY5cnk1YWtJSktKeTJ5THFrcmc5VWEwLURXN0dOeE9haXFvbERoTy0xZHFabUplWUY4cXJkOUExaXJibEVqejBQbE1mX3dzalJQdHFlbm51b00teHJWWC13WUNVNk10Y00yS2MyeXNjMDNlUXlJLUFGVFdUWUt5ZFFQUjg0YW5hMGowMGtrcVo1TUZzWlZJNHJMOHBrcVBKSk9DV2ZZZkt6XzBTRng4dXNNUk9hVnFwSGExUjUxVHB0dWpPMTIwMndBeV85czFFdlNGYlBReDZtTWlnakZpV1cxWTFNLWJyTnZGbFBDd1pJRFhsMk9PT2NOTUxoX083V1g0MExTTi1hakcyNmx1QURsSkNCSmNBUk41R0tOaHJGSl9RZXo0ejZIVVhXOWwzSVVraEpKb0I4R0JyLVZIeFFISjNnQ3dFYlA?oc=5",
-                        "date": "永豐金證券・Mon, 07 Dec 2026"
+                        "title": "🔗 檢視「2308 台達電 (2308.TW)」最新風險與法人籌碼報導",
+                        "url": "https://news.google.com/search?q=2308%20%E5%8F%B0%E9%81%94%E9%9B%BB&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+                        "date": "Google News"
                       }
                     ]
                   }
@@ -85619,7 +85643,7 @@
                 },
                 {
                   "date": "2026-05-12",
-                  "close": 219.92
+                  "close": 219.93
                 },
                 {
                   "date": "2026-05-13",
@@ -86233,9 +86257,9 @@
                     "date": "SEC Filings / Yahoo Finance (NVDA)"
                   },
                   {
-                    "title": "S&P 500, Nasdaq End Lower, Pulled Down By Weakness In Nvidia, Tesla — NVDA, TSLA, SPCX, MSFT In Focus - TradingView",
-                    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQdXFLYXgxaG9mZ3M5Q1ZaTHRRcmRQckdIaGdGSVlkb0w5MzZtMGtCMUM5VlpzSHJXODZzV3FtSjBjX0xmTG8yM09ncXpJM0h4Wmgxay1uaU05ZW9qQ1pudDhDMDdUcEh2SElaMDBhUVNHVWNvNEo5YmowaVI2Z2FtSVhQWWwyWGZqRGhrVk1HOW1adHJQaFNxSFBOZnBGcEpQa1F2b1RxcWpLVmpRMjFmLV9GMVNBelNrNkhwenVFbVdabzdyTm1GUGZWSDN1MVZSakN6R0NuVm1OTzJjcThUS0l0VFJmMi1q?oc=5",
-                    "date": "TradingView・Tue, 08 Dec 2026"
+                    "title": "Nvidia stock sinks as a troubling new development rattles Wall Street - TradingView",
+                    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQOVJ2R3g2X3dZOEdwaG1DLUVQODcxaGNfRjhuaWprTlAxVGVxRm4tTFZheUFESXN4NzZQdU5mbmp0eVlVa19WSGtxMnViWlIwUHBQQ3BWNEVtRTRJdEJXa203cXZVbjFXR1dldTdDWVMyakZ3N0d3R2t2SkdiaDV6RzdQRDd1UGRycjFMTDlDbWlkdjFXVTJTMkJ3TEZJQ0hsaHJnblhpNmx2ZnVBay0tSXF2V0F5eDByVkJKSnVZYWFzeTZ3ZTZB?oc=5",
+                    "date": "TradingView・Mon, 07 Dec 2026"
                   }
                 ],
                 "bearish": [
@@ -86272,9 +86296,9 @@
                     "label": "📰 產業與個股新聞時事 (附來源連結)",
                     "bullish": [
                       {
-                        "title": "S&P 500, Nasdaq End Lower, Pulled Down By Weakness In Nvidia, Tesla — NVDA, TSLA, SPCX, MSFT In Focus - TradingView",
-                        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQdXFLYXgxaG9mZ3M5Q1ZaTHRRcmRQckdIaGdGSVlkb0w5MzZtMGtCMUM5VlpzSHJXODZzV3FtSjBjX0xmTG8yM09ncXpJM0h4Wmgxay1uaU05ZW9qQ1pudDhDMDdUcEh2SElaMDBhUVNHVWNvNEo5YmowaVI2Z2FtSVhQWWwyWGZqRGhrVk1HOW1adHJQaFNxSFBOZnBGcEpQa1F2b1RxcWpLVmpRMjFmLV9GMVNBelNrNkhwenVFbVdabzdyTm1GUGZWSDN1MVZSakN6R0NuVm1OTzJjcThUS0l0VFJmMi1q?oc=5",
-                        "date": "TradingView・Tue, 08 Dec 2026"
+                        "title": "Nvidia stock sinks as a troubling new development rattles Wall Street - TradingView",
+                        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQOVJ2R3g2X3dZOEdwaG1DLUVQODcxaGNfRjhuaWprTlAxVGVxRm4tTFZheUFESXN4NzZQdU5mbmp0eVlVa19WSGtxMnViWlIwUHBQQ3BWNEVtRTRJdEJXa203cXZVbjFXR1dldTdDWVMyakZ3N0d3R2t2SkdiaDV6RzdQRDd1UGRycjFMTDlDbWlkdjFXVTJTMkJ3TEZJQ0hsaHJnblhpNmx2ZnVBay0tSXF2V0F5eDByVkJKSnVZYWFzeTZ3ZTZB?oc=5",
+                        "date": "TradingView・Mon, 07 Dec 2026"
                       },
                       {
                         "title": "據報Nvidia(NVDA.US)AI晶片改道運往歐洲再轉運至中國 - AAstocks",
@@ -89606,9 +89630,9 @@
                     "date": "SEC Filings / Yahoo Finance (AAPL)"
                   },
                   {
-                    "title": "Apple Stock Rises as Evercore Calls It a Rare Safe Haven in Big Tech - TradingView",
-                    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSFQwQmg1NXF5NEt1c3ctWGV1QUF6VXo4NWR4LTVJTXU5TWlhRUw2MngxbERzS1ROekhzLUlZRlZsdWZoajY1RXJlaHVDOGhiUWdsZUxGU2RGTm5VNjJob28xQ2hEN3dSR0wxUk1pVWdWWnZVZHFGdnIwMVM5bFRXQUZXd2h5d0Z2NHRPcWg5aDh4bS1jV2NIeDdYOEhLYWRNbjhDWlpqd2lCajV5NkppS2ZkN3BCa19LWlFxb25WMk82RmRaSVE?oc=5",
-                    "date": "TradingView・Mon, 07 Dec 2026"
+                    "title": "Apple(AAPL) Stock Price Today | Quotes & News - Moomoo",
+                    "url": "https://news.google.com/rss/articles/CBMilgNBVV95cUxPSG8yNTVrbkhNaDJ0VzZzenBZTURsSkpZLWxFVmpuc3phRFhOb3c5WHlVZGgtQlpxb1RUNzI2dlRNUnZubl9kUXphMmVQcEJZVlJYRlRHZ05pSXlMZ0UzOE4wYm5wd014TkZnU3ZGbW1GZHhHRjBWcXVoV2U3em12eVZNcExIenNPSnhmLTRNS09VWWMzVm9CZkp4aW9XaEpGYXMwRk82TURLRl9rSVRpVUh1M0xWX2lDaFJwQ2FFMF9pQjJSWDlxNU5IbXRoVGZzWlBNTWNGNV9FbjhXcG5zUjJEQllpdnljNjBwd3h1cnFRNjVqZzVQVEpmNFh5SmlSaWVkUlI0TzJHeEw5SllzdGFZa2FaUU50ZTYtQzdaQjgwY0s3ME53ZFRGalVJVW5LbDR2b3NENmhBeUVubXJXSmdoVVdYZU1tRjdLcnhjNUR0OUxnRXM1S0VDZndKUEVjVGlXRzBwN3pTWlM2WTBXOUtXcFlUNm9LRERsaUJEQUkwNUNnVzdJTkh4MDRpeWhacUNIUHJ3?oc=5",
+                    "date": "Moomoo・Fri, 04 Dec 2026"
                   }
                 ],
                 "bearish": [
@@ -89645,14 +89669,14 @@
                     "label": "📰 產業與個股新聞時事 (附來源連結)",
                     "bullish": [
                       {
-                        "title": "Apple Stock Rises as Evercore Calls It a Rare Safe Haven in Big Tech - TradingView",
-                        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSFQwQmg1NXF5NEt1c3ctWGV1QUF6VXo4NWR4LTVJTXU5TWlhRUw2MngxbERzS1ROekhzLUlZRlZsdWZoajY1RXJlaHVDOGhiUWdsZUxGU2RGTm5VNjJob28xQ2hEN3dSR0wxUk1pVWdWWnZVZHFGdnIwMVM5bFRXQUZXd2h5d0Z2NHRPcWg5aDh4bS1jV2NIeDdYOEhLYWRNbjhDWlpqd2lCajV5NkppS2ZkN3BCa19LWlFxb25WMk82RmRaSVE?oc=5",
-                        "date": "TradingView・Mon, 07 Dec 2026"
-                      },
-                      {
                         "title": "Apple(AAPL) Stock Price Today | Quotes & News - Moomoo",
                         "url": "https://news.google.com/rss/articles/CBMilgNBVV95cUxPSG8yNTVrbkhNaDJ0VzZzenBZTURsSkpZLWxFVmpuc3phRFhOb3c5WHlVZGgtQlpxb1RUNzI2dlRNUnZubl9kUXphMmVQcEJZVlJYRlRHZ05pSXlMZ0UzOE4wYm5wd014TkZnU3ZGbW1GZHhHRjBWcXVoV2U3em12eVZNcExIenNPSnhmLTRNS09VWWMzVm9CZkp4aW9XaEpGYXMwRk82TURLRl9rSVRpVUh1M0xWX2lDaFJwQ2FFMF9pQjJSWDlxNU5IbXRoVGZzWlBNTWNGNV9FbjhXcG5zUjJEQllpdnljNjBwd3h1cnFRNjVqZzVQVEpmNFh5SmlSaWVkUlI0TzJHeEw5SllzdGFZa2FaUU50ZTYtQzdaQjgwY0s3ME53ZFRGalVJVW5LbDR2b3NENmhBeUVubXJXSmdoVVdYZU1tRjdLcnhjNUR0OUxnRXM1S0VDZndKUEVjVGlXRzBwN3pTWlM2WTBXOUtXcFlUNm9LRERsaUJEQUkwNUNnVzdJTkh4MDRpeWhacUNIUHJ3?oc=5",
                         "date": "Moomoo・Fri, 04 Dec 2026"
+                      },
+                      {
+                        "title": "TrendForce：蘋果(AAPL.US)入局帶動 明年摺疊手機滲透率有望增至2.3% - AAstocks",
+                        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdE14QkhkdGhoa3MxYW0zVEMxRFFTZGEwSVhwbnZTemVobGxuaDFfeGp6clZNdVQxN0ZpaU5KLW1HNEctaUNFUDB3U2NwMkRhQXFBcUh6bVZMMVBkN0F2TEdrSzZtQ0RsUFZaaHdoTWJCWGlOZUl2V1ZXX0sweXhYNGhlbTI1anNKRkw0?oc=5",
+                        "date": "AAstocks・Tue, 08 Dec 2026"
                       },
                       {
                         "title": "Apple CDR (CAD Hedged)(AAPL) Stock Price Today | Quotes & News - Moomoo",
@@ -90730,8 +90754,8 @@
                     "date": "SEC Filings / Yahoo Finance (MSFT)"
                   },
                   {
-                    "title": "MSFT Suffers Worst Week In Over 6 Years: CEO Satya Nadella Pushes For Affordable AI - TradingView",
-                    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQTUpLVDJfc2JRRko5QUltMTZkeEFTSzgwaEpDUzZmX0EzTEJ5d0VfdXhKOEtKME5uSUQ4QlRyUTZDWUgxM3cydWFwTktBc210U1JCUll6czFtNGRtRVkyWjlhVTdIbEM4bHVVSWhFaXN4NXhTeks4UHU2Y3ZqUW9BbklPUEVQYVFsUGlFRU1PamVmWVBmbXNBcTMtRVlmQzVLbGNyQkNsZVV5RkN5bXhzT2RZc0NRZWxWeklDdi1FQkxQbUVTblFxUFJYaFhOdktrSkgxaURyMHRNQQ?oc=5",
+                    "title": "Stock Futures Mixed As Investors Brace For Fed Decision — MSFT, NVDA, ORCL, SOFI In Focus - TradingView",
+                    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPMDktNFlkX0xnTVRfell6Rl9EVHpoWFFDRFk5bkR1MTN2TTVHRDNKTk1YOUFnOTBUdnpsTW85cVBqOTR6eWJUWU1zMG1MVEJqbzJ3V2NWcGdkcFRHUVVldUtNQUphSG14YW54TFNQakF2RmtpXzJHZ0VsbmxwSHU4QVJIaC16OG9IUEpvOFZRQ3paV2k0cjRZbFpzNDVtZ081OXo5Rjk5bjVGUEZQZUFTVzNSNGJ4WHlrNHhEQ29KcmZyeVNXRDFIaGYxdEVoREZ1aDN3SjBvSWp5c2dZ?oc=5",
                     "date": "TradingView・Mon, 07 Dec 2026"
                   }
                 ],
@@ -90769,8 +90793,8 @@
                     "label": "📰 產業與個股新聞時事 (附來源連結)",
                     "bullish": [
                       {
-                        "title": "MSFT Suffers Worst Week In Over 6 Years: CEO Satya Nadella Pushes For Affordable AI - TradingView",
-                        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQTUpLVDJfc2JRRko5QUltMTZkeEFTSzgwaEpDUzZmX0EzTEJ5d0VfdXhKOEtKME5uSUQ4QlRyUTZDWUgxM3cydWFwTktBc210U1JCUll6czFtNGRtRVkyWjlhVTdIbEM4bHVVSWhFaXN4NXhTeks4UHU2Y3ZqUW9BbklPUEVQYVFsUGlFRU1PamVmWVBmbXNBcTMtRVlmQzVLbGNyQkNsZVV5RkN5bXhzT2RZc0NRZWxWeklDdi1FQkxQbUVTblFxUFJYaFhOdktrSkgxaURyMHRNQQ?oc=5",
+                        "title": "Stock Futures Mixed As Investors Brace For Fed Decision — MSFT, NVDA, ORCL, SOFI In Focus - TradingView",
+                        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPMDktNFlkX0xnTVRfell6Rl9EVHpoWFFDRFk5bkR1MTN2TTVHRDNKTk1YOUFnOTBUdnpsTW85cVBqOTR6eWJUWU1zMG1MVEJqbzJ3V2NWcGdkcFRHUVVldUtNQUphSG14YW54TFNQakF2RmtpXzJHZ0VsbmxwSHU4QVJIaC16OG9IUEpvOFZRQ3paV2k0cjRZbFpzNDVtZ081OXo5Rjk5bjVGUEZQZUFTVzNSNGJ4WHlrNHhEQ29KcmZyeVNXRDFIaGYxdEVoREZ1aDN3SjBvSWp5c2dZ?oc=5",
                         "date": "TradingView・Mon, 07 Dec 2026"
                       },
                       {
@@ -91168,7 +91192,7 @@
                 },
                 {
                   "date": "2026-04-16",
-                  "close": 335.34
+                  "close": 335.35
                 },
                 {
                   "date": "2026-04-17",
@@ -92983,9 +93007,9 @@
                     "date": "SEC Filings / Yahoo Finance (AMZN)"
                   },
                   {
-                    "title": "Amazon.com CDR (CAD Hedged)(AMZN) Stock Price Today | Quotes & News - Moomoo",
-                    "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQeEY2Y1lUSXRXOFdWZXpjcnR5ZHFrUGhNZlk4Wkx5ZVowQVhMZm1Ma1o4NFhXT1hvckFRNnJFYjVRSGVjZmxjSnRFUUYtLUF0ZmpTdmlDcjlGVXNiVHRxTW5hc0V4bjZWbUJYT09UZm5LdDdfZVo3LXB5ZjRhaXBIU1A4YjkyVUI4V09BNHgtbHNOcDB5VThQdG9PQm5FbWlrSVRYbmloT291WjBFNmJfRTlvaGMzckt3TVlIdUdSS1lTMm0wMDhqa2tFdmJLNEx0SFdIclJhRGZlTTRJTjVyX2dVdWcwTHNLOTVqSGJ0Q0ZFbkwzbWZaSjlQQVJGNExiNlVyNWZQSHlnc0xRWWJFeXZMQVpPWk1OREUxWWx0S1gwVzUxMUs2aXg0R0hpZTZlNW5j?oc=5",
-                    "date": "Moomoo・Fri, 04 Dec 2026"
+                    "title": "TD Cowen Names AMZN Stock Its Top 2027 Mega-Cap Internet Pick — Here’s What The Analyst Expects - TradingView",
+                    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNNjNPSkJHT3lha21IbEVoYURjWGlqNVhuQjRISTlmUFY1dkJsTm54S0JvVExLSmNnLUVsbHdWbGYtV241X3BVcUpEOHRscWxOMEkwLVFnZXRJRDVVYW5SS1NfRElUQnl0djBHUlhRb0pwQ2dkQXUxRHZBVG1Ma0pKTGtzUkU1UF8wQlRWWjlveDZPV2l5UVhiV3NNS2NTanhSZHgzb3FwdUphc2RZYzJuM0lKZmRQV3dzM09HaE9uRVBkVjVGc3g0LXpmUUxrdG5TbFZxS013ZzZtRVY5clJlWTh3djFvYWRU?oc=5",
+                    "date": "TradingView・Mon, 07 Dec 2026"
                   }
                 ],
                 "bearish": [
@@ -93022,24 +93046,24 @@
                     "label": "📰 產業與個股新聞時事 (附來源連結)",
                     "bullish": [
                       {
+                        "title": "TD Cowen Names AMZN Stock Its Top 2027 Mega-Cap Internet Pick — Here’s What The Analyst Expects - TradingView",
+                        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNNjNPSkJHT3lha21IbEVoYURjWGlqNVhuQjRISTlmUFY1dkJsTm54S0JvVExLSmNnLUVsbHdWbGYtV241X3BVcUpEOHRscWxOMEkwLVFnZXRJRDVVYW5SS1NfRElUQnl0djBHUlhRb0pwQ2dkQXUxRHZBVG1Ma0pKTGtzUkU1UF8wQlRWWjlveDZPV2l5UVhiV3NNS2NTanhSZHgzb3FwdUphc2RZYzJuM0lKZmRQV3dzM09HaE9uRVBkVjVGc3g0LXpmUUxrdG5TbFZxS013ZzZtRVY5clJlWTh3djFvYWRU?oc=5",
+                        "date": "TradingView・Mon, 07 Dec 2026"
+                      },
+                      {
                         "title": "Amazon.com CDR (CAD Hedged)(AMZN) Stock Price Today | Quotes & News - Moomoo",
                         "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQeEY2Y1lUSXRXOFdWZXpjcnR5ZHFrUGhNZlk4Wkx5ZVowQVhMZm1Ma1o4NFhXT1hvckFRNnJFYjVRSGVjZmxjSnRFUUYtLUF0ZmpTdmlDcjlGVXNiVHRxTW5hc0V4bjZWbUJYT09UZm5LdDdfZVo3LXB5ZjRhaXBIU1A4YjkyVUI4V09BNHgtbHNOcDB5VThQdG9PQm5FbWlrSVRYbmloT291WjBFNmJfRTlvaGMzckt3TVlIdUdSS1lTMm0wMDhqa2tFdmJLNEx0SFdIclJhRGZlTTRJTjVyX2dVdWcwTHNLOTVqSGJ0Q0ZFbkwzbWZaSjlQQVJGNExiNlVyNWZQSHlnc0xRWWJFeXZMQVpPWk1OREUxWWx0S1gwVzUxMUs2aXg0R0hpZTZlNW5j?oc=5",
                         "date": "Moomoo・Fri, 04 Dec 2026"
                       },
                       {
-                        "title": "Stock Futures Slide As AI Fears Rattle Tech — NVDA, S, AMZN In Focus, While Jobs Data Looms - TradingView",
-                        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQdnBGMHVMaUZwTnBHSVhsRmEwczdJZmpnUHdpQi1FMnZtWXBZcU9FSzVtNE5WcFF3UDgxZ3pUU1M4MDY2M2N3TnFDU2h6dmUySV9ueTVldFg5ZEJ3M3VyZnZwVllucXhXSXJOOVBSdmJ6b3NTbDBWbi1oN1RhVlBNc19zWFByMVdfQlF0NDh5andkVlNMWVY2eWs2Znp2MU56TEx3UExLYmU3V0RXbFdEZ0VfYmpDeGUwWjFMdlNtNDZZekdVNDl5SHE0OXhiLTQ3MUtrQXNHWEtGT0ZSOTcw?oc=5",
-                        "date": "TradingView・Fri, 04 Dec 2026"
+                        "title": "藍色起源募資逾100億美元！亞馬遜、輝達、OpenAI聯手押注貝索斯太空事業 - AAstocks",
+                        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTFRQbEhSS3NwN19GeWtoS0UtZmdhRGxHczZoeWFJRE5tcDJyb2IyMVZnNGJlYU1KdnZiZEVaWlBWdEtGY2FnM205dlNnVm1BNHYzRmgzaHpPdVpMOThZbWIzQ3V6V2FMYjhkalZJYWgwRlQ5RFh3YkVKQ3hGb2RycXpLd3dYalhkeEl6RE1WUU5UMHVPODJ4ZWtvTjZOUE0?oc=5",
+                        "date": "AAstocks・Mon, 07 Dec 2026"
                       },
                       {
                         "title": "Amazon (Securitize Tokenized Stock) 價格： AMZN 今日即時價格 | AMZN 市值與圖表分析 - Bybit",
                         "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE01V1ptOGhDZlg3enV1ZFBYZEVNSnJBX0tqWmNiYU51bno4bHhxNDN1dGtjRGVGVG9PNW5IV3d6Z19sOTlwVDMtY09LTnMxcWFBMmpla19vWGVPTENhdjk3ay15YW1aT0ZNOVVUNFJZaGRtOGM2QlNV?oc=5",
                         "date": "Bybit・Sun, 06 Dec 2026"
-                      },
-                      {
-                        "title": "亞馬遜(AMZN.US)加碼向Blue Origin訂購120次發射 加速部署Leo衛星網絡 - AAstocks",
-                        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxON3JhUEVkX0lxUFJDd3FaY05TTXMySVU2QlFtZHZtTWxaSml0MS1vRDJGN0VHeFJSNUQwOEZGaVM0NkNqVVRIc0lMaWV3OWhGMFZMQ0tBSWh2TWZ5MGR0aHhzc3Z2RHdXanZZVVB0ZmN1cVh1Uk9Jb0pWTzREeGpKbUJ4OE1SNmV1Zmxj?oc=5",
-                        "date": "AAstocks・Fri, 04 Dec 2026"
                       }
                     ],
                     "bearish": [
@@ -94113,7 +94137,7 @@
                   },
                   {
                     "title": "Meta stock rises over 4% as this analyst reiterates 'Overweight' rating - TradingView",
-                    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZS0tSG80MWNvRGZQclRMOEF3SmhmZkRtd2Y2U1Fua1pnX0RwelRsZTRUOUpJbXkzNnpUNFh0NE9Zb0c2dm43cGlWcUYwa3BQRjVYSl9qcVJLZkFaak51U2xVdDV0LUFrRXRnakFlWk9RUWloZTBOMTdvVFRadUJDdVhuMGtCSjEyU1Y0U0V2WlJTVlNZcVFfanFNb2UwcmhBbWs5Q01UT21SUHF2d1kzVXR0UVlOS05tM3JVdUFGMWE1NzhYNWo2RDlaRFp3d2R6d2gwMXJrTEJZLXM?oc=5",
+                    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOclNvRXdRMjg3cE9Jd2VjUi1LRlpobFMwY3JIaTgtOHYxU0lEbVdJV3p6UmM2RWJ3SmxVWkdRSnc1T0NaOXh4SzJLbEVGVGxXWWxDSDRjYWlJNl8wV1lkRnZEMTlJb1dReWRVb1d0V19PSk5rc19lZWlPalh3Y2hxcUJNTmt1UWZ5emdLcnI5X05tWTU4VHVmSDNTMnVzZzdBOFdNRkt1UTZOcS1oOWxBTEp6UEc5RDVsZG1XRjdYdnhDZw?oc=5",
                     "date": "TradingView・Mon, 07 Dec 2026"
                   }
                 ],
@@ -94152,7 +94176,7 @@
                     "bullish": [
                       {
                         "title": "Meta stock rises over 4% as this analyst reiterates 'Overweight' rating - TradingView",
-                        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZS0tSG80MWNvRGZQclRMOEF3SmhmZkRtd2Y2U1Fua1pnX0RwelRsZTRUOUpJbXkzNnpUNFh0NE9Zb0c2dm43cGlWcUYwa3BQRjVYSl9qcVJLZkFaak51U2xVdDV0LUFrRXRnakFlWk9RUWloZTBOMTdvVFRadUJDdVhuMGtCSjEyU1Y0U0V2WlJTVlNZcVFfanFNb2UwcmhBbWs5Q01UT21SUHF2d1kzVXR0UVlOS05tM3JVdUFGMWE1NzhYNWo2RDlaRFp3d2R6d2gwMXJrTEJZLXM?oc=5",
+                        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOclNvRXdRMjg3cE9Jd2VjUi1LRlpobFMwY3JIaTgtOHYxU0lEbVdJV3p6UmM2RWJ3SmxVWkdRSnc1T0NaOXh4SzJLbEVGVGxXWWxDSDRjYWlJNl8wV1lkRnZEMTlJb1dReWRVb1d0V19PSk5rc19lZWlPalh3Y2hxcUJNTmt1UWZ5emdLcnI5X05tWTU4VHVmSDNTMnVzZzdBOFdNRkt1UTZOcS1oOWxBTEp6UEc5RDVsZG1XRjdYdnhDZw?oc=5",
                         "date": "TradingView・Mon, 07 Dec 2026"
                       },
                       {
@@ -94728,9 +94752,9 @@
                     "date": "SEC Filings / Yahoo Finance (SPCX)"
                   },
                   {
-                    "title": "TSLA Stock Falls, SPCX Shares Rise After Elon Musk’s Companies Scrap Merger Plans Over Valuation - TradingView",
-                    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPVHREVkZFX0lMUzY5UFlPSTNOVFppSzJyZzUxY2FPektWTjdCWDZRUDJwQUZEZDJGU3BGQl9wUVNsMVBqdGpjcTBaVEhIVHpqejN0bTZVOVEyQXdtdHNyQ1dvMGFMNkl6bnd0MjByU3lKd00zaGU4eTR4dkUwTnVRTnhQZXVKYzZpUUd4VktQN05wTmVfM2V2THhqOTFTcFdzRzQyZjdIaFlncGJuSTZXMVNpS1J6b1lMbTVtRkVRSW9JdmxRT2ladGxjVi1QeEZ2N21SUlhLRGR4WkE2TExFcm9hcDFGTmJZVVBB?oc=5",
-                    "date": "TradingView・Mon, 07 Dec 2026"
+                    "title": "SpaceX（SPCX）2027年股價預測：SPCX股票現在值得買嗎？ - TOP1markets",
+                    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOam5uZThBa3lrTnJPQ1MxRF9ZVE1EWDRTcXFGcEpIMmRvbE5vQUltYmpoRUI1aGxwWi1Ka0Z0RktNSUNFSnVlMXBvZ2xzSk8zZVA5X3NnMjJZTm9WanNRVjVUalgyakM1ZUVtUnRWWUlubTZneDJZV29uTThNaTBMSW5xeUQtalk4OHpF?oc=5",
+                    "date": "TOP1markets・Tue, 08 Dec 2026"
                   }
                 ],
                 "bearish": [
@@ -94767,24 +94791,24 @@
                     "label": "📰 產業與個股新聞時事 (附來源連結)",
                     "bullish": [
                       {
+                        "title": "SpaceX（SPCX）2027年股價預測：SPCX股票現在值得買嗎？ - TOP1markets",
+                        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOam5uZThBa3lrTnJPQ1MxRF9ZVE1EWDRTcXFGcEpIMmRvbE5vQUltYmpoRUI1aGxwWi1Ka0Z0RktNSUNFSnVlMXBvZ2xzSk8zZVA5X3NnMjJZTm9WanNRVjVUalgyakM1ZUVtUnRWWUlubTZneDJZV29uTThNaTBMSW5xeUQtalk4OHpF?oc=5",
+                        "date": "TOP1markets・Tue, 08 Dec 2026"
+                      },
+                      {
                         "title": "TSLA Stock Falls, SPCX Shares Rise After Elon Musk’s Companies Scrap Merger Plans Over Valuation - TradingView",
-                        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPVHREVkZFX0lMUzY5UFlPSTNOVFppSzJyZzUxY2FPektWTjdCWDZRUDJwQUZEZDJGU3BGQl9wUVNsMVBqdGpjcTBaVEhIVHpqejN0bTZVOVEyQXdtdHNyQ1dvMGFMNkl6bnd0MjByU3lKd00zaGU4eTR4dkUwTnVRTnhQZXVKYzZpUUd4VktQN05wTmVfM2V2THhqOTFTcFdzRzQyZjdIaFlncGJuSTZXMVNpS1J6b1lMbTVtRkVRSW9JdmxRT2ladGxjVi1QeEZ2N21SUlhLRGR4WkE2TExFcm9hcDFGTmJZVVBB?oc=5",
+                        "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOdWcwUFhCQlFseEJHaGhWZG1TcXZQMmdDdUZVdnVDSmxmNHFwYjY1VEhLRDdHaEFjSVBMb0FrUFB3N3BlYzVBWklSZzZZWDBmOWRZTmZLeGtfdEpxbVo3N2c5X0otaVk3OEhMVEpqUTNJWVlzSXpqM2FGNEwySkx3Y0Z5ZzZCWFFMNjVQZl9uM3pMYTd1cmN1TTkyX0FrcWJJODA5SUg1QTlHSlBLRXlvTi1EcUprTDVWQ0JxWmFHRUw5U01ELWp3MTZnMFdNZEhkeGJqWnlZMjBXS0RoX1JCTnV0WU9EYVZxOWhVVEd0WmNnUUJ2SFdYbVFRZm91VWRSTmlmWA?oc=5",
                         "date": "TradingView・Mon, 07 Dec 2026"
                       },
                       {
-                        "title": "《大行》富瑞：SpaceX(SPCX.US)與特斯拉合併談判終止 維持「買入」評級 - AAstocks",
-                        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNDBoNFlkeW92dGlGV3lTaGZyb1BibC1ObTBpRVZwaDFMeXA2TUdNM3R5a0xxQ3pKUUZoTEhQRGlGY3NkRVZIcjBGeTU3WEdRN0xGeXhLU2xOX3lzOHhzN3N6QXVKek1wOGkxU2ljODljMXRrQVRVaE5Yd0Q2OVpobzFNb0tGejE0a2EzMDctT3VjZllMaGFQbWtYaTJoLUZmcVE?oc=5",
+                        "title": "《大行》大摩：SpaceX(SPCX.US)與特斯拉(TSLA.US)終止合併談判 估值爭議為主因 - AAstocks",
+                        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOalprVHNURmFiOFJHNkdoNklhYTdZYWhKcmJOLXA3Uk5mWVZ5RXV0dWRJZW5nVjJ6S3BuTmhsaVVtN2liWnpyTnVVVEVEVkVLTDJWYWZaRG16bmZUbEd3S2duUDJjVzV3djFDa2Fsazk5VjZVd2xvWDlKdFRBQlQ0ZGNjOE5yY0FNWEFXOHNlcGU1UG5yRnB4cjE5ZUtGUHdHbnc?oc=5",
                         "date": "AAstocks・Tue, 08 Dec 2026"
                       },
                       {
                         "title": "馬斯克也有過不了的關！《巴隆週刊》解讀特斯拉、SpaceX合併破局 - Yahoo股市",
                         "url": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxOZDVXcTV5T3RRTTE1SUNBUnRHbER0M0N0d0FoMHEzNFRZRXVLT0tYblFLb01aSjhYSWIzZ3h2ek1GRVdmTmduWHV4Z0pBa1lkV1NGRF9TLUs3UzlwQUpwZjFUMGVGZjZLQ3lHVDFzYUptOWM4V002alNjUjdxXzAyY19kYnNZRW8yazNCUGEwRFdkNnVDbGwwbEdxODdzWTk0QkpOekFzanJMTktCY0toUFVfazVONWRhQjc3R3pZaHBqS3VxR25hZ1BxTnA2YTA5VE05aEo1cjc1bjM5Sm40ZFZ2akVLallnb1loMlNFNnVtU0hYUUQzbjRIT3pDN3J6b0daVlNtZEttMklTMmQxWEhpbV9kYkNraUhVMGJmV3RVWk4wcHdyRVdlV01VUWdfaE1FTmc0X3RzYjR0WkQyamVFSGFXbVRlZVlBMktRal95TjVQeHZKb3dYUi1oVXpOQkRhRjd2N2poYTlSeDhhN0JZcHlYdVZEc3Mw?oc=5",
                         "date": "Yahoo股市・Mon, 07 Dec 2026"
-                      },
-                      {
-                        "title": "SpaceX CDR (CAD Hedged)(SPCX) Stock Price Today | Quotes & News - Moomoo",
-                        "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNNUNuaktRcG0xckhMTjZucHJXQjlQQ01vcEI1Wnh5ZVhOZkIxb3RPZ2k3N2dIWlJWLTB4c2IzdWVvUWRCcUVXcmVWS0JZTDhQdms5c2RiUTVpdG41VldzN1RTTUMzbVhlcUY2OHJsTWNjNzlPdjNYUVFORWtwejFQV2hXcUFxZlQ2VE9lUUJYTURqa05HR2hLN1lWMUxLeDBMUElQYjhRR3hEcVdOMG1BLVdJVFliY0NrRk1FdXZKaFBtZU9nUzhoXzhvOFhCQXVKQ3dIZ3ppRWJkTlFacXpZX3R5OTZfb2ZlODBpUG8zcUJuSnpWcGpjVURVWXZhR25mOThEWVE5QUZtNTlWMjdqNFUxQXRCLWV6cUJ3bHdqcGFZbFUtNmdqT285Yy1uZW5PV1VramRHLXRrQU0?oc=5",
-                        "date": "Moomoo・Fri, 04 Dec 2026"
                       }
                     ],
                     "bearish": [
@@ -94927,7 +94951,7 @@
                 },
                 {
                   "date": "2026-01-16",
-                  "close": 1032.16
+                  "close": 1032.15
                 },
                 {
                   "date": "2026-01-20",
@@ -98132,9 +98156,9 @@
                         "date": "AAstocks・Tue, 08 Dec 2026"
                       },
                       {
-                        "title": "S&P 500, Nasdaq End Lower, Pulled Down By Weakness In Nvidia, Tesla — NVDA, TSLA, SPCX, MSFT In Focus - TradingView",
-                        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQdXFLYXgxaG9mZ3M5Q1ZaTHRRcmRQckdIaGdGSVlkb0w5MzZtMGtCMUM5VlpzSHJXODZzV3FtSjBjX0xmTG8yM09ncXpJM0h4Wmgxay1uaU05ZW9qQ1pudDhDMDdUcEh2SElaMDBhUVNHVWNvNEo5YmowaVI2Z2FtSVhQWWwyWGZqRGhrVk1HOW1adHJQaFNxSFBOZnBGcEpQa1F2b1RxcWpLVmpRMjFmLV9GMVNBelNrNkhwenVFbVdabzdyTm1GUGZWSDN1MVZSakN6R0NuVm1OTzJjcThUS0l0VFJmMi1q?oc=5",
-                        "date": "TradingView・Tue, 08 Dec 2026"
+                        "title": "馬斯克也有過不了的關！《巴隆週刊》解讀特斯拉、SpaceX合併破局 - Yahoo股市",
+                        "url": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxOZDVXcTV5T3RRTTE1SUNBUnRHbER0M0N0d0FoMHEzNFRZRXVLT0tYblFLb01aSjhYSWIzZ3h2ek1GRVdmTmduWHV4Z0pBa1lkV1NGRF9TLUs3UzlwQUpwZjFUMGVGZjZLQ3lHVDFzYUptOWM4V002alNjUjdxXzAyY19kYnNZRW8yazNCUGEwRFdkNnVDbGwwbEdxODdzWTk0QkpOekFzanJMTktCY0toUFVfazVONWRhQjc3R3pZaHBqS3VxR25hZ1BxTnA2YTA5VE05aEo1cjc1bjM5Sm40ZFZ2akVLallnb1loMlNFNnVtU0hYUUQzbjRIT3pDN3J6b0daVlNtZEttMklTMmQxWEhpbV9kYkNraUhVMGJmV3RVWk4wcHdyRVdlV01VUWdfaE1FTmc0X3RzYjR0WkQyamVFSGFXbVRlZVlBMktRal95TjVQeHZKb3dYUi1oVXpOQkRhRjd2N2poYTlSeDhhN0JZcHlYdVZEc3Mw?oc=5",
+                        "date": "Yahoo股市・Mon, 07 Dec 2026"
                       }
                     ],
                     "bearish": [
@@ -116334,7 +116358,7 @@
                 },
                 {
                   "date": "2026-06-23",
-                  "close": 370.35
+                  "close": 370.34
                 },
                 {
                   "date": "2026-06-24",
@@ -130692,7 +130716,7 @@
                 },
                 {
                   "date": "2026-06-29",
-                  "close": 651.33
+                  "close": 651.32
                 },
                 {
                   "date": "2026-06-30",
@@ -154565,7 +154589,7 @@
                 },
                 {
                   "date": "2026-02-19",
-                  "close": 275.45
+                  "close": 275.44
                 },
                 {
                   "date": "2026-02-20",
@@ -169896,7 +169920,7 @@
                 },
                 {
                   "date": "2026-01-29",
-                  "close": 1446.3
+                  "close": 1446.29
                 },
                 {
                   "date": "2026-01-30",
@@ -170144,7 +170168,7 @@
                 },
                 {
                   "date": "2026-04-29",
-                  "close": 1390.45
+                  "close": 1390.44
                 },
                 {
                   "date": "2026-04-30",
@@ -238643,7 +238667,7 @@
                 },
                 {
                   "date": "2025-12-26",
-                  "close": 2313.05
+                  "close": 2313.04
                 },
                 {
                   "date": "2025-12-29",
@@ -253066,7 +253090,7 @@
                 },
                 {
                   "date": "2026-02-27",
-                  "close": 478.31
+                  "close": 478.32
                 },
                 {
                   "date": "2026-03-02",
@@ -274234,7 +274258,7 @@
                 },
                 {
                   "date": "2026-03-30",
-                  "close": 131.06
+                  "close": 131.05
                 },
                 {
                   "date": "2026-03-31",
@@ -355186,7 +355210,7 @@
                 },
                 {
                   "date": "2026-04-14",
-                  "close": 1359.34
+                  "close": 1359.33
                 },
                 {
                   "date": "2026-04-15",
@@ -411126,7 +411150,7 @@
                 },
                 {
                   "date": "2026-05-01",
-                  "close": 295.63
+                  "close": 295.64
                 },
                 {
                   "date": "2026-05-04",
@@ -504515,7 +504539,7 @@
                 },
                 {
                   "date": "2026-05-27",
-                  "close": 544.03
+                  "close": 544.04
                 },
                 {
                   "date": "2026-05-28",
@@ -520586,7 +520610,7 @@
                 },
                 {
                   "date": "2026-02-23",
-                  "close": 258.61
+                  "close": 258.6
                 },
                 {
                   "date": "2026-02-24",
@@ -522768,7 +522792,7 @@
                 },
                 {
                   "date": "2026-02-05",
-                  "close": 289.86
+                  "close": 289.87
                 },
                 {
                   "date": "2026-02-06",
@@ -544618,7 +544642,7 @@
                 },
                 {
                   "date": "2025-12-16",
-                  "close": 660.05
+                  "close": 660.04
                 },
                 {
                   "date": "2025-12-17",
@@ -578173,7 +578197,7 @@
                 },
                 {
                   "date": "2026-04-27",
-                  "close": 825.8
+                  "close": 825.81
                 },
                 {
                   "date": "2026-04-28",
@@ -626485,7 +626509,7 @@
                 },
                 {
                   "date": "2026-04-15",
-                  "close": 188.41
+                  "close": 188.4
                 },
                 {
                   "date": "2026-04-16",
@@ -648085,7 +648109,7 @@
                 },
                 {
                   "date": "2026-01-05",
-                  "close": 610.91
+                  "close": 610.9
                 },
                 {
                   "date": "2026-01-06",
@@ -666834,7 +666858,7 @@
                 },
                 {
                   "date": "2026-03-16",
-                  "close": 970.09
+                  "close": 970.1
                 },
                 {
                   "date": "2026-03-17",
@@ -666918,7 +666942,7 @@
                 },
                 {
                   "date": "2026-04-15",
-                  "close": 1037.61
+                  "close": 1037.62
                 },
                 {
                   "date": "2026-04-16",
@@ -667250,7 +667274,7 @@
                 },
                 {
                   "date": "2026-08-13",
-                  "close": 1063.34
+                  "close": 1063.35
                 },
                 {
                   "date": "2026-08-14",
@@ -682232,7 +682256,7 @@
                 },
                 {
                   "date": "2026-02-04",
-                  "close": 308.25
+                  "close": 308.26
                 },
                 {
                   "date": "2026-02-05",
@@ -726054,7 +726078,6 @@
   ],
   "tw_chips_visual": {
     "ymds": [
-      "20261124",
       "20261125",
       "20261126",
       "20261127",
@@ -726063,10 +726086,10 @@
       "20261202",
       "20261203",
       "20261204",
-      "20261207"
+      "20261207",
+      "20261208"
     ],
     "dates": [
-      "11/24",
       "11/25",
       "11/26",
       "11/27",
@@ -726075,10 +726098,10 @@
       "12/02",
       "12/03",
       "12/04",
-      "12/07"
+      "12/07",
+      "12/08"
     ],
     "foreign_buy": [
-      -503.9,
       -1236.55,
       -491.81,
       -296.28,
@@ -726087,10 +726110,10 @@
       -2.67,
       343.77,
       -412.18,
-      -107.07
+      -107.07,
+      -249.46
     ],
     "trust_buy": [
-      97.63,
       550.35,
       212.13,
       85.21,
@@ -726099,10 +726122,10 @@
       49.14,
       92.32,
       74.05,
-      -67.25
+      -67.25,
+      -50.54
     ],
     "dealer_buy": [
-      -810.25,
       -128.33,
       128.65,
       -1.95,
@@ -726111,10 +726134,10 @@
       -56.95,
       72.3,
       -49.21,
-      -32.46
+      -32.46,
+      18.16
     ],
     "margin_balance": [
-      4535.05,
       4341.38,
       4344.84,
       4301.72,
@@ -726123,10 +726146,10 @@
       4341.8,
       4378.92,
       4369.81,
-      4276.41
+      4276.41,
+      null
     ],
     "otc_margin_balance": [
-      1288.47,
       1278.78,
       1296.88,
       1300.04,
@@ -726135,10 +726158,10 @@
       1312.46,
       1338.54,
       1336.33,
-      1325.48
+      1325.48,
+      null
     ],
     "twse_only_margin_rate": [
-      162.07,
       151.61,
       159.67,
       158.41,
@@ -726147,10 +726170,10 @@
       168.53,
       175.55,
       169.67,
-      159.44
+      159.44,
+      null
     ],
     "short_balance": [
-      18.66,
       16.94,
       17.36,
       18.48,
@@ -726159,7 +726182,8 @@
       20.23,
       20.64,
       21.15,
-      20.12
+      20.12,
+      null
     ]
   },
   "mops_general": []
