@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25 10:39:37 CST",
+  "last_updated": "2026-12-25 11:20:14 CST",
   "index_constituents": {
     "tw0050": [
       "0062",
@@ -1069,6 +1069,19 @@
   ],
   "high_impact_news": [
     {
+      "category": "tech_giants",
+      "category_label": "⚡ 科技巨頭與市場大事",
+      "title": "新加坡政府出手！控走私輝達晶片至中國 將對Megaspeed提起刑事訴訟",
+      "source": "Yahoo新聞",
+      "date": "12/25 10:44",
+      "ts": 1798166676,
+      "url": "https://news.google.com/rss/articles/CBMijgNBVV95cUxNdl9mb2VHTTZJT2l0MlN3c1dKRkRrZ1NjX3B4MEI4X1p5bVI5VTJEQXdfV2doWlQzZzdZSW9PQ0ZIRHdaSmN6NGFfNkh5TVFkM19LblJ5OHFxMldZUlRZWUN1cUtkMWtmVVJfUXJoWWRTOUd4blphSGVZQVNaeDZ4eUNOQUFkbmFVZ0MtTDlIVFNNX1FqS0ZqTlloSkEybXF5TThSUWZscmhOSVRRa1AteVF5ci1NR2NhdVd1VEhvQUtZaHVsTkZRTkdlUDVuY20xWGJVRFc1ZlAzdFp6N0hsLU4zWlQyazE1aXJKcXg1VHQyZVJXZmZHMV9BX1pqVXZ4ekRDNXNWQkRVYmlrOUoxb0IwYjBIM21lS18wYTFuWDVxcVZvX2xuUm83Sk1tZk1WS2czaGktSjlOLVBrR2YzX3VKZGtudFJTeHRoV2thNHdoZHJsTnFKaWRwdG5rbUlfRTN5bUVkOFVkS0xhUzF2bWV0dnVoUS1Jb3NHdWwwakhmY3lCWjQwNjNMT3Mzdw?oc=5",
+      "related_symbols": [
+        "NVDA",
+        "^SOX"
+      ]
+    },
+    {
       "category": "us_gov",
       "category_label": "🇺🇸 美國政經與聯準會",
       "title": "聯準會升息、美債還能買嗎？ 國銀：可分批鎖利",
@@ -1080,19 +1093,6 @@
         "^TNX",
         "US2Y",
         "^GSPC"
-      ]
-    },
-    {
-      "category": "tech_giants",
-      "category_label": "⚡ 科技巨頭與市場大事",
-      "title": "新加坡政府出手！控走私輝達晶片至中國 將對Megaspeed提起刑事訴訟",
-      "source": "三立新聞",
-      "date": "12/25 10:31",
-      "ts": 1798165867,
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1lRV9LaXJIaFJfTDd0bW9TVndXQk0zT1RzYVYxZXoxSklORE9yUENBNjY1QUJIby1qaDRDeVBiMFRzR055aDNDeFhrOA?oc=5",
-      "related_symbols": [
-        "NVDA",
-        "^SOX"
       ]
     },
     {
@@ -1132,6 +1132,20 @@
       "related_symbols": [
         "NVDA",
         "^SOX"
+      ]
+    },
+    {
+      "category": "tech_giants",
+      "category_label": "⚡ 科技巨頭與市場大事",
+      "title": "美台聯手追查晶片走私 美超微員工涉轉運輝達禁令晶片至中國",
+      "source": "商傳媒 - SUN MEDIA",
+      "date": "12/25 09:52",
+      "ts": 1798163578,
+      "url": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxNVW9IRFJ2NjcwNDB6ZTFTc2Q3UWwtSWk4aFN3NmZTOC1fRTJneEJ2Rm1wNWpBN0tuN01Ycl93eENaSVlsNUFXaVFsNGU4NC1JR3BKMU9HamhNZVZuWE9zZkx0emtWZE1FQ3JLX3B1T2JScTlCeTNPVWY0VmRTUEZ2Nl94M0tSanNLcTRiTnJ6QkFQM21qRTc3TkJ4X2VZTDNzd21YR3p0RGE4VFdvc0R4cjYtdUt0ZTNxeVpobmdBQ0FEcDRId0VaNWhBWl8zcDM0ZWhQTnl0dFlpUVMtZjZOX2pHdWM5MFk4cmJuV29CZkNueVkzdnF1ZzJld1RDYkhRYTBiUUJnakJ5QlNDUUYtSm4zQk5ucU1hWW5RNHRzdHBqRldiS1lnQVJ1WnpjRGJlM1FJSWI2dF82OVNQWkxZTEd0WU00N1B2Vmhidkw0YnowdFlCaUtDak9leER5N0puZ0JYWWM5UWVtbTRfLXBTNTZzaE9fV3NjbDI2Z1lMU2J3N3o5MUJwZlVVc0dkRk51OW1RYTAyTC1DV2xhNnBDT2t4TjE4OHlBZjBr?oc=5",
+      "related_symbols": [
+        "NVDA",
+        "^SOX",
+        "AMD"
       ]
     },
     {
@@ -1208,6 +1222,20 @@
     {
       "category": "us_gov",
       "category_label": "🇺🇸 美國政經與聯準會",
+      "title": "美中貿易休戰延長美股多收紅！川普預告簽晶片管制法案拖累費半",
+      "source": "Yahoo股市",
+      "date": "12/25 06:15",
+      "ts": 1798150543,
+      "url": "https://news.google.com/rss/articles/CBMirANBVV95cUxNZjFQVlBDU2JuLXp5TUNINE9CZV9lOEJkQTRXQ1B0RVRRMUZpaWVXVVhQVUdzVWJYRi1GcVlld3lUWlRYM204VzU1cXUwalNmVjFkVzlocmpQODVKVW9QY012Qk4xcVNpb0s1dXhtckNkenZZQU9rTmlTY0V4NS1PaGVZU19RdHdBb05peEgwczdDLU1qLXVXSlotdWdhVGtSeGRNR0UxSFBXNGhkVnZhOVluei0yanJmUTFtNXNPbDE2c283bTYwZWVMejJvcGxDdTBpTkgyM3g4R2hUMjZiVkd5S1pIRTBSRXI2Z2t0TzBGbWFzV0FpYzEtT2N3SHZFMFNpQmgxc0gxWnJPMTZZZEhYdXNSSWV5ZnJNR2RjRmV6SDllRGkyYllCVGRaRnZ0ZjlBa1VWajNNdGpMV09zNWNLek41ajBDWDZYenIxZHFJa3dSYm5jd2xsWWJlWW9MQUxaTS1EaTA4TmNBQkhZWk5YSHVnRW1PVnpJdmZDUHlRa29oeF9SX1ZaUHE1ZWliLXZsYW1RUnR0cEZvVk9qY05wNlZwTUJhZDhsLQ?oc=5",
+      "related_symbols": [
+        "^GSPC",
+        "^NDX",
+        "DX-Y.NYB"
+      ]
+    },
+    {
+      "category": "us_gov",
+      "category_label": "🇺🇸 美國政經與聯準會",
       "title": "美股收盤》川普稱將簽晶片管制法案！費半轉跌 台積電ADR走低",
       "source": "自由財經",
       "date": "12/25 06:01",
@@ -1247,33 +1275,6 @@
         "TSM",
         "^GSPC",
         "^NDX"
-      ]
-    },
-    {
-      "category": "tech_giants",
-      "category_label": "⚡ 科技巨頭與市場大事",
-      "title": "申報文件露餡…中企狂買輝達禁售晶片- 日報",
-      "source": "工商時報",
-      "date": "12/25 03:00",
-      "ts": 1798138800,
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBFTjZuY2dhdlNsM3ZuSXlkVWhqbV9kQlEzRUJWQjBobTVTYXJsZllIalU3cjVuN05WMzVKSktyWkZVUGlhQXkxRmZZQVlRYmw3X212a0VaNzg5Uy0wdkMw?oc=5",
-      "related_symbols": [
-        "NVDA",
-        "^SOX"
-      ]
-    },
-    {
-      "category": "us_gov",
-      "category_label": "🇺🇸 美國政經與聯準會",
-      "title": "美國第三季經濟成長衝上 4.3% 聯準會降息時程恐延後",
-      "source": "Yahoo股市",
-      "date": "12/25 00:55",
-      "ts": 1798131316,
-      "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxOVWRUWkZ1NVBrc1FVNzJodGpscm9jVTNEMnNncnlEMmpRaHc3eUVtaGVTeUNFV1FqM1RrOHYxWXd4aDEtcm44aUNHVHJkSWJzMVZ1Xzd3dW1MTGlZREtUX3BNRlFfVmVBdlFibzl0NVM1cFM0UUthQ05NMEhWTTRBd3JtMWYxcXNEWXpLXzd3dHluY1JPYnB5SHpqaFdlZGpldWQ1WEFPZnlkbzJscndaNmFKbFJrZ0Q2RDdrdGgyOVctTTJoUkt0ZEJXQ2NrczJGU3ctNjZOWTJCSnRLWlEwR1ZZOWlIWXlIdGpNRUpoWjZjMWIwSU12d2V3azRpeHpXYUtZV2x1d2RkeDV1ZVVqVTFSUHhvWUNwOThfbThZc2FLUE9iM1FrTU8wNUtYWkNMLXpIdGIxT3BDUTk3bS1Ddk9YQzAwRXRmTXpTVjJHNHQ3cnZWbUJMREhLdXZ1dw?oc=5",
-      "related_symbols": [
-        "^TNX",
-        "US2Y",
-        "^GSPC"
       ]
     },
     {
@@ -1350,6 +1351,20 @@
     {
       "category": "tw_gov",
       "category_label": "🇹🇼 台灣政府與監理政策",
+      "title": "ETF上市首日爆「自家倒貨」！　金管會證實接7封檢舉急追查",
+      "source": "ETtoday財經雲",
+      "date": "12/24 17:27",
+      "ts": 1798104420,
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1OQmZmVWNiWkFtMXh5YUtQQTZMVXlmTElBNWlWTXhYSGpZYmFSNlFWUmxVOUNWLU5KQUg3U3hLZkQ0WUo5bmtrRWktU2ZfemJZb0HSAVBBVV95cUxOSkZmM2xxRTdLVkdIcE9TbENBc3ZLMi1Zd1NEYy14clF5NVBWQzVMZEFQdS1FYnhERTVqVjRvRjBBNWl5M2ZNUG0zYjhxbzZFTQ?oc=5",
+      "related_symbols": [
+        "^TWII",
+        "^TWOII",
+        "TWD=X"
+      ]
+    },
+    {
+      "category": "tw_gov",
+      "category_label": "🇹🇼 台灣政府與監理政策",
       "title": "台股回檔央行升息引爆融資壓力 金管會緊盯國銀「這事」",
       "source": "壹蘋新聞網",
       "date": "12/24 16:48",
@@ -1360,20 +1375,6 @@
         "US2Y",
         "^GSPC",
         "^TWII"
-      ]
-    },
-    {
-      "category": "tw_gov",
-      "category_label": "🇹🇼 台灣政府與監理政策",
-      "title": "新青安1.75%銀行不想做？金管會急找37家約談：電子業搶錢排擠房貸",
-      "source": "udn房地產",
-      "date": "12/24 12:50",
-      "ts": 1798087827,
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5YUkZXX181UzlsREo1TnNIWjJWM3dqbDR0eEI1Q1N3RW12YkdwLTY2Tm9GX2ZTcl9MS0c3dldvcEVadFNVR2RGbE9HWVZkWDg0QUJXc2ZtUXI4bmcz0gFiQVVfeXFMTmdQZ0tDa2RNRXZBUzdVdWRNWVhlbUljY3UzOTBWazBsU3NrQk9tekZTR3Q5bHVybzQ1ZjYtSFRBMnR0NXhzYW96Zm5hUnVJSl9MMU95Q1hlSVdtMzYyTlNYSVE?oc=5",
-      "related_symbols": [
-        "^TWII",
-        "^TWOII",
-        "TWD=X"
       ]
     },
     {
@@ -20115,10 +20116,10 @@
       "name": "澳幣/美元 (AUD/USD)",
       "asset_type": "fx_rate",
       "future_group": null,
-      "price": 0.6519,
+      "price": 0.6518,
       "prev_close": 0.6503,
-      "change": 0.0016,
-      "change_pct": 0.25,
+      "change": 0.0015,
+      "change_pct": 0.23,
       "market_cap": 0,
       "ext_session": null,
       "intraday": [],
@@ -21161,7 +21162,7 @@
         },
         {
           "date": "2026-12-25",
-          "close": 0.6519
+          "close": 0.6518
         }
       ],
       "fundamentals": {
@@ -21182,10 +21183,10 @@
       "name": "美元/瑞士法郎 (USD/CHF)",
       "asset_type": "fx_rate",
       "future_group": null,
-      "price": 0.8625,
+      "price": 0.8626,
       "prev_close": 0.8654,
-      "change": -0.0029,
-      "change_pct": -0.34,
+      "change": -0.0028,
+      "change_pct": -0.32,
       "market_cap": 0,
       "ext_session": null,
       "intraday": [],
@@ -22228,7 +22229,7 @@
         },
         {
           "date": "2026-12-25",
-          "close": 0.8625
+          "close": 0.8626
         }
       ],
       "fundamentals": {
@@ -22249,9 +22250,9 @@
       "name": "美元/日圓 (USD/JPY)",
       "asset_type": "fx_rate",
       "future_group": null,
-      "price": 161.87,
+      "price": 161.88,
       "prev_close": 161.81,
-      "change": 0.06,
+      "change": 0.07,
       "change_pct": 0.04,
       "market_cap": 0,
       "ext_session": null,
@@ -23295,7 +23296,7 @@
         },
         {
           "date": "2026-12-25",
-          "close": 161.87
+          "close": 161.88
         }
       ],
       "fundamentals": {
@@ -23316,10 +23317,10 @@
       "name": "歐元/美元 (EUR/USD)",
       "asset_type": "fx_rate",
       "future_group": null,
-      "price": 1.0707,
+      "price": 1.0703,
       "prev_close": 1.0675,
-      "change": 0.0032,
-      "change_pct": 0.3,
+      "change": 0.0028,
+      "change_pct": 0.26,
       "market_cap": 0,
       "ext_session": null,
       "intraday": [],
@@ -24362,7 +24363,7 @@
         },
         {
           "date": "2026-12-25",
-          "close": 1.0707
+          "close": 1.0703
         }
       ],
       "fundamentals": {
@@ -24383,10 +24384,10 @@
       "name": "英鎊/美元 (GBP/USD)",
       "asset_type": "fx_rate",
       "future_group": null,
-      "price": 1.2782,
+      "price": 1.2783,
       "prev_close": 1.275,
-      "change": 0.0032,
-      "change_pct": 0.25,
+      "change": 0.0033,
+      "change_pct": 0.26,
       "market_cap": 0,
       "ext_session": null,
       "intraday": [],
@@ -25429,7 +25430,7 @@
         },
         {
           "date": "2026-12-25",
-          "close": 1.2782
+          "close": 1.2783
         }
       ],
       "fundamentals": {
@@ -25450,10 +25451,10 @@
       "name": "美元/人民幣 (USD/CNY)",
       "asset_type": "fx_rate",
       "future_group": null,
-      "price": 6.6805,
+      "price": 6.6808,
       "prev_close": 6.7052,
-      "change": -0.0247,
-      "change_pct": -0.37,
+      "change": -0.0244,
+      "change_pct": -0.36,
       "market_cap": 0,
       "ext_session": null,
       "intraday": [],
@@ -26496,7 +26497,7 @@
         },
         {
           "date": "2026-12-25",
-          "close": 6.6805
+          "close": 6.6808
         }
       ],
       "fundamentals": {
@@ -33824,10 +33825,10 @@
       "name": "澳幣/美元 (AUD/USD)",
       "asset_type": "fx_rate",
       "future_group": null,
-      "price": 0.6519,
+      "price": 0.6518,
       "prev_close": 0.6503,
-      "change": 0.0016,
-      "change_pct": 0.25,
+      "change": 0.0015,
+      "change_pct": 0.23,
       "market_cap": 0,
       "ext_session": null,
       "intraday": [],
@@ -34870,7 +34871,7 @@
         },
         {
           "date": "2026-12-25",
-          "close": 0.6519
+          "close": 0.6518
         }
       ],
       "fundamentals": {
@@ -34891,10 +34892,10 @@
       "name": "美元/瑞士法郎 (USD/CHF)",
       "asset_type": "fx_rate",
       "future_group": null,
-      "price": 0.8625,
+      "price": 0.8626,
       "prev_close": 0.8654,
-      "change": -0.0029,
-      "change_pct": -0.34,
+      "change": -0.0028,
+      "change_pct": -0.32,
       "market_cap": 0,
       "ext_session": null,
       "intraday": [],
@@ -35937,7 +35938,7 @@
         },
         {
           "date": "2026-12-25",
-          "close": 0.8625
+          "close": 0.8626
         }
       ],
       "fundamentals": {
@@ -35958,9 +35959,9 @@
       "name": "美元/日圓 (USD/JPY)",
       "asset_type": "fx_rate",
       "future_group": null,
-      "price": 161.87,
+      "price": 161.88,
       "prev_close": 161.81,
-      "change": 0.06,
+      "change": 0.07,
       "change_pct": 0.04,
       "market_cap": 0,
       "ext_session": null,
@@ -37004,7 +37005,7 @@
         },
         {
           "date": "2026-12-25",
-          "close": 161.87
+          "close": 161.88
         }
       ],
       "fundamentals": {
@@ -37025,10 +37026,10 @@
       "name": "歐元/美元 (EUR/USD)",
       "asset_type": "fx_rate",
       "future_group": null,
-      "price": 1.0707,
+      "price": 1.0703,
       "prev_close": 1.0675,
-      "change": 0.0032,
-      "change_pct": 0.3,
+      "change": 0.0028,
+      "change_pct": 0.26,
       "market_cap": 0,
       "ext_session": null,
       "intraday": [],
@@ -38071,7 +38072,7 @@
         },
         {
           "date": "2026-12-25",
-          "close": 1.0707
+          "close": 1.0703
         }
       ],
       "fundamentals": {
@@ -38092,10 +38093,10 @@
       "name": "英鎊/美元 (GBP/USD)",
       "asset_type": "fx_rate",
       "future_group": null,
-      "price": 1.2782,
+      "price": 1.2783,
       "prev_close": 1.275,
-      "change": 0.0032,
-      "change_pct": 0.25,
+      "change": 0.0033,
+      "change_pct": 0.26,
       "market_cap": 0,
       "ext_session": null,
       "intraday": [],
@@ -39138,7 +39139,7 @@
         },
         {
           "date": "2026-12-25",
-          "close": 1.2782
+          "close": 1.2783
         }
       ],
       "fundamentals": {
@@ -39159,10 +39160,10 @@
       "name": "美元/人民幣 (USD/CNY)",
       "asset_type": "fx_rate",
       "future_group": null,
-      "price": 6.6805,
+      "price": 6.6808,
       "prev_close": 6.7052,
-      "change": -0.0247,
-      "change_pct": -0.37,
+      "change": -0.0244,
+      "change_pct": -0.36,
       "market_cap": 0,
       "ext_session": null,
       "intraday": [],
@@ -40205,7 +40206,7 @@
         },
         {
           "date": "2026-12-25",
-          "close": 6.6805
+          "close": 6.6808
         }
       ],
       "fundamentals": {
@@ -41646,7 +41647,7 @@
         },
         {
           "date": "2026-05-12",
-          "close": 219.92
+          "close": 219.93
         },
         {
           "date": "2026-05-13",
@@ -49028,7 +49029,7 @@
         },
         {
           "date": "2026-05-06",
-          "close": 423.22
+          "close": 423.21
         },
         {
           "date": "2026-05-07",
@@ -51998,6 +51999,11 @@
                 "date": "TradingView・Wed, 23 Dec 2026"
               },
               {
+                "title": "蘋果(AAPL.US)是“消費級AI高速公路的收費員”：Ives重申400美元目標價，看17%上行空間作者智通財經 - Investing.com 香港 - 股市報價& 財經新聞",
+                "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBMUnpVN0VINFRNalY2VTZuV2VVSms5Vlpfd2RPbUdUYWFXMGV1N203MlR3WU5tSEIycmRZbjRVQzkzMXpaaXFNQjRtbkVnYV8xMDFQWk9JQl9lX2Y4RTllaWVRcHVCWWlxS3BmSy1CbHQ?oc=5",
+                "date": "Investing.com 香港 - 股市報價& 財經新聞・Fri, 25 Dec 2026"
+              },
+              {
                 "title": "Apple vs. Meta Platforms: Which AI Stock Has the Edge Right Now? - TradingView",
                 "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRzhkUlVXYkFOUGh6bXVpOGQyQTg5WF9EM0N5RWdONk9BS1JSUjNjcVlYckZ6ai00Nmp2eFBsT0NhS1NNcTRHX0xub1FPWDFVMy1hYURhd0NSaGNqNV9hUjFLTzhVWUZPVjZEaEpYaUZqbDAyb1hTdEtad3dNa0J6aWhSOE53eXZlUFUxS013eDM4Ym1LRG1PclFUZWlLUEVFbnZSTFJSdE5GTkVCR2tyak9OSk5MUlk?oc=5",
                 "date": "TradingView・Wed, 23 Dec 2026"
@@ -52006,11 +52012,6 @@
                 "title": "預測：到2027年底Apple股價會值這麼多 - Yahoo 財經",
                 "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNOVhqalctc1NFUDdCMy1NREh2RmJHOHkyWGc3dFdBUWVacXlldDczQmZFZ1RNNnEzUzlSb3NKcXR2UWgxZlZZZXJhZzVMMzFEZXY4Zk1tYktYNEJXRnpkeHFyVnZmVFZZX0U4eHdwOVNFa2E2eG9VRlRLbDBkQTVyOFZWNHJlZDJQbTNFdFJFanpleklrZjlkVVRDeXB0U1VseDZiczY5em9EU0ZqYkRzaFN3V055N0c2aVJ5ZzdhMERxSkxuYlJ2ODJrQkxLR2lUOGtJS3BxTUJSWEhaWWJNLXR3Z0ttX2g4N3JmUkduUmtPdHF0ckJXXzBTTQ?oc=5",
                 "date": "Yahoo 財經・Tue, 08 Dec 2026"
-              },
-              {
-                "title": "蘋果(AAPL.US)有望連漲四年！Yorkville Ives重申400美元目標價，看好消費者AI“收費站”定位作者智通財經 - Investing.com 香港 - 股市報價& 財經新聞",
-                "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9nTFM2YzVoU2RkQi1hMThyR3QybjJ0d1JLUkhuS01uMFh6X0dmUVVpN1g4a29sVUtGa3lBZ0lYY0Z2bnRyeFdnRFZ4d3djcGVKZ3JPbGdxck51cTZyNmo0ZVJWZGVFdTN4NU5YbzdRSjg?oc=5",
-                "date": "Investing.com 香港 - 股市報價& 財經新聞・Thu, 24 Dec 2026"
               }
             ],
             "bearish": [
@@ -71140,10 +71141,10 @@
       "name": "比特幣 (BTC)",
       "asset_type": "futures",
       "future_group": "crypto_assets",
-      "price": 49380.61,
+      "price": 49216.65,
       "prev_close": 46998.79,
-      "change": 2381.82,
-      "change_pct": 5.07,
+      "change": 2217.86,
+      "change_pct": 4.72,
       "market_cap": 0,
       "ext_session": null,
       "intraday": [],
@@ -72606,7 +72607,7 @@
         },
         {
           "date": "2026-12-25",
-          "close": 49418.4
+          "close": 49249.13
         }
       ],
       "fundamentals": {
@@ -72627,10 +72628,10 @@
       "name": "以太幣 (ETH)",
       "asset_type": "futures",
       "future_group": "crypto_assets",
-      "price": 1563.47,
+      "price": 1560.9,
       "prev_close": 1524.11,
-      "change": 39.36,
-      "change_pct": 2.58,
+      "change": 36.79,
+      "change_pct": 2.41,
       "market_cap": 0,
       "ext_session": null,
       "intraday": [],
@@ -74093,7 +74094,7 @@
         },
         {
           "date": "2026-12-25",
-          "close": 1563.7
+          "close": 1561.99
         }
       ],
       "fundamentals": {
@@ -85673,7 +85674,7 @@
                 },
                 {
                   "date": "2026-05-12",
-                  "close": 219.92
+                  "close": 219.93
                 },
                 {
                   "date": "2026-05-13",
@@ -87908,7 +87909,7 @@
                 },
                 {
                   "date": "2026-05-06",
-                  "close": 423.22
+                  "close": 423.21
                 },
                 {
                   "date": "2026-05-07",
@@ -89755,6 +89756,11 @@
                         "date": "TradingView・Wed, 23 Dec 2026"
                       },
                       {
+                        "title": "蘋果(AAPL.US)是“消費級AI高速公路的收費員”：Ives重申400美元目標價，看17%上行空間作者智通財經 - Investing.com 香港 - 股市報價& 財經新聞",
+                        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBMUnpVN0VINFRNalY2VTZuV2VVSms5Vlpfd2RPbUdUYWFXMGV1N203MlR3WU5tSEIycmRZbjRVQzkzMXpaaXFNQjRtbkVnYV8xMDFQWk9JQl9lX2Y4RTllaWVRcHVCWWlxS3BmSy1CbHQ?oc=5",
+                        "date": "Investing.com 香港 - 股市報價& 財經新聞・Fri, 25 Dec 2026"
+                      },
+                      {
                         "title": "Apple vs. Meta Platforms: Which AI Stock Has the Edge Right Now? - TradingView",
                         "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRzhkUlVXYkFOUGh6bXVpOGQyQTg5WF9EM0N5RWdONk9BS1JSUjNjcVlYckZ6ai00Nmp2eFBsT0NhS1NNcTRHX0xub1FPWDFVMy1hYURhd0NSaGNqNV9hUjFLTzhVWUZPVjZEaEpYaUZqbDAyb1hTdEtad3dNa0J6aWhSOE53eXZlUFUxS013eDM4Ym1LRG1PclFUZWlLUEVFbnZSTFJSdE5GTkVCR2tyak9OSk5MUlk?oc=5",
                         "date": "TradingView・Wed, 23 Dec 2026"
@@ -89763,11 +89769,6 @@
                         "title": "預測：到2027年底Apple股價會值這麼多 - Yahoo 財經",
                         "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNOVhqalctc1NFUDdCMy1NREh2RmJHOHkyWGc3dFdBUWVacXlldDczQmZFZ1RNNnEzUzlSb3NKcXR2UWgxZlZZZXJhZzVMMzFEZXY4Zk1tYktYNEJXRnpkeHFyVnZmVFZZX0U4eHdwOVNFa2E2eG9VRlRLbDBkQTVyOFZWNHJlZDJQbTNFdFJFanpleklrZjlkVVRDeXB0U1VseDZiczY5em9EU0ZqYkRzaFN3V055N0c2aVJ5ZzdhMERxSkxuYlJ2ODJrQkxLR2lUOGtJS3BxTUJSWEhaWWJNLXR3Z0ttX2g4N3JmUkduUmtPdHF0ckJXXzBTTQ?oc=5",
                         "date": "Yahoo 財經・Tue, 08 Dec 2026"
-                      },
-                      {
-                        "title": "蘋果(AAPL.US)有望連漲四年！Yorkville Ives重申400美元目標價，看好消費者AI“收費站”定位作者智通財經 - Investing.com 香港 - 股市報價& 財經新聞",
-                        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9nTFM2YzVoU2RkQi1hMThyR3QybjJ0d1JLUkhuS01uMFh6X0dmUVVpN1g4a29sVUtGa3lBZ0lYY0Z2bnRyeFdnRFZ4d3djcGVKZ3JPbGdxck51cTZyNmo0ZVJWZGVFdTN4NU5YbzdRSjg?oc=5",
-                        "date": "Investing.com 香港 - 股市報價& 財經新聞・Thu, 24 Dec 2026"
                       }
                     ],
                     "bearish": [
@@ -100492,18 +100493,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "力旺電子股份有限公司",
+                "full_name": "力旺",
                 "sector": "電子科技",
                 "industry": "半導體",
-                "chairman": "徐清祥",
-                "gm": "待委任",
-                "spokesman": "盧俊宏",
-                "tax_id": "70784292",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": "嵌入式非揮發記憶體IP授權及技術服務",
                 "business_source": "tw_yahoo_profile",
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O) / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
+                "source": "TradingView / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
               },
               "news_sentiment": {
                 "bullish": [
@@ -101570,18 +101571,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "&#20870;星科技股份有限公司",
+                "full_name": "M31",
                 "sector": "科技服務",
                 "industry": "套裝軟體",
-                "chairman": "陳慧玲",
-                "gm": "張原燻",
-                "spokesman": "陳芓澐",
-                "tax_id": "53621915",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": "矽智財授權金及權利金",
                 "business_source": "tw_yahoo_profile",
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O) / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
+                "source": "TradingView / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
               },
               "news_sentiment": {
                 "bullish": [
@@ -113623,18 +113624,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "群聯電子股份有限公司",
+                "full_name": "群聯",
                 "sector": "電子科技",
                 "industry": "電子生產設備",
-                "chairman": "顏暐駩",
-                "gm": "馬中迅",
-                "spokesman": "於志強",
-                "tax_id": "12649951",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": null,
                 "business_source": null,
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O)"
+                "source": "TradingView"
               },
               "news_sentiment": {
                 "bullish": [
@@ -114701,18 +114702,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "譜瑞科技股份有限公司",
+                "full_name": "譜瑞-KY",
                 "sector": "電子科技",
                 "industry": "半導體",
-                "chairman": "趙捷",
-                "gm": "曲明",
-                "spokesman": "趙捷",
-                "tax_id": "28422591",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": "高速訊號傳輸介面及顯示與觸控晶片之研發設計及銷售",
                 "business_source": "tw_yahoo_profile",
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O) / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
+                "source": "TradingView / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
               },
               "news_sentiment": {
                 "bullish": [
@@ -126775,18 +126776,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "威剛科技股份有限公司",
+                "full_name": "威剛",
                 "sector": "電子科技",
                 "industry": "電腦週邊設備",
-                "chairman": "陳立白",
-                "gm": "陳玲娟",
-                "spokesman": "林明慧",
-                "tax_id": "12861019",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": "電子零組件製造業",
                 "business_source": "tw_yahoo_profile",
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O) / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
+                "source": "TradingView / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
               },
               "news_sentiment": {
                 "bullish": [
@@ -129059,18 +129060,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "鈺創科技股份有限公司",
+                "full_name": "鈺創",
                 "sector": "電子科技",
                 "industry": "半導體",
-                "chairman": "盧超群",
-                "gm": "鄧茂松",
-                "spokesman": "蔡婷婷",
-                "tax_id": "22099694",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": "研發、開發、生產、製造、測試、銷售半導體裝置。",
                 "business_source": "tw_yahoo_profile",
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O) / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
+                "source": "TradingView / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
               },
               "news_sentiment": {
                 "bullish": [
@@ -130745,7 +130746,7 @@
                 },
                 {
                   "date": "2026-06-29",
-                  "close": 651.32
+                  "close": 651.33
                 },
                 {
                   "date": "2026-06-30",
@@ -133563,18 +133564,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "晶呈科技股份有限公司",
+                "full_name": "晶呈科技",
                 "sector": "基礎原物料",
                 "industry": "綜合化工",
-                "chairman": "陳亞理",
-                "gm": "陳亞理",
-                "spokesman": "張永宏",
-                "tax_id": "53278617",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": "精密化學品之生產製造與銷售",
                 "business_source": "tw_yahoo_profile",
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O) / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
+                "source": "TradingView / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
               },
               "news_sentiment": {
                 "bullish": [
@@ -137946,18 +137947,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "弘塑科技股份有限公司",
+                "full_name": "弘塑",
                 "sector": "電子科技",
                 "industry": "電子生產設備",
-                "chairman": "張鴻泰",
-                "gm": "鍾時俊",
-                "spokesman": "梁勝銓",
-                "tax_id": "84355899",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": "半導體及積體電路製造設備之工程承包、製造、買賣及維修工程。",
                 "business_source": "tw_yahoo_profile",
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O) / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
+                "source": "TradingView / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
               },
               "news_sentiment": {
                 "bullish": [
@@ -141202,18 +141203,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "均華精密工業股份有限公司",
+                "full_name": "均華",
                 "sector": "工業製造",
                 "industry": "工業機械",
-                "chairman": "梁又文",
-                "gm": "石敦智",
-                "spokesman": "石敦智",
-                "tax_id": "53186146",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": "機械設備製造業",
                 "business_source": "tw_yahoo_profile",
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O) / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
+                "source": "TradingView / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
               },
               "news_sentiment": {
                 "bullish": [
@@ -142280,18 +142281,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "均豪精密工業股份有限公司",
+                "full_name": "均豪",
                 "sector": "電子科技",
                 "industry": "電腦週邊設備",
-                "chairman": "陳政興",
-                "gm": "執行長：梁又文",
-                "spokesman": "梁又文",
-                "tax_id": "33838628",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": "半導體製程暨檢測設備之設計製造買賣業務",
                 "business_source": "tw_yahoo_profile",
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O) / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
+                "source": "TradingView / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
               },
               "news_sentiment": {
                 "bullish": [
@@ -143358,18 +143359,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "陽程科技股份有限公司",
+                "full_name": "陽程",
                 "sector": "工業製造",
                 "industry": "工業機械",
-                "chairman": "黃秋逢",
-                "gm": "黃秋逢",
-                "spokesman": "葉振祥",
-                "tax_id": "36049822",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": "CCL & PCB 自動化設備。",
                 "business_source": "tw_yahoo_profile",
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O) / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
+                "source": "TradingView / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
               },
               "news_sentiment": {
                 "bullish": [
@@ -151042,18 +151043,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "瑞耘科技股份有限公司",
+                "full_name": "瑞耘",
                 "sector": "電子科技",
                 "industry": "半導體",
-                "chairman": "呂學恆",
-                "gm": "呂學恆",
-                "spokesman": "呂學恆",
-                "tax_id": "16394917",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": "半導體零組件",
                 "business_source": "tw_yahoo_profile",
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O) / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
+                "source": "TradingView / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
               },
               "news_sentiment": {
                 "bullish": [
@@ -156517,18 +156518,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "環球晶圓股份有限公司",
+                "full_name": "環球晶",
                 "sector": "工業製造",
                 "industry": "工業機械",
-                "chairman": "徐秀蘭",
-                "gm": "Mark England",
-                "spokesman": "彭欣瑜",
-                "tax_id": "28113286",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": "半導體晶棒及晶圓之研發、設計與製造",
                 "business_source": "tw_yahoo_profile",
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O) / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
+                "source": "TradingView / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
               },
               "news_sentiment": {
                 "bullish": [
@@ -158684,18 +158685,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "合晶科技股份有限公司",
+                "full_name": "合晶",
                 "sector": "工業製造",
                 "industry": "工業機械",
-                "chairman": "焦平海",
-                "gm": "張憲元",
-                "spokesman": "鄒柏林",
-                "tax_id": "16138282",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": "半導體及其材料之研發、設計、製造、進出口及代理銷售等",
                 "business_source": "tw_yahoo_profile",
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O) / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
+                "source": "TradingView / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
               },
               "news_sentiment": {
                 "bullish": [
@@ -159762,18 +159763,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "中美矽晶製品股份有限公司",
+                "full_name": "中美晶",
                 "sector": "電子科技",
                 "industry": "半導體",
-                "chairman": "徐秀蘭",
-                "gm": "陳振乾",
-                "spokesman": "彭欣瑜",
-                "tax_id": "47238650",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": "太陽能晶錠 太陽能晶圓 太陽能電池 太陽能模組 太陽能發電系統",
                 "business_source": "tw_yahoo_profile",
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O) / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
+                "source": "TradingView / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
               },
               "news_sentiment": {
                 "bullish": [
@@ -165232,18 +165233,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "家登精密工業股份有限公司",
+                "full_name": "家登",
                 "sector": "工業製造",
                 "industry": "工業機械",
-                "chairman": "邱銘乾",
-                "gm": "林添瑞",
-                "spokesman": "朱佳琳",
-                "tax_id": "16406379",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": "光罩解決方案產品",
                 "business_source": "tw_yahoo_profile",
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O) / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
+                "source": "TradingView / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
               },
               "news_sentiment": {
                 "bullish": [
@@ -169577,18 +169578,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "聖暉工程科技股份有限公司",
+                "full_name": "聖暉*",
                 "sector": "電子科技",
                 "industry": "半導體",
-                "chairman": "梁進利",
-                "gm": "賴銘崑&王俊盛",
-                "spokesman": "梁鈞幃",
-                "tax_id": "52524653",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": "電子及生技醫藥等高科技產業無塵室機電.製程設施之設計與建造",
                 "business_source": "tw_yahoo_profile",
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O) / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
+                "source": "TradingView / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
               },
               "news_sentiment": {
                 "bullish": [
@@ -169683,18 +169684,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "信紘科技股份有限公司",
+                "full_name": "信紘科",
                 "sector": "工業製造",
                 "industry": "工業機械",
-                "chairman": "簡士堡",
-                "gm": "龔楚喬",
-                "spokesman": "林欣德",
-                "tax_id": "89728356",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": "高科技產業製程附屬設備及廠務系統之設計、製造、安裝及銷售。",
                 "business_source": "tw_yahoo_profile",
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O) / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
+                "source": "TradingView / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
               },
               "news_sentiment": {
                 "bullish": [
@@ -169868,7 +169869,7 @@
                 },
                 {
                   "date": "2026-01-29",
-                  "close": 1446.3
+                  "close": 1446.29
                 },
                 {
                   "date": "2026-01-30",
@@ -174071,18 +174072,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "世界先進積體電路股份有限公司",
+                "full_name": "世界",
                 "sector": "電子科技",
                 "industry": "半導體",
-                "chairman": "方略",
-                "gm": "尉濟時",
-                "spokesman": "黃惠蘭",
-                "tax_id": "84149358",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": "依客戶訂單與其提供之產品設計說明，從事製造與銷售積體電路。",
                 "business_source": "tw_yahoo_profile",
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O) / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
+                "source": "TradingView / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
               },
               "news_sentiment": {
                 "bullish": [
@@ -179505,18 +179506,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "閎康科技股份有限公司",
+                "full_name": "閎康",
                 "sector": "商業服務",
                 "industry": "Miscellaneous Commercial Services",
-                "chairman": "謝詠芬",
-                "gm": "施韋",
-                "spokesman": "施韋",
-                "tax_id": "79959286",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": null,
                 "business_source": null,
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O)"
+                "source": "TradingView"
               },
               "news_sentiment": {
                 "bullish": [
@@ -180583,18 +180584,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "宜特科技股份有限公司",
+                "full_name": "宜特",
                 "sector": "商業服務",
                 "industry": "Miscellaneous Commercial Services",
-                "chairman": "餘維斌",
-                "gm": "餘維斌",
-                "spokesman": "林榆桑",
-                "tax_id": "89845410",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": "積體電路之研究開發製作、分析預燒、測試業務",
                 "business_source": "tw_yahoo_profile",
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O) / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
+                "source": "TradingView / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
               },
               "news_sentiment": {
                 "bullish": [
@@ -181661,18 +181662,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "萬潤科技股份有限公司",
+                "full_name": "萬潤",
                 "sector": "工業製造",
                 "industry": "工業機械",
-                "chairman": "盧鏡來",
-                "gm": "歐承恩",
-                "spokesman": "盧慧萱",
-                "tax_id": "97015768",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": "機械設備製造業",
                 "business_source": "tw_yahoo_profile",
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O) / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
+                "source": "TradingView / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
               },
               "news_sentiment": {
                 "bullish": [
@@ -188205,18 +188206,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "信驊科技股份有限公司",
+                "full_name": "信驊",
                 "sector": "電子科技",
                 "industry": "半導體",
-                "chairman": "林鴻明",
-                "gm": "林鴻明",
-                "spokesman": "吳俐俐",
-                "tax_id": "27490748",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": "多媒體積體電路",
                 "business_source": "tw_yahoo_profile",
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O) / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
+                "source": "TradingView / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
               },
               "news_sentiment": {
                 "bullish": [
@@ -196948,18 +196949,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "旺矽科技股份有限公司",
+                "full_name": "旺矽",
                 "sector": "電子科技",
                 "industry": "電子生產設備",
-                "chairman": "葛長林",
-                "gm": "郭遠明",
-                "spokesman": "邱靖斐",
-                "tax_id": "89647050",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": "半導體測試零組件加工維修製造進出口買賣",
                 "business_source": "tw_yahoo_profile",
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O) / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
+                "source": "TradingView / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
               },
               "news_sentiment": {
                 "bullish": [
@@ -199115,18 +199116,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "中華精測科技股份有限公司",
+                "full_name": "精測",
                 "sector": "電子科技",
                 "industry": "半導體",
-                "chairman": "洪維國",
-                "gm": "黃水可",
-                "spokesman": "黃水可",
-                "tax_id": "27879121",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": null,
                 "business_source": null,
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O)"
+                "source": "TradingView"
               },
               "news_sentiment": {
                 "bullish": [
@@ -200193,18 +200194,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "中國探針股份有限公司",
+                "full_name": "中探針",
                 "sector": "電子科技",
                 "industry": "Electronic Equipment/Instruments",
-                "chairman": "陳志&#23791;",
-                "gm": "馮明欽",
-                "spokesman": "楊璽邁",
-                "tax_id": "22059031",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": "各種精密探針製造及加工買賣、各種探針用測試治具之研發製造銷售",
                 "business_source": "tw_yahoo_profile",
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O) / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
+                "source": "TradingView / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
               },
               "news_sentiment": {
                 "bullish": [
@@ -202378,18 +202379,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "頎邦科技股份有限公司",
+                "full_name": "頎邦",
                 "sector": "電子科技",
                 "industry": "半導體",
-                "chairman": "吳非艱",
-                "gm": "施政宏",
-                "spokesman": "羅世蔚",
-                "tax_id": "16130009",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": "金凸塊(GOLD BUMPING)，錫鉛凸塊(SOLD BUMPING)，晶圓測試(CP)",
                 "business_source": "tw_yahoo_profile",
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O) / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
+                "source": "TradingView / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
               },
               "news_sentiment": {
                 "bullish": [
@@ -204545,18 +204546,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "欣銓科技股份有限公司",
+                "full_name": "欣銓",
                 "sector": "商業服務",
                 "industry": "Miscellaneous Commercial Services",
-                "chairman": "盧志遠",
-                "gm": "王進明",
-                "spokesman": "江文山",
-                "tax_id": "70751779",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": "記憶體IC之晶圓測試",
                 "business_source": "tw_yahoo_profile",
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O) / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
+                "source": "TradingView / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
               },
               "news_sentiment": {
                 "bullish": [
@@ -205623,18 +205624,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "台星科股份有限公司",
+                "full_name": "台星科",
                 "sector": "商業服務",
                 "industry": "Miscellaneous Commercial Services",
-                "chairman": "黃興陽",
-                "gm": "翁志立",
-                "spokesman": "劉貴竹",
-                "tax_id": "70552666",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": "積體電路,IC 及其測試機組之研發及測試",
                 "business_source": "tw_yahoo_profile",
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O) / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
+                "source": "TradingView / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
               },
               "news_sentiment": {
                 "bullish": [
@@ -210364,7 +210365,7 @@
                 },
                 {
                   "date": "2026-03-26",
-                  "close": 296.92
+                  "close": 296.93
                 },
                 {
                   "date": "2026-03-27",
@@ -213320,18 +213321,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "聯亞光電工業股份有限公司",
+                "full_name": "聯亞",
                 "sector": "工業製造",
                 "industry": "工業機械",
-                "chairman": "張景溢",
-                "gm": "羅淇生",
-                "spokesman": "楊吉裕",
-                "tax_id": "16022634",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": "有線通信機械器材製造業、電子零組件製造業、國際貿易業",
                 "business_source": "tw_yahoo_profile",
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O) / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
+                "source": "TradingView / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
               },
               "news_sentiment": {
                 "bullish": [
@@ -215487,18 +215488,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "波若威科技股份有限公司",
+                "full_name": "波若威",
                 "sector": "電子科技",
                 "industry": "電子零組件",
-                "chairman": "鄭萬來",
-                "gm": "黃裕文",
-                "spokesman": "張文樵",
-                "tax_id": "16586555",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": "高密度波分多工器/解多工器與合波器之設計、生產與銷售服務",
                 "business_source": "tw_yahoo_profile",
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O) / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
+                "source": "TradingView / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
               },
               "news_sentiment": {
                 "bullish": [
@@ -216565,18 +216566,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "光環科技股份有限公司",
+                "full_name": "光環",
                 "sector": "電子科技",
                 "industry": "半導體",
-                "chairman": "陳立惇",
-                "gm": "朱美彥",
-                "spokesman": "吳承儒",
-                "tax_id": "16211142",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": "應用於光纖通訊、4G/5G基地台/雲端/3D感測使用之",
                 "business_source": "tw_yahoo_profile",
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O) / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
+                "source": "TradingView / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
               },
               "news_sentiment": {
                 "bullish": [
@@ -218753,18 +218754,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "華星光通科技股份有限公司",
+                "full_name": "華星光",
                 "sector": "電子科技",
                 "industry": "半導體",
-                "chairman": "簡惠敏",
-                "gm": "蘇昭陽(代理)",
-                "spokesman": "王雅瑜",
-                "tax_id": "12927477",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": "電子零組件製造業及電子材料批發業等相關產業",
                 "business_source": "tw_yahoo_profile",
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O) / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
+                "source": "TradingView / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
               },
               "news_sentiment": {
                 "bullish": [
@@ -222009,18 +222010,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "前鼎光電股份有限公司",
+                "full_name": "前鼎",
                 "sector": "電子科技",
                 "industry": "半導體",
-                "chairman": "葉政彥",
-                "gm": "李昌祐",
-                "spokesman": "李昌祐",
-                "tax_id": "16634613",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": "設計、研發、生產及銷售雷射二極體、受光二極體封裝及光傳接模組",
                 "business_source": "tw_yahoo_profile",
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O) / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
+                "source": "TradingView / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
               },
               "news_sentiment": {
                 "bullish": [
@@ -234096,18 +234097,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "上詮光纖通信股份有限公司",
+                "full_name": "上詮",
                 "sector": "工業製造",
                 "industry": "電機與重電產品",
-                "chairman": "林松福",
-                "gm": "胡頂達",
-                "spokesman": "遊雅芳",
-                "tax_id": "84149462",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": "光纖被動元件之設計、生產與銷售服務",
                 "business_source": "tw_yahoo_profile",
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O) / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
+                "source": "TradingView / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
               },
               "news_sentiment": {
                 "bullish": [
@@ -236263,18 +236264,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "先進光電科技股份有限公司",
+                "full_name": "先進光",
                 "sector": "電子科技",
                 "industry": "電子零組件",
-                "chairman": "高維亞",
-                "gm": "高維亞",
-                "spokesman": "紀國隆",
-                "tax_id": "22301825",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": "光學鏡片加工製造買賣",
                 "business_source": "tw_yahoo_profile",
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O) / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
+                "source": "TradingView / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
               },
               "news_sentiment": {
                 "bullish": [
@@ -242905,18 +242906,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "新鉅科技股份有限公司",
+                "full_name": "新鉅科",
                 "sector": "電子科技",
                 "industry": "電子零組件",
-                "chairman": "鄭勝全",
-                "gm": "張乃文",
-                "spokesman": "王證彰",
-                "tax_id": "70748276",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": "光學儀器製造業",
                 "business_source": "tw_yahoo_profile",
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O) / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
+                "source": "TradingView / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
               },
               "news_sentiment": {
                 "bullish": [
@@ -246179,18 +246180,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "穩懋半導體股份有限公司",
+                "full_name": "穩懋",
                 "sector": "電子科技",
                 "industry": "半導體",
-                "chairman": "陳進財",
-                "gm": "陳國樺",
-                "spokesman": "許雅芬",
-                "tax_id": "70752257",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": "電子零組件製造業",
                 "business_source": "tw_yahoo_profile",
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O) / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
+                "source": "TradingView / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
               },
               "news_sentiment": {
                 "bullish": [
@@ -249435,18 +249436,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "神準科技股份有限公司",
+                "full_name": "神準",
                 "sector": "電子科技",
                 "industry": "通信網路設備",
-                "chairman": "蔡文河",
-                "gm": "林伯彰",
-                "spokesman": "喻鳳筱",
-                "tax_id": "28496495",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": "無線網路系統產品與服務(Wi-Fi)之設計開發、製造及買賣",
                 "business_source": "tw_yahoo_profile",
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O) / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
+                "source": "TradingView / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
               },
               "news_sentiment": {
                 "bullish": [
@@ -262712,18 +262713,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "富喬工業股份有限公司",
+                "full_name": "富喬",
                 "sector": "電子科技",
                 "industry": "電子零組件",
-                "chairman": "張元賓",
-                "gm": "張晉碩",
-                "spokesman": "胡銘倫",
-                "tax_id": "16834268",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": "電子級玻璃纖維",
                 "business_source": "tw_yahoo_profile",
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O) / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
+                "source": "TradingView / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
               },
               "news_sentiment": {
                 "bullish": [
@@ -264881,18 +264882,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "建榮工業材料股份有限公司",
+                "full_name": "建榮",
                 "sector": "基礎原物料",
                 "industry": "Textiles",
-                "chairman": "吉田浩一",
-                "gm": "石丸久幸",
-                "spokesman": "劉純珍",
-                "tax_id": "86691377",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": "印刷電路基層板、玻璃布之製造加工、買賣業務。",
                 "business_source": "tw_yahoo_profile",
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O) / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
+                "source": "TradingView / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
               },
               "news_sentiment": {
                 "bullish": [
@@ -269246,18 +269247,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "台燿科技股份有限公司",
+                "full_name": "台燿",
                 "sector": "電子科技",
                 "industry": "電子零組件",
-                "chairman": "辛忠衡",
-                "gm": "陳正益",
-                "spokesman": "林小喬",
-                "tax_id": "04226091",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": "銅箔基板、粘合片、多層壓合板之製造、加工及買賣",
                 "business_source": "tw_yahoo_profile",
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O) / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
+                "source": "TradingView / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
               },
               "news_sentiment": {
                 "bullish": [
@@ -271431,18 +271432,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "金居開發股份有限公司",
+                "full_name": "金居",
                 "sector": "非能源礦業",
                 "industry": "Other Metals/Minerals",
-                "chairman": "李思賢",
-                "gm": "李思賢",
-                "spokesman": "李思賢",
-                "tax_id": "16447610",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": "電子零組件製造業",
                 "business_source": "tw_yahoo_profile",
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O) / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
+                "source": "TradingView / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
               },
               "news_sentiment": {
                 "bullish": [
@@ -274095,7 +274096,7 @@
                 },
                 {
                   "date": "2026-03-30",
-                  "close": 131.06
+                  "close": 131.05
                 },
                 {
                   "date": "2026-03-31",
@@ -284667,18 +284668,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "高技企業股份有限公司",
+                "full_name": "高技",
                 "sector": "電子科技",
                 "industry": "電子零組件",
-                "chairman": "張景山",
-                "gm": "李泰輝",
-                "spokesman": "林秀芳",
-                "tax_id": "22773079",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": "電子產品之製造及買賣(印刷電路板、個人電腦、電腦週邊設備)",
                 "business_source": "tw_yahoo_profile",
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O) / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
+                "source": "TradingView / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
               },
               "news_sentiment": {
                 "bullish": [
@@ -308678,18 +308679,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "兆利科技工業股份有限公司",
+                "full_name": "兆利",
                 "sector": "工業製造",
                 "industry": "Miscellaneous Manufacturing",
-                "chairman": "張台沅",
-                "gm": "張台沅",
-                "spokesman": "陳穎萱",
-                "tax_id": "27393491",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": "NB、LCD、手機、3C電子等產品的扭力轉軸之研發設計、製造及銷售",
                 "business_source": "tw_yahoo_profile",
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O) / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
+                "source": "TradingView / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
               },
               "news_sentiment": {
                 "bullish": [
@@ -315221,18 +315222,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "凡甲科技股份有限公司",
+                "full_name": "凡甲",
                 "sector": "電子科技",
                 "industry": "電子零組件",
-                "chairman": "遊萬益",
-                "gm": "張一偉",
-                "spokesman": "陳忠毅",
-                "tax_id": "16691156",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": "電子連接器、連接線及其零組件之研發、生產、銷售及前述有關產品",
                 "business_source": "tw_yahoo_profile",
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O) / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
+                "source": "TradingView / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
               },
               "news_sentiment": {
                 "bullish": [
@@ -316299,18 +316300,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "優群科技股份有限公司",
+                "full_name": "優群",
                 "sector": "電子科技",
                 "industry": "電腦週邊設備",
-                "chairman": "王朝樑",
-                "gm": "劉興義",
-                "spokesman": "劉興義",
-                "tax_id": "22575850",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": "各式連接器製造,設計及買賣業務",
                 "business_source": "tw_yahoo_profile",
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O) / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
+                "source": "TradingView / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
               },
               "news_sentiment": {
                 "bullish": [
@@ -317377,18 +317378,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "良維科技股份有限公司",
+                "full_name": "良維",
                 "sector": "工業製造",
                 "industry": "電機與重電產品",
-                "chairman": "李淳正",
-                "gm": "李淳正",
-                "spokesman": "李博宇",
-                "tax_id": "11298247",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": "電源傳輸線組及轉接頭",
                 "business_source": "tw_yahoo_profile",
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O) / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
+                "source": "TradingView / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
               },
               "news_sentiment": {
                 "bullish": [
@@ -318455,18 +318456,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "胡連精密股份有限公司",
+                "full_name": "胡連",
                 "sector": "工業製造",
                 "industry": "汽車零組件",
-                "chairman": "張子雄",
-                "gm": "胡盛清",
-                "spokesman": "高士翔",
-                "tax_id": "20759430",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": "電子零件(端子)五金機械配件等製造加工及買賣(模具端子壓著機)",
                 "business_source": "tw_yahoo_profile",
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O) / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
+                "source": "TradingView / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
               },
               "news_sentiment": {
                 "bullish": [
@@ -327234,18 +327235,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "信昌電子陶瓷股份有限公司",
+                "full_name": "信昌電",
                 "sector": "電子科技",
                 "industry": "電子零組件",
-                "chairman": "焦佑衡",
-                "gm": "陳淳學",
-                "spokesman": "羅夏盈",
-                "tax_id": "23641338",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": "晶片電容、晶片電阻、介電瓷粉",
                 "business_source": "tw_yahoo_profile",
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O) / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
+                "source": "TradingView / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
               },
               "news_sentiment": {
                 "bullish": [
@@ -328312,18 +328313,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "光頡科技股份有限公司",
+                "full_name": "光頡",
                 "sector": "電子科技",
                 "industry": "電子生產設備",
-                "chairman": "蔡高明",
-                "gm": "胡傳斌",
-                "spokesman": "黎順和",
-                "tax_id": "16130084",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": "電子零組件製造業",
                 "business_source": "tw_yahoo_profile",
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O) / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
+                "source": "TradingView / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
               },
               "news_sentiment": {
                 "bullish": [
@@ -329390,18 +329391,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "璟德電子工業股份有限公司",
+                "full_name": "璟德",
                 "sector": "電子科技",
                 "industry": "電子生產設備",
-                "chairman": "雙德投資股份有限公司-代表人郭建文",
-                "gm": "郭建文",
-                "spokesman": "周賢亮",
-                "tax_id": "16443570",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": "高頻整合元件及模組(研究、開發、生產、製造及銷售)",
                 "business_source": "tw_yahoo_profile",
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O) / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
+                "source": "TradingView / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
               },
               "news_sentiment": {
                 "bullish": [
@@ -333737,18 +333738,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "佳邦科技股份有限公司",
+                "full_name": "佳邦",
                 "sector": "電子科技",
                 "industry": "電子生產設備",
-                "chairman": "焦佑衡",
-                "gm": "張瑞宗",
-                "spokesman": "曾華成",
-                "tax_id": "16599215",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": "各式微波高頻天線及模組、線圈電感、疊層電感、濾波器、壓敏電阻",
                 "business_source": "tw_yahoo_profile",
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O) / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
+                "source": "TradingView / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
               },
               "news_sentiment": {
                 "bullish": [
@@ -339510,11 +339511,11 @@
                 },
                 {
                   "date": "2026-01-02",
-                  "close": 44.3
+                  "close": 44.29
                 },
                 {
                   "date": "2026-01-05",
-                  "close": 44.3
+                  "close": 44.29
                 },
                 {
                   "date": "2026-01-06",
@@ -339654,7 +339655,7 @@
                 },
                 {
                   "date": "2026-03-05",
-                  "close": 44.3
+                  "close": 44.29
                 },
                 {
                   "date": "2026-03-06",
@@ -340476,18 +340477,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "長華科技股份有限公司",
+                "full_name": "長科*",
                 "sector": "工業製造",
                 "industry": "工業機械",
-                "chairman": "陳志宏",
-                "gm": "洪全成",
-                "spokesman": "顏淑萍",
-                "tax_id": "70849957",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": null,
                 "business_source": null,
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O)"
+                "source": "TradingView"
               },
               "news_sentiment": {
                 "bullish": [
@@ -342643,18 +342644,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "漢磊科技股份有限公司",
+                "full_name": "漢磊",
                 "sector": "電子科技",
                 "industry": "電子零組件",
-                "chairman": "徐建華",
-                "gm": "劉燦文",
-                "spokesman": "範桂榮",
-                "tax_id": "54389725",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": "功率半導體及類比積體電路的晶圓代工",
                 "business_source": "tw_yahoo_profile",
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O) / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
+                "source": "TradingView / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
               },
               "news_sentiment": {
                 "bullish": [
@@ -345899,18 +345900,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "茂達電子股份有限公司",
+                "full_name": "茂達",
                 "sector": "電子科技",
                 "industry": "半導體",
-                "chairman": "陳泰銘",
-                "gm": "盛 剛",
-                "spokesman": "王志信",
-                "tax_id": "16252902",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": "電子零組件製造業一、研究開發生產製造下列產品：",
                 "business_source": "tw_yahoo_profile",
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O) / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
+                "source": "TradingView / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
               },
               "news_sentiment": {
                 "bullish": [
@@ -348066,18 +348067,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "德微科技股份有限公司",
+                "full_name": "德微",
                 "sector": "電子科技",
                 "industry": "半導體",
-                "chairman": "張恩傑",
-                "gm": "朱鴻鈞",
-                "spokesman": "朱鴻鈞",
-                "tax_id": "89672698",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": "專業整流二極體之研究、設計、檢測、製造及國內外銷售業務。",
                 "business_source": "tw_yahoo_profile",
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O) / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
+                "source": "TradingView / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
               },
               "news_sentiment": {
                 "bullish": [
@@ -349144,18 +349145,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "台灣半導體股份有限公司",
+                "full_name": "台半",
                 "sector": "電子科技",
                 "industry": "電腦週邊設備",
-                "chairman": "王秀亭",
-                "gm": "王興磊",
-                "spokesman": "吳志寬",
-                "tax_id": "34286449",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": "整流器之生產製造．銷售及進出口業務",
                 "business_source": "tw_yahoo_profile",
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O) / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
+                "source": "TradingView / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
               },
               "news_sentiment": {
                 "bullish": [
@@ -355058,7 +355059,7 @@
                 },
                 {
                   "date": "2026-04-14",
-                  "close": 1359.33
+                  "close": 1359.34
                 },
                 {
                   "date": "2026-04-15",
@@ -363413,18 +363414,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "南俊國際股份有限公司",
+                "full_name": "南俊國際",
                 "sector": "工業製造",
                 "industry": "Metal Fabrication",
-                "chairman": "李金蘭",
-                "gm": "吳仁山",
-                "spokesman": "吳仁山",
-                "tax_id": "36268804",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": "電子零組件製造業",
                 "business_source": "tw_yahoo_profile",
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O) / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
+                "source": "TradingView / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
               },
               "news_sentiment": {
                 "bullish": [
@@ -367758,18 +367759,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "營邦企業股份有限公司",
+                "full_name": "營邦",
                 "sector": "科技服務",
                 "industry": "套裝軟體",
-                "chairman": "梁順營",
-                "gm": "梁順營",
-                "spokesman": "錢靜怡",
-                "tax_id": "96994977",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": "產業用電腦及伺服器用機箱類",
                 "business_source": "tw_yahoo_profile",
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O) / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
+                "source": "TradingView / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
               },
               "news_sentiment": {
                 "bullish": [
@@ -374325,18 +374326,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "雙鴻科技股份有限公司",
+                "full_name": "雙鴻",
                 "sector": "電子科技",
                 "industry": "電腦週邊設備",
-                "chairman": "林育申",
-                "gm": "陳志偉",
-                "spokesman": "陳玉玲",
-                "tax_id": "16619628",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": null,
                 "business_source": null,
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O)"
+                "source": "TradingView"
               },
               "news_sentiment": {
                 "bullish": [
@@ -380886,18 +380887,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "美琪瑪國際股份有限公司",
+                "full_name": "美琪瑪",
                 "sector": "基礎原物料",
                 "industry": "特用化學",
-                "chairman": "嚴隆財",
-                "gm": "嚴文志",
-                "spokesman": "嚴文志",
-                "tax_id": "86688957",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": "醋酸鈷、錳、磁性材料生產製造買賣及進出口業務",
                 "business_source": "tw_yahoo_profile",
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O) / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
+                "source": "TradingView / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
               },
               "news_sentiment": {
                 "bullish": [
@@ -384162,18 +384163,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "順達科技股份有限公司",
+                "full_name": "順達",
                 "sector": "工業製造",
                 "industry": "電機與重電產品",
-                "chairman": "鍾聰明",
-                "gm": "張崇興",
-                "spokesman": "林鬱蕙",
-                "tax_id": "16596982",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": null,
                 "business_source": null,
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O)"
+                "source": "TradingView"
               },
               "news_sentiment": {
                 "bullish": [
@@ -385240,18 +385241,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "新普科技股份有限公司",
+                "full_name": "新普",
                 "sector": "工業製造",
                 "industry": "電機與重電產品",
-                "chairman": "宋福祥",
-                "gm": "宋福祥",
-                "spokesman": "魏靖文",
-                "tax_id": "86620351",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": "電池製造業電池組裝配(筆記型電腦電池組、行動電話電池組)",
                 "business_source": "tw_yahoo_profile",
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O) / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
+                "source": "TradingView / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
               },
               "news_sentiment": {
                 "bullish": [
@@ -386318,18 +386319,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "新盛力科技股份有限公司",
+                "full_name": "新盛力",
                 "sector": "工業製造",
                 "industry": "電機與重電產品",
-                "chairman": "張中秋",
-                "gm": "張中秋",
-                "spokesman": "陳柏閎",
-                "tax_id": "70848850",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": "鋰電池模組製造銷售",
                 "business_source": "tw_yahoo_profile",
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O) / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
+                "source": "TradingView / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
               },
               "news_sentiment": {
                 "bullish": [
@@ -428081,18 +428082,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "榮剛材料科技股份有限公司",
+                "full_name": "榮剛",
                 "sector": "非能源礦業",
                 "industry": "Other Metals/Minerals",
-                "chairman": "王炯棻",
-                "gm": "康永昌",
-                "spokesman": "康永昌",
-                "tax_id": "84252697",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": "特殊鋼(工具鋼、低合金鋼、軸承鋼、不銹鋼、高速鋼)",
                 "business_source": "tw_yahoo_profile",
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O) / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
+                "source": "TradingView / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
               },
               "news_sentiment": {
                 "bullish": [
@@ -436802,18 +436803,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "大成國際鋼鐵股份有限公司",
+                "full_name": "大國鋼",
                 "sector": "通路分銷服務",
                 "industry": "Wholesale Distributors",
-                "chairman": "謝麗雲",
-                "gm": "謝榮坤",
-                "spokesman": "張地金",
-                "tax_id": "28754606",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": null,
                 "business_source": null,
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O)"
+                "source": "TradingView"
               },
               "news_sentiment": {
                 "bullish": [
@@ -442694,7 +442695,7 @@
                 },
                 {
                   "date": "2026-04-07",
-                  "close": 141.12
+                  "close": 141.11
                 },
                 {
                   "date": "2026-04-08",
@@ -473049,18 +473050,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "宏捷科技股份有限公司",
+                "full_name": "宏捷科",
                 "sector": "電子科技",
                 "industry": "半導體",
-                "chairman": "徐秀蘭",
-                "gm": "黃國鈞",
-                "spokesman": "薛文翔",
-                "tax_id": "16130423",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": "無線通信機械器材製造",
                 "business_source": "tw_yahoo_profile",
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O) / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
+                "source": "TradingView / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
               },
               "news_sentiment": {
                 "bullish": [
@@ -474127,18 +474128,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "昇達科技股份有限公司",
+                "full_name": "昇達科",
                 "sector": "電子科技",
                 "industry": "電子生產設備",
-                "chairman": "陳淑敏",
-                "gm": "吳東義",
-                "spokesman": "郭俊良",
-                "tax_id": "16999508",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": "低軌道衛星及微波高頻通訊元件設計研發與製造。",
                 "business_source": "tw_yahoo_profile",
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O) / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
+                "source": "TradingView / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
               },
               "news_sentiment": {
                 "bullish": [
@@ -476294,18 +476295,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "萬泰科技股份有限公司",
+                "full_name": "萬泰科",
                 "sector": "工業製造",
                 "industry": "電機與重電產品",
-                "chairman": "張銘烈",
-                "gm": "謝明遠",
-                "spokesman": "黃琡媚",
-                "tax_id": "04674153",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": "區域網路線.電子線",
                 "business_source": "tw_yahoo_profile",
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O) / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
+                "source": "TradingView / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
               },
               "news_sentiment": {
                 "bullish": [
@@ -481766,18 +481767,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "晟田科技工業股份有限公司",
+                "full_name": "晟田",
                 "sector": "電子科技",
                 "industry": "航太與國防軍工",
-                "chairman": "謝永昌",
-                "gm": "黃寶文",
-                "spokesman": "黃(方方土)宇",
-                "tax_id": "86263092",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": "航太產業發動機、起落架及其他次系統相關零組件。",
                 "business_source": "tw_yahoo_profile",
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O) / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
+                "source": "TradingView / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
               },
               "news_sentiment": {
                 "bullish": [
@@ -482844,18 +482845,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "千附精密股份有限公司",
+                "full_name": "千附精密",
                 "sector": "電子科技",
                 "industry": "航太與國防軍工",
-                "chairman": "張瓊如",
-                "gm": "賴明村",
-                "spokesman": "陳依汝",
-                "tax_id": "83599094",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": "光電及半導體設備零組件",
                 "business_source": "tw_yahoo_profile",
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O) / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
+                "source": "TradingView / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
               },
               "news_sentiment": {
                 "bullish": [
@@ -519109,18 +519110,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "中菲行國際物流股份有限公司",
+                "full_name": "中菲行",
                 "sector": "交通運輸",
                 "industry": "航空貨運與快遞",
-                "chairman": "錢文君",
-                "gm": "施振昇",
-                "spokesman": "阮耀樟",
-                "tax_id": "01176152",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": "航空貨運承攬及海運承攬運送業務之經營、進出口貨物之報關業務。",
                 "business_source": "tw_yahoo_profile",
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O) / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
+                "source": "TradingView / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
               },
               "news_sentiment": {
                 "bullish": [
@@ -522621,7 +522622,7 @@
                 },
                 {
                   "date": "2026-02-05",
-                  "close": 289.86
+                  "close": 289.87
                 },
                 {
                   "date": "2026-02-06",
@@ -524603,18 +524604,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "立端科技股份有限公司",
+                "full_name": "立端",
                 "sector": "通路分銷服務",
                 "industry": "Electronics Distributors",
-                "chairman": "周逸文",
-                "gm": "周孟賢",
-                "spokesman": "周旭龍",
-                "tax_id": "22327466",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": "電腦及其週邊設備及電子零件材料之製造加工買賣.",
                 "business_source": "tw_yahoo_profile",
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O) / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
+                "source": "TradingView / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
               },
               "news_sentiment": {
                 "bullish": [
@@ -530080,18 +530081,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "安碁資訊股份有限公司",
+                "full_name": "安碁資訊",
                 "sector": "科技服務",
                 "industry": "資訊科技服務",
-                "chairman": "施宣輝",
-                "gm": "吳乙南",
-                "spokesman": "譚百良",
-                "tax_id": "70565450",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": "資訊安全管理服務",
                 "business_source": "tw_yahoo_profile",
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O) / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
+                "source": "TradingView / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
               },
               "news_sentiment": {
                 "bullish": [
@@ -531158,18 +531159,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "是方電訊股份有限公司",
+                "full_name": "是方",
                 "sector": "通訊媒體",
                 "industry": "Specialty Telecommunications",
-                "chairman": "邵泓嘉",
-                "gm": "劉耀元",
-                "spokesman": "劉耀元",
-                "tax_id": "86000036",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": "IDC機房服務、數據網路服務、雲端應用服務、語音通信服務",
                 "business_source": "tw_yahoo_profile",
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O) / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
+                "source": "TradingView / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
               },
               "news_sentiment": {
                 "bullish": [
@@ -544510,7 +544511,7 @@
                 },
                 {
                   "date": "2026-01-13",
-                  "close": 597.96
+                  "close": 597.97
                 },
                 {
                   "date": "2026-01-14",
@@ -549815,18 +549816,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "台灣東洋藥品工業股份有限公司",
+                "full_name": "東洋",
                 "sector": "醫療生技科技",
                 "industry": "大型製藥",
-                "chairman": "林全",
-                "gm": "侯靜蘭",
-                "spokesman": "龔汝沁",
-                "tax_id": "11821341",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": "各種西藥動物用藥農藥環境用藥化粧品等之製造及銷售",
                 "business_source": "tw_yahoo_profile",
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O) / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
+                "source": "TradingView / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
               },
               "news_sentiment": {
                 "bullish": [
@@ -550893,18 +550894,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "中裕新藥股份有限公司",
+                "full_name": "中裕",
                 "sector": "醫療生技科技",
                 "industry": "生物科技",
-                "chairman": "陳明村",
-                "gm": "張金明",
-                "spokesman": "張金明",
-                "tax_id": "28707338",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": null,
                 "business_source": null,
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O)"
+                "source": "TradingView"
               },
               "news_sentiment": {
                 "bullish": [
@@ -551971,18 +551972,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "智擎生技製藥股份有限公司",
+                "full_name": "智擎",
                 "sector": "醫療生技科技",
                 "industry": "大型製藥",
-                "chairman": "許璋瑤",
-                "gm": "王宏仁",
-                "spokesman": "謝維駿",
-                "tax_id": "80264691",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": null,
                 "business_source": null,
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O)"
+                "source": "TradingView"
               },
               "news_sentiment": {
                 "bullish": [
@@ -553049,18 +553050,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "合一生技股份有限公司",
+                "full_name": "合一",
                 "sector": "醫療生技科技",
                 "industry": "大型製藥",
-                "chairman": "郭憲壽",
-                "gm": "王月汝",
-                "spokesman": "王月汝",
-                "tax_id": "29108260",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": null,
                 "business_source": null,
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O)"
+                "source": "TradingView"
               },
               "news_sentiment": {
                 "bullish": [
@@ -566268,18 +566269,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "精華光學股份有限公司",
+                "full_name": "精華",
                 "sector": "醫療生技科技",
                 "industry": "醫療器材與耗材",
-                "chairman": "陳明賢",
-                "gm": "周育然",
-                "spokesman": "周華玲",
-                "tax_id": "22195654",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": "隱形眼鏡(軟片硬片)光學鏡片及其附屬用品之加工製造買賣。",
                 "business_source": "tw_yahoo_profile",
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O) / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
+                "source": "TradingView / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
               },
               "news_sentiment": {
                 "bullish": [
@@ -567463,18 +567464,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "邦特生物科技股份有限公司",
+                "full_name": "邦特",
                 "sector": "醫療生技科技",
                 "industry": "醫療器材與耗材",
-                "chairman": "李明忠",
-                "gm": "林進隆",
-                "spokesman": "黃繹中",
-                "tax_id": "86306206",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": "醫療耗材(血液迴路管、藥用軟袋、TPU體內導管等)製造買賣",
                 "business_source": "tw_yahoo_profile",
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O) / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
+                "source": "TradingView / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
               },
               "news_sentiment": {
                 "bullish": [
@@ -574224,18 +574225,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "大樹醫藥股份有限公司",
+                "full_name": "大樹",
                 "sector": "醫療生技科技",
                 "industry": "大型製藥",
-                "chairman": "鄭明龍",
-                "gm": "鄭明龍",
-                "spokesman": "盧山峰",
-                "tax_id": "12803476",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": "銷售各式藥品、保健食品、婦嬰用品、化妝品之連鎖通路",
                 "business_source": "tw_yahoo_profile",
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O) / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
+                "source": "TradingView / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
               },
               "news_sentiment": {
                 "bullish": [
@@ -575302,18 +575303,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "杏一醫療用品股份有限公司",
+                "full_name": "杏一",
                 "sector": "通路分銷服務",
                 "industry": "Medical Distributors",
-                "chairman": "陳麗如",
-                "gm": "蔡德忠",
-                "spokesman": "王定睿",
-                "tax_id": "86649006",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": "醫療及保健產品開發與零售",
                 "business_source": "tw_yahoo_profile",
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O) / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
+                "source": "TradingView / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
               },
               "news_sentiment": {
                 "bullish": [
@@ -578778,7 +578779,7 @@
                 },
                 {
                   "date": "2026-01-30",
-                  "close": 356.41
+                  "close": 356.42
                 },
                 {
                   "date": "2026-02-02",
@@ -632377,18 +632378,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "元大期貨股份有限公司",
+                "full_name": "元大期貨",
                 "sector": "金融業",
                 "industry": "投資銀行與券商",
-                "chairman": "林添富",
-                "gm": "高毅瑞",
-                "spokesman": "袁良慧",
-                "tax_id": "97179282",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": "期貨經紀業務 期貨自營業務 期貨顧問事業",
                 "business_source": "tw_yahoo_profile",
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O) / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
+                "source": "TradingView / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
               },
               "news_sentiment": {
                 "bullish": [
@@ -633455,18 +633456,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "康和綜合證券股份有限公司",
+                "full_name": "康和證",
                 "sector": "金融業",
                 "industry": "投資銀行與券商",
-                "chairman": "鄭大宇",
-                "gm": "陳志豪",
-                "spokesman": "康景泰",
-                "tax_id": "23824511",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": "證券經紀承銷自營股務代理",
                 "business_source": "tw_yahoo_profile",
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O) / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
+                "source": "TradingView / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
               },
               "news_sentiment": {
                 "bullish": [
@@ -634533,18 +634534,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "福邦證券股份有限公司",
+                "full_name": "福邦證",
                 "sector": "金融業",
                 "industry": "投資銀行與券商",
-                "chairman": "黃炳鈞",
-                "gm": "陳松正",
-                "spokesman": "朱室澄",
-                "tax_id": "23471214",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": "在集中交易市場及營業處所受託買賣有價證券",
                 "business_source": "tw_yahoo_profile",
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O) / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
+                "source": "TradingView / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
               },
               "news_sentiment": {
                 "bullish": [
@@ -635611,18 +635612,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "宏遠證券股份有限公司",
+                "full_name": "宏遠證",
                 "sector": "金融業",
                 "industry": "投資銀行與券商",
-                "chairman": "姜克勤",
-                "gm": "林禎民",
-                "spokesman": "廖宏彬",
-                "tax_id": "03027502",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": "證券經紀、自營、承銷業務",
                 "business_source": "tw_yahoo_profile",
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O) / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
+                "source": "TradingView / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
               },
               "news_sentiment": {
                 "bullish": [
@@ -641233,7 +641234,7 @@
                 },
                 {
                   "date": "2026-01-12",
-                  "close": 1066.24
+                  "close": 1066.25
                 },
                 {
                   "date": "2026-01-13",
@@ -641569,7 +641570,7 @@
                 },
                 {
                   "date": "2026-05-13",
-                  "close": 1076.95
+                  "close": 1076.94
                 },
                 {
                   "date": "2026-05-14",
@@ -661896,18 +661897,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "永信建設開發股份有限公司",
+                "full_name": "永信建",
                 "sector": "耐久消費品",
                 "industry": "住宅建設",
-                "chairman": "陳俊銘",
-                "gm": "陳俊銘",
-                "spokesman": "陳怡均",
-                "tax_id": "22417810",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": "委託營造廠商興建國民住宅及商業大樓出租出售業務",
                 "business_source": "tw_yahoo_profile",
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O) / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
+                "source": "TradingView / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
               },
               "news_sentiment": {
                 "bullish": [
@@ -666693,7 +666694,7 @@
                 },
                 {
                   "date": "2026-04-17",
-                  "close": 1072.74
+                  "close": 1072.73
                 },
                 {
                   "date": "2026-04-20",
@@ -667017,7 +667018,7 @@
                 },
                 {
                   "date": "2026-08-13",
-                  "close": 1063.34
+                  "close": 1063.35
                 },
                 {
                   "date": "2026-08-14",
@@ -681999,7 +682000,7 @@
                 },
                 {
                   "date": "2026-02-04",
-                  "close": 308.26
+                  "close": 308.25
                 },
                 {
                   "date": "2026-02-05",
@@ -682007,7 +682008,7 @@
                 },
                 {
                   "date": "2026-02-06",
-                  "close": 313.82
+                  "close": 313.81
                 },
                 {
                   "date": "2026-02-09",
@@ -689450,18 +689451,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "瓦城泰統股份有限公司",
+                "full_name": "瓦城",
                 "sector": "消費服務",
                 "industry": "餐飲業",
-                "chairman": "徐承義",
-                "gm": "徐承義",
-                "spokesman": "範嘉玲",
-                "tax_id": "70843031",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": null,
                 "business_source": null,
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O)"
+                "source": "TradingView"
               },
               "news_sentiment": {
                 "bullish": [
@@ -690528,18 +690529,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "六角國際事業股份有限公司",
+                "full_name": "六角",
                 "sector": "消費服務",
                 "industry": "餐飲業",
-                "chairman": "王耀輝",
-                "gm": "王耀輝",
-                "spokesman": "黃筱喻",
-                "tax_id": "80671769",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": "經營連鎖餐飲品牌",
                 "business_source": "tw_yahoo_profile",
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O) / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
+                "source": "TradingView / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
               },
               "news_sentiment": {
                 "bullish": [
@@ -691606,18 +691607,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "漢來美食股份有限公司",
+                "full_name": "漢來美食",
                 "sector": "消費服務",
                 "industry": "餐飲業",
-                "chairman": "林淑婷",
-                "gm": "林淑婷",
-                "spokesman": "柯柏良",
-                "tax_id": "80352343",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": "餐館業。除許可業務外，得經營法令非禁止或限制之業務。",
                 "business_source": "tw_yahoo_profile",
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O) / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
+                "source": "TradingView / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
               },
               "news_sentiment": {
                 "bullish": [
@@ -692684,18 +692685,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "五福旅行社股份有限公司",
+                "full_name": "五福",
                 "sector": "消費服務",
                 "industry": "Other Consumer Services",
-                "chairman": "許順富",
-                "gm": "王哲彥",
-                "spokesman": "李家誠",
-                "tax_id": "22835878",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": "提供國.內外旅客團體旅遊商品或居間勞務銷售與服務",
                 "business_source": "tw_yahoo_profile",
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O) / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
+                "source": "TradingView / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
               },
               "news_sentiment": {
                 "bullish": [
@@ -697294,7 +697295,7 @@
                 },
                 {
                   "date": "2026-01-26",
-                  "close": 65.51
+                  "close": 65.52
                 },
                 {
                   "date": "2026-01-27",
@@ -708598,7 +708599,7 @@
                 },
                 {
                   "date": "2026-06-09",
-                  "close": 79.9
+                  "close": 79.89
                 },
                 {
                   "date": "2026-06-10",
@@ -715746,18 +715747,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "寶雅國際股份有限公司",
+                "full_name": "寶雅*",
                 "sector": "零售貿易",
                 "industry": "Specialty Stores",
-                "chairman": "陳建造",
-                "gm": "陳宗成",
-                "spokesman": "沈鴻猷",
-                "tax_id": "97151664",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": "零售業(1)時尚美粧美材保養品(2)流行內衣襪",
                 "business_source": "tw_yahoo_profile",
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O) / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
+                "source": "TradingView / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
               },
               "news_sentiment": {
                 "bullish": [
@@ -716824,18 +716825,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "全家便利商店股份有限公司",
+                "full_name": "全家",
                 "sector": "零售貿易",
                 "industry": "Food Retail",
-                "chairman": "葉榮廷",
-                "gm": "薛東都",
-                "spokesman": "吳勝福",
-                "tax_id": "23060248",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": "連鎖便利商店之投資及經營",
                 "business_source": "tw_yahoo_profile",
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O) / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
+                "source": "TradingView / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
               },
               "news_sentiment": {
                 "bullish": [
@@ -723485,18 +723486,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "元太科技工業股份有限公司",
+                "full_name": "元太",
                 "sector": "電子科技",
                 "industry": "電腦週邊設備",
-                "chairman": "李政昊",
-                "gm": "洪集茂",
-                "spokesman": "陳樂群",
-                "tax_id": "22099890",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": null,
                 "business_source": null,
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O)"
+                "source": "TradingView"
               },
               "news_sentiment": {
                 "bullish": [
@@ -725749,18 +725750,18 @@
                 "monthly_rev": null
               },
               "profile": {
-                "full_name": "鈊象電子股份有限公司",
+                "full_name": "鈊象",
                 "sector": "科技服務",
                 "industry": "套裝軟體",
-                "chairman": "李柯柱",
-                "gm": "江順成",
-                "spokesman": "江順成",
-                "tax_id": "23519738",
+                "chairman": "",
+                "gm": "",
+                "spokesman": "",
+                "tax_id": "",
                 "website": "",
                 "summary": "玩具娛樂用品批發零售業、電子材料零組件製造批發零售業",
                 "business_source": "tw_yahoo_profile",
                 "index_tags": [],
-                "source": "櫃買中心 OpenAPI (mopsfin_t187ap03_O) / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
+                "source": "TradingView / Yahoo 奇摩股市 (同步證交所/櫃買中心)"
               },
               "news_sentiment": {
                 "bullish": [
