@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-02 05:00:01 CST",
+  "last_updated": "2027-01-02 05:26:21 CST",
   "index_constituents": {
     "tw0050": [
       "0062",
@@ -1254,14 +1254,16 @@
     {
       "category": "tech_giants",
       "category_label": "⚡ 科技巨頭與市場大事",
-      "title": "輝達創2022年來最差年度表現 華爾街看好2027年強勢反彈",
-      "source": "鉅亨網",
-      "date": "01/01 12:25",
-      "ts": 1798777527,
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5xQnl5NkF0RkZLd2JOQ0NEQ2lpUVY5OTVGQnJuR2tJMzdVanJmU0ZSNnFwNkFOZENIUGpwM004VzJPbFpHUE9UZzl4VWkzSUE?oc=5",
+      "title": "輝達2027年不只賣晶片 開放權重模型Nemotron被看好直攻OpenAI、Anthropic",
+      "source": "BigGo 財經",
+      "date": "01/01 12:55",
+      "ts": 1798779300,
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9DUDBlem5BSzZVQ3lDT1BjMDJWS0dqQWVEYWFLVG5PQmdBRlQwWnNSM25kNE5JX3NTT0ZxOUFwakxyemRid3M5ODA4M212Nk1jZkxDR1RIQVhvaUlOZTNFODl1OHBQaS05ZlljZnhNbUo3STJERUtvS1pB?oc=5",
       "related_symbols": [
         "NVDA",
-        "^SOX"
+        "^SOX",
+        "MSFT",
+        "^NDX"
       ]
     },
     {
@@ -46272,9 +46274,9 @@
             "date": "SEC Filings / Yahoo Finance (GOOGL)"
           },
           {
-            "title": "Dan Niles Names AAPL, GOOGL, AMZN and META as His Top Stock Picks for 2027 — But Warns of a Rocky Q1 - TradingView",
-            "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPRGdrSFFZY3k0SFlGT2o5R21QM0ROMkpCcnVPWE5uUk1NbEdTQ3pTSmVjVUtCZm5IUnRlbmZFY0JfWHplQWlTZ2p5N3ZxbVlGMTl1Q3kyWVNvWHdDTUNpQlJpODVYbGl0UXlTMXp5WWtMRkt5X2FvM1VKeTF0aGM1SXNDT2pLZnpHb2FjZEVLZVNFRzBXNUs2LU0tZ0Z5SFlxYTJzcDkxTWpYalo5RlVOQVVJbktlQ3NONklWa3cyODc3S2tZUzd0VHpvc0QzMVNnRjgzdkZsNkw1X3Z1X2N1WE9SdGx2NFUzVVE?oc=5",
-            "date": "TradingView・Fri, 01 Jan 2027"
+            "title": "GOOGL: Alphabet Stock Sheds 1.6% After Hacker Steals Gemini AI Code - TradingView",
+            "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORWMtZDRPNDRtOGhkYTNxN01WVFRMSktqY3UzUW1oeUxQVThoeFkwVVV2SHVFc1UyRk5LcGMzS01rbFJmaEpwOTlGd2F2YlRmY1d1M2pWZm8zQTlxMlRaQ21nOGEwMC1mZjNTeUtzbTRhc01fcHViVkRVNHVvNU1ONFR5ZWdYRW5YX19GS0c5OVUtWVNja002Y1FHV2VwUWU2alNJX1paMDhENnlkX1V2dmZWSkpneGVwNkhhRGdWQ2NEeTBL?oc=5",
+            "date": "TradingView・Wed, 30 Dec 2026"
           }
         ],
         "bearish": [
@@ -46311,14 +46313,14 @@
             "label": "📰 產業與個股新聞時事 (附來源連結)",
             "bullish": [
               {
-                "title": "Dan Niles Names AAPL, GOOGL, AMZN and META as His Top Stock Picks for 2027 — But Warns of a Rocky Q1 - TradingView",
-                "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPRGdrSFFZY3k0SFlGT2o5R21QM0ROMkpCcnVPWE5uUk1NbEdTQ3pTSmVjVUtCZm5IUnRlbmZFY0JfWHplQWlTZ2p5N3ZxbVlGMTl1Q3kyWVNvWHdDTUNpQlJpODVYbGl0UXlTMXp5WWtMRkt5X2FvM1VKeTF0aGM1SXNDT2pLZnpHb2FjZEVLZVNFRzBXNUs2LU0tZ0Z5SFlxYTJzcDkxTWpYalo5RlVOQVVJbktlQ3NONklWa3cyODc3S2tZUzd0VHpvc0QzMVNnRjgzdkZsNkw1X3Z1X2N1WE9SdGx2NFUzVVE?oc=5",
-                "date": "TradingView・Fri, 01 Jan 2027"
-              },
-              {
                 "title": "GOOGL: Alphabet Stock Sheds 1.6% After Hacker Steals Gemini AI Code - TradingView",
                 "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORWMtZDRPNDRtOGhkYTNxN01WVFRMSktqY3UzUW1oeUxQVThoeFkwVVV2SHVFc1UyRk5LcGMzS01rbFJmaEpwOTlGd2F2YlRmY1d1M2pWZm8zQTlxMlRaQ21nOGEwMC1mZjNTeUtzbTRhc01fcHViVkRVNHVvNU1ONFR5ZWdYRW5YX19GS0c5OVUtWVNja002Y1FHV2VwUWU2alNJX1paMDhENnlkX1V2dmZWSkpneGVwNkhhRGdWQ2NEeTBL?oc=5",
                 "date": "TradingView・Wed, 30 Dec 2026"
+              },
+              {
+                "title": "Anthropic vs. Alphabet: Which AI Stock Has the Edge Right Now? - TradingView",
+                "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdmJJbEsxRlpwWVRwdU1JSExFOEMwZ0tPZWhOZ0hCbkU0R0l2Qkhpa1M5c0pNYWt6UlJkc2RkdEJNZ0M5RkNJWDZ1aVZESjVOSGJNeUZLQWZPTEducWdmZnhQeFdGSUlLUE84WE9vN1ZmZE5EUXB0ZURtYnJjV0s0VTlFR2x5OXMwRjJvTFMyOHlZQi1VOUZQLXUtY21kdkFlSFdfYkpkVkhkaUFOeDlxZjJDR04?oc=5",
+                "date": "TradingView・Tue, 29 Dec 2026"
               },
               {
                 "title": "GOOGL 261224 295.00C (GOOGL261224C295000) Stock Options Chain | Quotes & News - Moomoo",
@@ -48567,19 +48569,19 @@
                 "date": "TradingView・Wed, 30 Dec 2026"
               },
               {
-                "title": "TSLA 261230 322.50C (TSLA261230C322500) Stock Options Chain | Quotes & News - Moomoo",
-                "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBvM1lpTkZ1SnVEc1RSWW1Dei0yWjMwZzZqN3l2N180S01Qd1BGS1pxSjMtbkFraGM4NGM2b2VwSHlfMjNrYWo0UURRWm5JVHlkZ2taYWhodTNNMmVMUTl0ag?oc=5",
-                "date": "Moomoo・Wed, 30 Dec 2026"
-              },
-              {
                 "title": "Why Tesla shares are up on Wednesday? - TradingView",
                 "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWGpVZHZfQ2JYUTZpOXpVcjBjVDBXR1JHbDhsMjJldHN2MnZWMkdOUGl0TnJTdFBQeklQTVo3OE5ZSmZpLU9xQks4cUliRy1EaUpEUDJqMzFkelpLR2hvZU5pSnd5Sno5X1VUUVlSZHQ0V2Fyd2pROGhvdUVCWlp1WGgtczZwTktVcTc4ZzJFRUN4dFFuejkw?oc=5",
                 "date": "TradingView・Wed, 30 Dec 2026"
               },
               {
-                "title": "TSLA 261230 292.50P (TSLA261230P292500) Stock Options Chain | Quotes & News - Moomoo",
-                "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE93YXAxZ1ZrNi1ZUnduYmFGd0F2VDZ1OEZ5VEJfYlBFbDY3TlBhVU44Q18tOV9MUlBuRDVVVkV0TWZEZGVvcjV0eklmdDFOMHp5dmp6Y1IyaVg4dWRTbFZUNQ?oc=5",
-                "date": "Moomoo・Tue, 29 Dec 2026"
+                "title": "實德環球(00487.HK)沽1.3萬股Tesla(TSLA.US) 涉約3,710萬元 - AASTOCKS.com",
+                "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYktjdGMzd1EzMk1JTzdpQU13SXJRcFVqWGxzTU5XdFpwQVpwVVFrX0N3M1RYTm1QOFF0MHdYNmxybXNqc1BRbnc0ZWNqQlU5WVY1SUJ3WjVkcWlzTVFrenN3Tm1xM0h2RDVLYkRKVTYxNzliblhiZUdnS3hHR0xZcHlla3dNeVA5NEFOQngtVURybDY2aTJaRnBjZjJHT3k2U1E?oc=5",
+                "date": "AASTOCKS.com・Tue, 15 Dec 2026"
+              },
+              {
+                "title": "特斯拉 TSLA 2026Q3 財報：營業利益年減 56%，利潤率優於預期！ - StockFeel 股感",
+                "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQLWZndlYzTjNxN0o4N2thM2dsNTMwN29ncWVnSXNURjNZcmcyUUxzZVpINUJQbFBGVWF2WHMzTWdZV1NhSllncGdXYXJyenhwZWdjSVZwWHYySmJsZy1wQXprODhKd0R5V0dOXzVXY21PUHBFY1VTQVIzNU4zeUpqNzh3bGtyR1lkdFRqZnV1dzJ5QQ?oc=5",
+                "date": "StockFeel 股感・Thu, 22 Oct 2026"
               }
             ],
             "bearish": [
@@ -51907,9 +51909,9 @@
             "date": "SEC Filings / Yahoo Finance (AAPL)"
           },
           {
-            "title": "Leverage Shares -3x Short Apple (AAPL) ETP Securities (SALE.L) 股價、新聞、報價和記錄 - Yahoo 財經",
-            "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1jREhtRTFQZ0hnaFYtSWtYYXRHOElUeUhZX3I2SUxmU1Q0NVRhR1pFQUJKX0J4Y3BfdzVlbk1rVVZRRHlISUstSzJOTHFPSWZtMS00ZQ?oc=5",
-            "date": "Yahoo 財經・Wed, 30 Dec 2026"
+            "title": "AAPL Stock On Track To Be Top Gainer Among Mag7 In 2026; This Analyst Thinks Siri AI Could Decide Its 2027 Performance - TradingView",
+            "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxORFNWR0xKQjVDbjY4Mm1IVktwcUl1b3d3bkZhMUhqQlJaWmo1NmxaUVctb2hONXlKclYzX0hYR2tsMG56Nkh2LUFTTXl2Q2JmUkJLZXlXalczTjVIeVFva2dnOUlzZ29NMWlIUjlEblRtdzJKVDVDY3h3Nnd2aXhQV2hmMWpTMHlIbW82a3lkaXJXUDBUVnBrTEJweXF0c1hnYWN3MXFKQ3VGcnhYWkhxc1RvMWFCYVZlN2pmQ1VyZjJsdl8zOThxZUpGUkxKZlBUS2s5cWYyaWdBUTZLa3RqT1l0alU5SHYxUktvekduOG4wemxWbmw3TmVjWVJvNUNSYVFHdFZxYVY?oc=5",
+            "date": "TradingView・Mon, 28 Dec 2026"
           }
         ],
         "bearish": [
@@ -51946,24 +51948,24 @@
             "label": "📰 產業與個股新聞時事 (附來源連結)",
             "bullish": [
               {
-                "title": "Leverage Shares -3x Short Apple (AAPL) ETP Securities (SALE.L) 股價、新聞、報價和記錄 - Yahoo 財經",
-                "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1jREhtRTFQZ0hnaFYtSWtYYXRHOElUeUhZX3I2SUxmU1Q0NVRhR1pFQUJKX0J4Y3BfdzVlbk1rVVZRRHlISUstSzJOTHFPSWZtMS00ZQ?oc=5",
-                "date": "Yahoo 財經・Wed, 30 Dec 2026"
-              },
-              {
-                "title": "AAPL 261230 352.50C (AAPL261230C352500) Stock Options Chain | Quotes & News - Moomoo",
-                "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBoNjFLMDg3UkxJRER0SmpBNVQyd05JcU9LQlA5VmRTVjEwMngwczByTV9BNWpWa3BtOHVHQS04OUpOTGNXRUtqdVdJaFlSS08ybHhUR2NMYW1wNTVBTnJiUw?oc=5",
-                "date": "Moomoo・Thu, 31 Dec 2026"
-              },
-              {
-                "title": "蘋果內部人士據報出售價值853,715美元股份 - AASTOCKS.com",
-                "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQS2FnZzd4a243SjZWbmt1ck02azJmQnlQb1Y2QUZTNVJtQ1dMeWFYTkJzX0lTZmZMR1RqdGlWVllyYWdrTjRaWVR6a0RmTEwyenZCaktkNGh6LTV6Q0JNeHZGV1hDYVF2a1ZwU1lVQ0RWVzlGaWdpX0hLU0YtWGR4NjJybnZjNkhHaWFYYmg5dzBBUQ?oc=5",
-                "date": "AASTOCKS.com・Thu, 31 Dec 2026"
-              },
-              {
                 "title": "AAPL Stock On Track To Be Top Gainer Among Mag7 In 2026; This Analyst Thinks Siri AI Could Decide Its 2027 Performance - TradingView",
                 "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxORFNWR0xKQjVDbjY4Mm1IVktwcUl1b3d3bkZhMUhqQlJaWmo1NmxaUVctb2hONXlKclYzX0hYR2tsMG56Nkh2LUFTTXl2Q2JmUkJLZXlXalczTjVIeVFva2dnOUlzZ29NMWlIUjlEblRtdzJKVDVDY3h3Nnd2aXhQV2hmMWpTMHlIbW82a3lkaXJXUDBUVnBrTEJweXF0c1hnYWN3MXFKQ3VGcnhYWkhxc1RvMWFCYVZlN2pmQ1VyZjJsdl8zOThxZUpGUkxKZlBUS2s5cWYyaWdBUTZLa3RqT1l0alU5SHYxUktvekduOG4wemxWbmw3TmVjWVJvNUNSYVFHdFZxYVY?oc=5",
                 "date": "TradingView・Mon, 28 Dec 2026"
+              },
+              {
+                "title": "Dan Niles Names AAPL, GOOGL, AMZN and META as His Top Stock Picks for 2027 — But Warns of a Rocky Q1 - TradingView",
+                "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPRGdrSFFZY3k0SFlGT2o5R21QM0ROMkpCcnVPWE5uUk1NbEdTQ3pTSmVjVUtCZm5IUnRlbmZFY0JfWHplQWlTZ2p5N3ZxbVlGMTl1Q3kyWVNvWHdDTUNpQlJpODVYbGl0UXlTMXp5WWtMRkt5X2FvM1VKeTF0aGM1SXNDT2pLZnpHb2FjZEVLZVNFRzBXNUs2LU0tZ0Z5SFlxYTJzcDkxTWpYalo5RlVOQVVJbktlQ3NONklWa3cyODc3S2tZUzd0VHpvc0QzMVNnRjgzdkZsNkw1X3Z1X2N1WE9SdGx2NFUzVVE?oc=5",
+                "date": "TradingView・Fri, 01 Jan 2027"
+              },
+              {
+                "title": "AAPL 261231 297.50P (AAPL261231P297500) Stock Options Chain | Quotes & News - Moomoo",
+                "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5oOVd4aHhEb2xqbHRfaUNmVVRxSGlPWVRCUF9SNXIyV0VVdW5qV1dNOVhpT3VzamhxSF80WWhBbVpfVUItbGZMaWJiSE1qZWpwQ3puRXdQUXVoeE5SZElpQQ?oc=5",
+                "date": "Moomoo・Thu, 31 Dec 2026"
+              },
+              {
+                "title": "預測：到2027年底Apple股價會值這麼多 - Yahoo 財經",
+                "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNOVhqalctc1NFUDdCMy1NREh2RmJHOHkyWGc3dFdBUWVacXlldDczQmZFZ1RNNnEzUzlSb3NKcXR2UWgxZlZZZXJhZzVMMzFEZXY4Zk1tYktYNEJXRnpkeHFyVnZmVFZZX0U4eHdwOVNFa2E2eG9VRlRLbDBkQTVyOFZWNHJlZDJQbTNFdFJFanpleklrZjlkVVRDeXB0U1VseDZiczY5em9EU0ZqYkRzaFN3V055N0c2aVJ5ZzdhMERxSkxuYlJ2ODJrQkxLR2lUOGtJS3BxTUJSWEhaWWJNLXR3Z0ttX2g4N3JmUkduUmtPdHF0ckJXXzBTTQ?oc=5",
+                "date": "Yahoo 財經・Tue, 08 Dec 2026"
               }
             ],
             "bearish": [
@@ -71077,10 +71079,10 @@
       "name": "比特幣 (BTC)",
       "asset_type": "futures",
       "future_group": "crypto_assets",
-      "price": 48373.54,
+      "price": 47960.21,
       "prev_close": 49323.19,
-      "change": -949.65,
-      "change_pct": -1.93,
+      "change": -1362.98,
+      "change_pct": -2.76,
       "market_cap": 0,
       "ext_session": null,
       "intraday": [],
@@ -72547,7 +72549,7 @@
         },
         {
           "date": "2027-01-01",
-          "close": 48405.0
+          "close": 47914.14
         }
       ],
       "fundamentals": {
@@ -72568,10 +72570,10 @@
       "name": "以太幣 (ETH)",
       "asset_type": "futures",
       "future_group": "crypto_assets",
-      "price": 1587.3,
+      "price": 1571.66,
       "prev_close": 1597.61,
-      "change": -10.31,
-      "change_pct": -0.65,
+      "change": -25.95,
+      "change_pct": -1.62,
       "market_cap": 0,
       "ext_session": null,
       "intraday": [],
@@ -74038,7 +74040,7 @@
         },
         {
           "date": "2027-01-01",
-          "close": 1589.73
+          "close": 1569.0
         }
       ],
       "fundamentals": {
@@ -89662,9 +89664,9 @@
                     "date": "SEC Filings / Yahoo Finance (AAPL)"
                   },
                   {
-                    "title": "Leverage Shares -3x Short Apple (AAPL) ETP Securities (SALE.L) 股價、新聞、報價和記錄 - Yahoo 財經",
-                    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1jREhtRTFQZ0hnaFYtSWtYYXRHOElUeUhZX3I2SUxmU1Q0NVRhR1pFQUJKX0J4Y3BfdzVlbk1rVVZRRHlISUstSzJOTHFPSWZtMS00ZQ?oc=5",
-                    "date": "Yahoo 財經・Wed, 30 Dec 2026"
+                    "title": "AAPL Stock On Track To Be Top Gainer Among Mag7 In 2026; This Analyst Thinks Siri AI Could Decide Its 2027 Performance - TradingView",
+                    "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxORFNWR0xKQjVDbjY4Mm1IVktwcUl1b3d3bkZhMUhqQlJaWmo1NmxaUVctb2hONXlKclYzX0hYR2tsMG56Nkh2LUFTTXl2Q2JmUkJLZXlXalczTjVIeVFva2dnOUlzZ29NMWlIUjlEblRtdzJKVDVDY3h3Nnd2aXhQV2hmMWpTMHlIbW82a3lkaXJXUDBUVnBrTEJweXF0c1hnYWN3MXFKQ3VGcnhYWkhxc1RvMWFCYVZlN2pmQ1VyZjJsdl8zOThxZUpGUkxKZlBUS2s5cWYyaWdBUTZLa3RqT1l0alU5SHYxUktvekduOG4wemxWbmw3TmVjWVJvNUNSYVFHdFZxYVY?oc=5",
+                    "date": "TradingView・Mon, 28 Dec 2026"
                   }
                 ],
                 "bearish": [
@@ -89701,24 +89703,24 @@
                     "label": "📰 產業與個股新聞時事 (附來源連結)",
                     "bullish": [
                       {
-                        "title": "Leverage Shares -3x Short Apple (AAPL) ETP Securities (SALE.L) 股價、新聞、報價和記錄 - Yahoo 財經",
-                        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1jREhtRTFQZ0hnaFYtSWtYYXRHOElUeUhZX3I2SUxmU1Q0NVRhR1pFQUJKX0J4Y3BfdzVlbk1rVVZRRHlISUstSzJOTHFPSWZtMS00ZQ?oc=5",
-                        "date": "Yahoo 財經・Wed, 30 Dec 2026"
-                      },
-                      {
-                        "title": "AAPL 261230 352.50C (AAPL261230C352500) Stock Options Chain | Quotes & News - Moomoo",
-                        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBoNjFLMDg3UkxJRER0SmpBNVQyd05JcU9LQlA5VmRTVjEwMngwczByTV9BNWpWa3BtOHVHQS04OUpOTGNXRUtqdVdJaFlSS08ybHhUR2NMYW1wNTVBTnJiUw?oc=5",
-                        "date": "Moomoo・Thu, 31 Dec 2026"
-                      },
-                      {
-                        "title": "蘋果內部人士據報出售價值853,715美元股份 - AASTOCKS.com",
-                        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQS2FnZzd4a243SjZWbmt1ck02azJmQnlQb1Y2QUZTNVJtQ1dMeWFYTkJzX0lTZmZMR1RqdGlWVllyYWdrTjRaWVR6a0RmTEwyenZCaktkNGh6LTV6Q0JNeHZGV1hDYVF2a1ZwU1lVQ0RWVzlGaWdpX0hLU0YtWGR4NjJybnZjNkhHaWFYYmg5dzBBUQ?oc=5",
-                        "date": "AASTOCKS.com・Thu, 31 Dec 2026"
-                      },
-                      {
                         "title": "AAPL Stock On Track To Be Top Gainer Among Mag7 In 2026; This Analyst Thinks Siri AI Could Decide Its 2027 Performance - TradingView",
                         "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxORFNWR0xKQjVDbjY4Mm1IVktwcUl1b3d3bkZhMUhqQlJaWmo1NmxaUVctb2hONXlKclYzX0hYR2tsMG56Nkh2LUFTTXl2Q2JmUkJLZXlXalczTjVIeVFva2dnOUlzZ29NMWlIUjlEblRtdzJKVDVDY3h3Nnd2aXhQV2hmMWpTMHlIbW82a3lkaXJXUDBUVnBrTEJweXF0c1hnYWN3MXFKQ3VGcnhYWkhxc1RvMWFCYVZlN2pmQ1VyZjJsdl8zOThxZUpGUkxKZlBUS2s5cWYyaWdBUTZLa3RqT1l0alU5SHYxUktvekduOG4wemxWbmw3TmVjWVJvNUNSYVFHdFZxYVY?oc=5",
                         "date": "TradingView・Mon, 28 Dec 2026"
+                      },
+                      {
+                        "title": "Dan Niles Names AAPL, GOOGL, AMZN and META as His Top Stock Picks for 2027 — But Warns of a Rocky Q1 - TradingView",
+                        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPRGdrSFFZY3k0SFlGT2o5R21QM0ROMkpCcnVPWE5uUk1NbEdTQ3pTSmVjVUtCZm5IUnRlbmZFY0JfWHplQWlTZ2p5N3ZxbVlGMTl1Q3kyWVNvWHdDTUNpQlJpODVYbGl0UXlTMXp5WWtMRkt5X2FvM1VKeTF0aGM1SXNDT2pLZnpHb2FjZEVLZVNFRzBXNUs2LU0tZ0Z5SFlxYTJzcDkxTWpYalo5RlVOQVVJbktlQ3NONklWa3cyODc3S2tZUzd0VHpvc0QzMVNnRjgzdkZsNkw1X3Z1X2N1WE9SdGx2NFUzVVE?oc=5",
+                        "date": "TradingView・Fri, 01 Jan 2027"
+                      },
+                      {
+                        "title": "AAPL 261231 297.50P (AAPL261231P297500) Stock Options Chain | Quotes & News - Moomoo",
+                        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5oOVd4aHhEb2xqbHRfaUNmVVRxSGlPWVRCUF9SNXIyV0VVdW5qV1dNOVhpT3VzamhxSF80WWhBbVpfVUItbGZMaWJiSE1qZWpwQ3puRXdQUXVoeE5SZElpQQ?oc=5",
+                        "date": "Moomoo・Thu, 31 Dec 2026"
+                      },
+                      {
+                        "title": "預測：到2027年底Apple股價會值這麼多 - Yahoo 財經",
+                        "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNOVhqalctc1NFUDdCMy1NREh2RmJHOHkyWGc3dFdBUWVacXlldDczQmZFZ1RNNnEzUzlSb3NKcXR2UWgxZlZZZXJhZzVMMzFEZXY4Zk1tYktYNEJXRnpkeHFyVnZmVFZZX0U4eHdwOVNFa2E2eG9VRlRLbDBkQTVyOFZWNHJlZDJQbTNFdFJFanpleklrZjlkVVRDeXB0U1VseDZiczY5em9EU0ZqYkRzaFN3V055N0c2aVJ5ZzdhMERxSkxuYlJ2ODJrQkxLR2lUOGtJS3BxTUJSWEhaWWJNLXR3Z0ttX2g4N3JmUkduUmtPdHF0ckJXXzBTTQ?oc=5",
+                        "date": "Yahoo 財經・Tue, 08 Dec 2026"
                       }
                     ],
                     "bearish": [
@@ -91920,9 +91922,9 @@
                     "date": "SEC Filings / Yahoo Finance (GOOGL)"
                   },
                   {
-                    "title": "Dan Niles Names AAPL, GOOGL, AMZN and META as His Top Stock Picks for 2027 — But Warns of a Rocky Q1 - TradingView",
-                    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPRGdrSFFZY3k0SFlGT2o5R21QM0ROMkpCcnVPWE5uUk1NbEdTQ3pTSmVjVUtCZm5IUnRlbmZFY0JfWHplQWlTZ2p5N3ZxbVlGMTl1Q3kyWVNvWHdDTUNpQlJpODVYbGl0UXlTMXp5WWtMRkt5X2FvM1VKeTF0aGM1SXNDT2pLZnpHb2FjZEVLZVNFRzBXNUs2LU0tZ0Z5SFlxYTJzcDkxTWpYalo5RlVOQVVJbktlQ3NONklWa3cyODc3S2tZUzd0VHpvc0QzMVNnRjgzdkZsNkw1X3Z1X2N1WE9SdGx2NFUzVVE?oc=5",
-                    "date": "TradingView・Fri, 01 Jan 2027"
+                    "title": "GOOGL: Alphabet Stock Sheds 1.6% After Hacker Steals Gemini AI Code - TradingView",
+                    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORWMtZDRPNDRtOGhkYTNxN01WVFRMSktqY3UzUW1oeUxQVThoeFkwVVV2SHVFc1UyRk5LcGMzS01rbFJmaEpwOTlGd2F2YlRmY1d1M2pWZm8zQTlxMlRaQ21nOGEwMC1mZjNTeUtzbTRhc01fcHViVkRVNHVvNU1ONFR5ZWdYRW5YX19GS0c5OVUtWVNja002Y1FHV2VwUWU2alNJX1paMDhENnlkX1V2dmZWSkpneGVwNkhhRGdWQ2NEeTBL?oc=5",
+                    "date": "TradingView・Wed, 30 Dec 2026"
                   }
                 ],
                 "bearish": [
@@ -91959,14 +91961,14 @@
                     "label": "📰 產業與個股新聞時事 (附來源連結)",
                     "bullish": [
                       {
-                        "title": "Dan Niles Names AAPL, GOOGL, AMZN and META as His Top Stock Picks for 2027 — But Warns of a Rocky Q1 - TradingView",
-                        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPRGdrSFFZY3k0SFlGT2o5R21QM0ROMkpCcnVPWE5uUk1NbEdTQ3pTSmVjVUtCZm5IUnRlbmZFY0JfWHplQWlTZ2p5N3ZxbVlGMTl1Q3kyWVNvWHdDTUNpQlJpODVYbGl0UXlTMXp5WWtMRkt5X2FvM1VKeTF0aGM1SXNDT2pLZnpHb2FjZEVLZVNFRzBXNUs2LU0tZ0Z5SFlxYTJzcDkxTWpYalo5RlVOQVVJbktlQ3NONklWa3cyODc3S2tZUzd0VHpvc0QzMVNnRjgzdkZsNkw1X3Z1X2N1WE9SdGx2NFUzVVE?oc=5",
-                        "date": "TradingView・Fri, 01 Jan 2027"
-                      },
-                      {
                         "title": "GOOGL: Alphabet Stock Sheds 1.6% After Hacker Steals Gemini AI Code - TradingView",
                         "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORWMtZDRPNDRtOGhkYTNxN01WVFRMSktqY3UzUW1oeUxQVThoeFkwVVV2SHVFc1UyRk5LcGMzS01rbFJmaEpwOTlGd2F2YlRmY1d1M2pWZm8zQTlxMlRaQ21nOGEwMC1mZjNTeUtzbTRhc01fcHViVkRVNHVvNU1ONFR5ZWdYRW5YX19GS0c5OVUtWVNja002Y1FHV2VwUWU2alNJX1paMDhENnlkX1V2dmZWSkpneGVwNkhhRGdWQ2NEeTBL?oc=5",
                         "date": "TradingView・Wed, 30 Dec 2026"
+                      },
+                      {
+                        "title": "Anthropic vs. Alphabet: Which AI Stock Has the Edge Right Now? - TradingView",
+                        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdmJJbEsxRlpwWVRwdU1JSExFOEMwZ0tPZWhOZ0hCbkU0R0l2Qkhpa1M5c0pNYWt6UlJkc2RkdEJNZ0M5RkNJWDZ1aVZESjVOSGJNeUZLQWZPTEducWdmZnhQeFdGSUlLUE84WE9vN1ZmZE5EUXB0ZURtYnJjV0s0VTlFR2x5OXMwRjJvTFMyOHlZQi1VOUZQLXUtY21kdkFlSFdfYkpkVkhkaUFOeDlxZjJDR04?oc=5",
+                        "date": "TradingView・Tue, 29 Dec 2026"
                       },
                       {
                         "title": "GOOGL 261224 295.00C (GOOGL261224C295000) Stock Options Chain | Quotes & News - Moomoo",
@@ -98251,19 +98253,19 @@
                         "date": "TradingView・Wed, 30 Dec 2026"
                       },
                       {
-                        "title": "TSLA 261230 322.50C (TSLA261230C322500) Stock Options Chain | Quotes & News - Moomoo",
-                        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBvM1lpTkZ1SnVEc1RSWW1Dei0yWjMwZzZqN3l2N180S01Qd1BGS1pxSjMtbkFraGM4NGM2b2VwSHlfMjNrYWo0UURRWm5JVHlkZ2taYWhodTNNMmVMUTl0ag?oc=5",
-                        "date": "Moomoo・Wed, 30 Dec 2026"
-                      },
-                      {
                         "title": "Why Tesla shares are up on Wednesday? - TradingView",
                         "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWGpVZHZfQ2JYUTZpOXpVcjBjVDBXR1JHbDhsMjJldHN2MnZWMkdOUGl0TnJTdFBQeklQTVo3OE5ZSmZpLU9xQks4cUliRy1EaUpEUDJqMzFkelpLR2hvZU5pSnd5Sno5X1VUUVlSZHQ0V2Fyd2pROGhvdUVCWlp1WGgtczZwTktVcTc4ZzJFRUN4dFFuejkw?oc=5",
                         "date": "TradingView・Wed, 30 Dec 2026"
                       },
                       {
-                        "title": "TSLA 261230 292.50P (TSLA261230P292500) Stock Options Chain | Quotes & News - Moomoo",
-                        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE93YXAxZ1ZrNi1ZUnduYmFGd0F2VDZ1OEZ5VEJfYlBFbDY3TlBhVU44Q18tOV9MUlBuRDVVVkV0TWZEZGVvcjV0eklmdDFOMHp5dmp6Y1IyaVg4dWRTbFZUNQ?oc=5",
-                        "date": "Moomoo・Tue, 29 Dec 2026"
+                        "title": "實德環球(00487.HK)沽1.3萬股Tesla(TSLA.US) 涉約3,710萬元 - AASTOCKS.com",
+                        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYktjdGMzd1EzMk1JTzdpQU13SXJRcFVqWGxzTU5XdFpwQVpwVVFrX0N3M1RYTm1QOFF0MHdYNmxybXNqc1BRbnc0ZWNqQlU5WVY1SUJ3WjVkcWlzTVFrenN3Tm1xM0h2RDVLYkRKVTYxNzliblhiZUdnS3hHR0xZcHlla3dNeVA5NEFOQngtVURybDY2aTJaRnBjZjJHT3k2U1E?oc=5",
+                        "date": "AASTOCKS.com・Tue, 15 Dec 2026"
+                      },
+                      {
+                        "title": "特斯拉 TSLA 2026Q3 財報：營業利益年減 56%，利潤率優於預期！ - StockFeel 股感",
+                        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQLWZndlYzTjNxN0o4N2thM2dsNTMwN29ncWVnSXNURjNZcmcyUUxzZVpINUJQbFBGVWF2WHMzTWdZV1NhSllncGdXYXJyenhwZWdjSVZwWHYySmJsZy1wQXprODhKd0R5V0dOXzVXY21PUHBFY1VTQVIzNU4zeUpqNzh3bGtyR1lkdFRqZnV1dzJ5QQ?oc=5",
+                        "date": "StockFeel 股感・Thu, 22 Oct 2026"
                       }
                     ],
                     "bearish": [
@@ -115208,7 +115210,7 @@
                 },
                 {
                   "date": "2026-05-11",
-                  "close": 260.7
+                  "close": 260.69
                 },
                 {
                   "date": "2026-05-12",
@@ -116435,7 +116437,7 @@
                 },
                 {
                   "date": "2026-06-23",
-                  "close": 370.35
+                  "close": 370.34
                 },
                 {
                   "date": "2026-06-24",
@@ -130829,7 +130831,7 @@
                 },
                 {
                   "date": "2026-06-29",
-                  "close": 651.32
+                  "close": 651.33
                 },
                 {
                   "date": "2026-06-30",
@@ -170133,7 +170135,7 @@
                 },
                 {
                   "date": "2026-01-29",
-                  "close": 1446.29
+                  "close": 1446.3
                 },
                 {
                   "date": "2026-01-30",
@@ -210782,7 +210784,7 @@
                 },
                 {
                   "date": "2026-03-26",
-                  "close": 296.93
+                  "close": 296.92
                 },
                 {
                   "date": "2026-03-27",
@@ -253643,7 +253645,7 @@
                 },
                 {
                   "date": "2026-04-08",
-                  "close": 444.17
+                  "close": 444.16
                 },
                 {
                   "date": "2026-04-09",
@@ -355951,7 +355953,7 @@
                 },
                 {
                   "date": "2026-04-21",
-                  "close": 1521.2
+                  "close": 1521.21
                 },
                 {
                   "date": "2026-04-22",
@@ -356247,7 +356249,7 @@
                 },
                 {
                   "date": "2026-08-06",
-                  "close": 1355.14
+                  "close": 1355.15
                 },
                 {
                   "date": "2026-08-07",
@@ -361577,7 +361579,7 @@
                 },
                 {
                   "date": "2026-06-16",
-                  "close": 257.29
+                  "close": 257.3
                 },
                 {
                   "date": "2026-06-17",
@@ -441500,7 +441502,7 @@
                 },
                 {
                   "date": "2026-03-19",
-                  "close": 196.25
+                  "close": 196.26
                 },
                 {
                   "date": "2026-03-20",
@@ -521685,7 +521687,7 @@
                 },
                 {
                   "date": "2026-02-23",
-                  "close": 258.6
+                  "close": 258.61
                 },
                 {
                   "date": "2026-02-24",
@@ -523867,7 +523869,7 @@
                 },
                 {
                   "date": "2026-02-05",
-                  "close": 289.87
+                  "close": 289.86
                 },
                 {
                   "date": "2026-02-06",
@@ -569029,7 +569031,7 @@
                 },
                 {
                   "date": "2026-01-14",
-                  "close": 619.69
+                  "close": 619.68
                 },
                 {
                   "date": "2026-01-15",
@@ -627776,7 +627778,7 @@
                 },
                 {
                   "date": "2026-04-15",
-                  "close": 188.41
+                  "close": 188.4
                 },
                 {
                   "date": "2026-04-16",
@@ -642807,7 +642809,7 @@
                 },
                 {
                   "date": "2026-01-12",
-                  "close": 1066.24
+                  "close": 1066.25
                 },
                 {
                   "date": "2026-01-13",
@@ -643143,7 +643145,7 @@
                 },
                 {
                   "date": "2026-05-13",
-                  "close": 1076.95
+                  "close": 1076.94
                 },
                 {
                   "date": "2026-05-14",
@@ -649417,7 +649419,7 @@
                 },
                 {
                   "date": "2026-01-05",
-                  "close": 610.9
+                  "close": 610.91
                 },
                 {
                   "date": "2026-01-06",
@@ -668218,7 +668220,7 @@
                 },
                 {
                   "date": "2026-03-16",
-                  "close": 970.1
+                  "close": 970.09
                 },
                 {
                   "date": "2026-03-17",
@@ -668634,7 +668636,7 @@
                 },
                 {
                   "date": "2026-08-13",
-                  "close": 1063.35
+                  "close": 1063.34
                 },
                 {
                   "date": "2026-08-14",
@@ -683652,7 +683654,7 @@
                 },
                 {
                   "date": "2026-02-06",
-                  "close": 313.81
+                  "close": 313.82
                 },
                 {
                   "date": "2026-02-09",
@@ -699007,7 +699009,7 @@
                 },
                 {
                   "date": "2026-01-26",
-                  "close": 65.52
+                  "close": 65.51
                 },
                 {
                   "date": "2026-01-27",
@@ -722215,7 +722217,7 @@
                 },
                 {
                   "date": "2026-04-06",
-                  "close": 986.25
+                  "close": 986.26
                 },
                 {
                   "date": "2026-04-07",
